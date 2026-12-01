@@ -49,6 +49,8 @@ body {
   overflow: hidden;
   overflow: clip;
   position: relative;
+  max-width: 1920px;
+  margin: 0 auto;
 }
 
 .mt120 {
@@ -351,6 +353,17 @@ body {
 =================================================================================
 */
 section.sec01 {
+  position: relative;
+  color: #542819;
+  font-family: "Zen Maru Gothic", sans-serif;
+  background-color: #fffaf1;
+  background-image:
+    url(../img/ny/intro-bg-ume.png),
+    url(../img/ny/bg-cloud.png),
+    linear-gradient(to bottom, #feeadc 0%, #fffaf1 10rem);
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  background-position: top center, top center, center;
+  background-size: 100% auto, 100% auto, auto;
 }
 .sec01 .bg {
   width: 100%;
@@ -401,6 +414,9 @@ section.sec01 {
 }
 @media screen and (max-width: 767px) {
   /* SP用 */
+  section.sec01 {
+    background-position: top center, bottom center, center;
+  }
   .sec01 .box01 {
     position: relative;
   }
@@ -861,7 +877,9 @@ ul.circle-list > li {
 */
 .sec05 {
   position: relative;
-  background: url(../img/bg09.webp) center center / cover no-repeat;
+  background: url(../img/ny/bg-1.png) center center / 211px repeat;
+  color: #542819;
+  font-family: "Zen Maru Gothic", sans-serif;
 }
 .sec05 .bg-left {
   max-width: 40vw;
