@@ -145,6 +145,10 @@ i[id] {
     transform: translateY(50%);
     pointer-events: none;
   }
+  .mv .catch img {
+    width: 100%;
+    height: auto;
+  }
 }
 
 /* 
