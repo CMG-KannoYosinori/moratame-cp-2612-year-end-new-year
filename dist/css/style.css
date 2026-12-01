@@ -96,7 +96,7 @@ i[id] {
 @media screen and (min-width: 768px) {/* PC用 */
   .mv {
     height: 121.5rem;
-    background: url(../img/mv_bg.webp) center center / cover no-repeat;
+    background: url(../img/ny/mv_bg.png) center center / cover no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;
