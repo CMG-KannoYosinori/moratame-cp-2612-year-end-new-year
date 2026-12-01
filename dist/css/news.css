@@ -8,7 +8,7 @@
 =================================================================================
 */
 
-@media screen and (min-width: 769px) {/* PC用 */
+@media screen and (min-width: 768px) {/* PC用 */
   .blog_box {
     display: flex;
     align-items: flex-start;
@@ -22,7 +22,7 @@
   flex: 1;
 }
 
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .blog_box .content_box {
     margin-bottom: 2em;
   }
@@ -35,7 +35,7 @@
   border: 1px solid #A9A9A9;
 }
 
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .diary_box {
     padding: 1em;
   }
@@ -106,7 +106,7 @@ ul.blog_list > li .ttl {
   overflow: hidden;
   white-space: nowrap;
 }
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   ul.blog_list > li {
     flex-wrap: wrap;
     gap: 0.5em 1em;
@@ -249,7 +249,7 @@ ul.roop_list > li .r-txt {
   text-align: center;
 }
 
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .move_box > .prev_btn > a,
   .move_box > .next_btn > a {
     border-radius: 50vmin;

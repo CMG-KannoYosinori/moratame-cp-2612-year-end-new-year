@@ -7,7 +7,7 @@ html {
   color: #000;
 }
 
-@media screen and (min-width: 769px) {
+@media screen and (min-width: 768px) {
   /* PC用 */
   html {
     font-size: 10px;
@@ -20,10 +20,10 @@ html {
   display: block;
   margin: 0 auto;
 }
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 767px) {
   /* SP用 */
   html {
-    font-size: calc(10vw / 750 * 100); /* 最大値768px、文字サイズ10pxの場合 */
+    font-size: calc(10vw / 750 * 100); /* 最大値767px、文字サイズ10pxの場合 */
   }
   .inner {
     max-width: calc(100vw - 6rem);
@@ -67,7 +67,7 @@ body {
 .pb250 {
   padding-bottom: 25rem !important;
 }
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 767px) {
   .sp_mt80 {
     margin-top: 8rem !important;
   }
@@ -93,7 +93,7 @@ i[id] {
   font-size: 0;
   display: block;
 }
-@media screen and (min-width: 769px) {/* PC用 */
+@media screen and (min-width: 768px) {/* PC用 */
   .mv {
     height: 121.5rem;
     background: url(../img/mv_bg.webp) center center / cover no-repeat;
@@ -129,7 +129,7 @@ i[id] {
     pointer-events: none;
   }
 }
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .mv .left_box {
     display: none;
   }
@@ -160,7 +160,7 @@ i[id] {
   padding-top: 1rem;
   position: relative;
 }
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .universal-footer {
     padding-bottom: 2rem;
     padding-top: 2rem;
@@ -171,7 +171,7 @@ i[id] {
   content: "\A";
   white-space: pre;
 }
-@media screen and (min-width: 769px) {/* PC用 */
+@media screen and (min-width: 768px) {/* PC用 */
   .universal-footer .br--sp::before {
     content: "";
   }
@@ -181,7 +181,7 @@ i[id] {
   margin-right: auto;
   max-width: 96rem;
 }
-@media screen and (min-width: 769px) {/* PC用 */
+@media screen and (min-width: 768px) {/* PC用 */
   .universal-footer .universal-footer__container {
     max-width: 96rem;
   }
@@ -198,14 +198,14 @@ i[id] {
 .universal-footer .universal-footer__row:after {
   clear: both;
 }
-@media screen and (min-width: 769px) {/* PC用 */
+@media screen and (min-width: 768px) {/* PC用 */
   .universal-footer .universal-footer__row {
     display: table;
     padding-left: 8.1rem;
     position: relative;
   }
 }
-@media screen and (min-width: 769px) {/* PC用 */
+@media screen and (min-width: 768px) {/* PC用 */
   .universal-footer .universal-footer__col-pmark-image {
     display: block;
     font-size: 0;
@@ -218,7 +218,7 @@ i[id] {
   height: auto;
 }
 
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .universal-footer .universal-footer__col-pmark-image {
     position: absolute;
     top: 2rem;
@@ -234,13 +234,13 @@ i[id] {
   margin: 0 1rem;
   padding-top: 0;
 }
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .universal-footer .universal-footer__col-main {
     font-size: 2rem;
     line-height: 1.5;
   }
 }
-@media screen and (min-width: 769px) {/* PC用 */
+@media screen and (min-width: 768px) {/* PC用 */
   .universal-footer .universal-footer__col-main {
     padding-top: .9rem;
   }
@@ -252,12 +252,12 @@ i[id] {
 .universal-footer .universal-footer__col-main p {
   margin-top: 1rem;
 }
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .universal-footer .universal-footer__col-main p {
     margin-top: 2rem;
   }
 }
-@media screen and (min-width: 769px) {/* PC用 */
+@media screen and (min-width: 768px) {/* PC用 */
   .universal-footer .universal-footer__col-main p {
     margin-top: 0;
   }
@@ -265,7 +265,7 @@ i[id] {
 .universal-footer .universal-footer__col-main .universal-footer__col-main__definition-term {
   display: inline-block;
 }
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .universal-footer .universal-footer__col-main .universal-footer__col-main__definition-term {
     display: block;
     margin-bottom: .5rem;
@@ -274,7 +274,7 @@ i[id] {
 .universal-footer .universal-footer__col-main .universal-footer__col-main__definition-description {
   display: inline-block;
 }
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .universal-footer .universal-footer__col-main .universal-footer__col-main__definition-description a {
     line-height: 2rem;
   }
@@ -282,7 +282,7 @@ i[id] {
 .universal-footer .universal-footer__col-main .universal-footer__col-main__list {
   display: inline-block;
 }
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .universal-footer .universal-footer__col-main .universal-footer__col-main__list {
     display: inline;
   }
@@ -293,12 +293,12 @@ i[id] {
 .universal-footer .universal-footer__col-main .universal-footer__col-main__list:last-child::after {
   content: "";
 }
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .universal-footer .universal-footer__col-main .universal-footer__col-main__list:nth-child(2)::after {
     content: "";
   }
 }
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .universal-footer .universal-footer__col-main .universal-footer__col-main__list:nth-of-type(3)::before {
     content: "\A";
     white-space: pre;
@@ -326,7 +326,7 @@ section.sec01 {
   width: 230rem;
   max-width: none;
 }
-@media screen and (min-width: 769px) {/* PC用 */
+@media screen and (min-width: 768px) {/* PC用 */
   .sec01 .box01 {
     display: flex;
     align-items: center;
@@ -359,7 +359,7 @@ section.sec01 {
     pointer-events: none;
   }
 }
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .sec01 .box01 {
     position: relative;
   }
@@ -448,7 +448,7 @@ section.sec02 {
   font-weight: 900;
   text-align: center;
 }
-@media screen and (min-width: 769px) {/* PC用 */
+@media screen and (min-width: 768px) {/* PC用 */
   .box04:before {
     content: "";
     display: block;
@@ -473,7 +473,7 @@ section.sec02 {
   z-index: 1;
   pointer-events: none;
 }
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   section.sec02 {
     border-top-left-radius: 50vw 35vw;
     border-top-right-radius: 50vw 35vw;
@@ -580,7 +580,7 @@ section.sec02 {
   z-index: 2;
   pointer-events: none;
 }
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .kazari01:after {
   width: 10.7rem;
   height: 10.7rem;
@@ -637,7 +637,7 @@ ul.item-list > li .content-box .img {
   width: 100%;
   margin: 0 auto;
 }
-@media screen and (min-width: 769px) {/* PC用 */
+@media screen and (min-width: 768px) {/* PC用 */
   ul.item-list > li .content-box .img:after {
     content: "";
     display: table;
@@ -654,7 +654,7 @@ ul.item-list > li .content-box .img img {
   object-fit: contain;
 }
 
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .sec03 {
     background: url(../img/bg07_sp.webp) center center / cover no-repeat;
   }
@@ -783,7 +783,7 @@ ul.circle-list > li {
   text-indent: -1em;
 }
 /* ▲ ul.circle-list ▲ */
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .sec04 {
     background: url(../img/bg08_sp.webp) center center / cover no-repeat;
   }
@@ -837,7 +837,7 @@ ul.circle-list > li {
   z-index: -1;
   pointer-events: none;
 }
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .sec05 {
     background: url(../img/bg09_sp.webp) center center / cover no-repeat;
   }
@@ -1234,7 +1234,7 @@ header > .box {
   transition: 1s all;
   min-height: var(--hamburger-size);
 }
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   header > .box {
     padding-right: 0;
   }
@@ -1284,12 +1284,12 @@ h1 a {
 .sv img {
   width: 100%;
 }
-@media screen and (min-width: 769px) {/* PC用 */
+@media screen and (min-width: 768px) {/* PC用 */
   h1 img {
     width: 160px;
   }
 }
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   h1 img {
     width: 144px;
   }
@@ -1737,7 +1737,7 @@ ul.pankuzu_list > li:last-child > a {
   align-items: center;
   justify-content: center;
 }
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   .nav_active .go_head {
     bottom: 30vw;
   }
@@ -1750,7 +1750,7 @@ ul.pankuzu_list > li:last-child > a {
 　▼▼　以降SP用　▼▼
 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ */
-@media screen and (max-width: 768px) {/* SP用 */
+@media screen and (max-width: 767px) {/* SP用 */
   
   /* SP版文字サイズ */
   .fs14 { font-size: 2.8rem !important; }
