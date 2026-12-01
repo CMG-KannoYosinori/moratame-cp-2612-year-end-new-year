@@ -29,3 +29,6 @@ yarn-error.log*
 
 # Dependencies（ツールを足した場合）
 node_modules/
+
+# Astro
+.astro/
