@@ -1,0 +1,37 @@
+# モラタメ 2025-2026 年末年始キャンペーン
+
+未ログイン（`index.html`）とログイン後（`login.html`）の静的LPです。共通部分は Astro のレイアウトにまとめ、ビルド結果は `dist/` に出します。
+
+## 必要環境
+
+- Node.js 22 系
+- npm
+
+## コマンド
+
+```sh
+npm install
+npm run dev
+```
+
+開発サーバーは http://127.0.0.1:4321/ です。ログイン後のページは http://127.0.0.1:4321/login です。
+
+```sh
+npm run build
+npm run preview
+```
+
+`npm run build` で `dist/index.html` と `dist/login.html` を更新します。CSS・画像・JS も `dist/` にコピーされます。パスは相対のままなので、サブディレクトリに置いても `css/` `img/` `js/` を読めます。
+
+## 編集する場所
+
+| 場所 | 内容 |
+| --- | --- |
+| `src/layouts/Campaign.astro` | 両ページ共通のHTML |
+| `src/pages/index.astro` | 未ログインの「タメした回数」枠（ログイン導線） |
+| `src/pages/login.astro` | ログイン後の「タメした回数」枠（回数表示） |
+| `public/css/` `public/js/` `public/img/` | スタイル、スクリプト、画像 |
+
+`dist/` はビルド結果です。ここを直接直すと、次の `npm run build` で上書きされます。
+
+PC 表示は幅 768px 以上、それより狭い幅はスマホ表示です。
