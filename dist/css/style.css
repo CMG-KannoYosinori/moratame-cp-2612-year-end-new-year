@@ -90,11 +90,6 @@ body {
   }
 }
 
-/* ID登録用 */
-i[id] {
-  font-size: 0;
-  display: block;
-}
 @media screen and (min-width: 768px) {
   /* PC用 */
   .mv {
