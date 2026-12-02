@@ -1016,6 +1016,138 @@ section.sec02 {
     width: 62rem;
   }
 }
+.anniversary {
+  position: relative;
+  z-index: 10;
+  container-type: inline-size;
+  padding: 6rem 0 12rem;
+  background-color: #fffaf0;
+  background-image: url(../img/ny/06anniversary-back_pc.webp);
+  background-repeat: repeat;
+  background-size: 100rem auto;
+  @media (width < 768px) {
+    padding: 4rem 0 10rem;
+    background-size: 75rem auto;
+  }
+}
+.anniversary .heading {
+  width: 120rem;
+  max-width: 100%;
+  margin: 0 auto;
+  @media (width < 768px) {
+    width: 67rem;
+  }
+}
+.anniversary .heading img,
+.anniversary .photo img,
+.anniversary .badge img,
+.anniversary .name img,
+.anniversary .apply img,
+.anniversary .deco {
+  width: 100%;
+  height: auto;
+}
+.anniversary .panel {
+  display: grid;
+  position: relative;
+  grid-template-columns: minmax(0, 45.7rem) minmax(22rem, 1fr);
+  align-items: center;
+  gap: 4rem;
+  max-width: 112rem;
+  margin: 4rem auto 0;
+  padding: 4.5rem 5rem;
+  border-radius: 2rem;
+  background: #fff;
+  @container (width < 120rem) {
+    grid-template-columns: 1fr;
+  }
+  @media (width < 768px) {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-top: 3rem;
+    padding: 3rem 2.4rem 3.6rem;
+  }
+}
+.anniversary .photo {
+  width: 100%;
+  max-width: 45.7rem;
+  margin: 0 auto;
+  @media (width < 768px) {
+    max-width: none;
+  }
+}
+.anniversary .photo img {
+  border-radius: 1.2rem;
+}
+.anniversary .info {
+  text-align: center;
+}
+.anniversary .badge {
+  width: 100%;
+  max-width: 42rem;
+  margin: 0 auto;
+}
+.anniversary .name {
+  width: 100%;
+  max-width: 46rem;
+  margin: 1.6rem auto 0;
+}
+.anniversary .period-label {
+  margin: 2rem 0 0;
+  color: #5a3318;
+  font-weight: 700;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  @media (width < 768px) {
+    font-size: 2.2rem;
+  }
+}
+.anniversary .period {
+  margin: 0.2rem 0 0;
+  color: #5a3318;
+  font-weight: 700;
+  font-size: 1.8rem;
+  line-height: 1.5;
+  white-space: nowrap;
+  @media (width < 768px) {
+    font-size: 2.4rem;
+  }
+}
+.anniversary .apply {
+  display: block;
+  width: 100%;
+  max-width: 56rem;
+  margin: 2.4rem auto 0;
+  @media (width < 768px) {
+    width: 55rem;
+    margin-top: 2rem;
+  }
+}
+.anniversary .deco {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+}
+.anniversary .deco-berry {
+  top: -3rem;
+  right: -2rem;
+  width: 17.4rem;
+  @media (width < 768px) {
+    top: -2rem;
+    right: -1rem;
+    width: 14rem;
+  }
+}
+.anniversary .deco-leaf {
+  bottom: -4rem;
+  left: -4rem;
+  width: 21.4rem;
+  @media (width < 768px) {
+    bottom: -3rem;
+    left: -2rem;
+    width: 16rem;
+  }
+}
 .kazari01 {
   position: relative;
 }
