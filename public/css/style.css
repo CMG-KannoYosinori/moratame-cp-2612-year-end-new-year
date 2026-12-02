@@ -1290,15 +1290,28 @@ ul.item-list > li .content-box .img img {
   background-size: 100% auto;
   background-repeat: no-repeat;
   background-color: #fee0d6;
-  padding: 3rem 0 8rem;
+  /* 丘の塗りが終わる位置まで。足元の羊と梅は次の背景に重ねる */
+  padding: 3rem 0 calc(100% * 718 / 3840);
   color: #4f2d1f;
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
     background-image: url(../img/ny/07daily-back_pc.webp);
     background-position: center -20rem;
     background-size: 192rem auto;
-    padding: 2.4rem 0 12rem;
+    /* 注意書きと丘のあいだはカンプで約100px */
+    padding: 2.4rem 0 calc(100% * 718 / 3840 + 10rem);
   }
+}
+.sec04 .wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  width: 100%;
+  height: auto;
+  /* 丘の塗りより下（羊の足元と梅）を次の背景へ出す */
+  transform: translateY(calc(100% * 96 / 814));
+  pointer-events: none;
 }
 .sec04 .heading {
   margin: 0 auto -5.7rem;
@@ -1587,11 +1600,10 @@ ul.circle-list > li {
   background: url(../img/ny/bg-1.png) center center / 211px repeat;
   color: #542819;
   font-family: "Zen Maru Gothic", sans-serif;
-}
-.sec05 .wave {
-  display: block;
-  width: 100%;
-  height: auto;
+  @media (width >= 768px) {
+    /* 丘の足元からウサギの耳まで、カンプで約120px */
+    padding-top: 12rem;
+  }
 }
 .sec05 .bg-left {
   position: absolute;
