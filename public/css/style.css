@@ -362,34 +362,27 @@ section.sec01 {
   /* 高さの約70%をセクション下へ出し、締めの一文が丘の上に乗る */
   --ornament-padding: 14.95%;
   background-image:
-    url(../img/ny/intro-bg-ume.png), url(../img/ny/bg-cloud.png),
-    linear-gradient(to bottom, #feeadc 0%, #fffaf1 10rem);
-  /* 1920幅のカンプでは、雲の原点が本文より66px上、梅はさらに32px下 */
+    url(../img/ny/intro-bg-ume.png),
+    linear-gradient(to bottom, #feeadc 0%, #fffaf0 10rem);
+  /* 1920幅のカンプでは、梅の原点が本文より34px上 */
   background-position:
     center calc(10rem - 1.770833vw),
-    center calc(10rem - 3.4375vw),
-    center;
+    top center;
   background-size:
     100% auto,
-    100% auto,
-    auto;
-  background-repeat: no-repeat, no-repeat, no-repeat;
-  background-color: #fffaf1;
+    100% 10rem;
+  background-repeat: no-repeat;
   color: #542819;
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 1920px) {
     background-position:
       center 6.6rem,
-      center 3.4rem,
-      center;
+      top center;
   }
   @media (width < 768px) {
     /* ポッケの足元から丘が始まる。締めの一文にはかぶせない */
     --ornament-padding: 25.3%;
-    background-position:
-      top center,
-      bottom center,
-      center;
+    background-position: top center, top center;
   }
 }
 .sec01 .bg {
@@ -470,8 +463,17 @@ section.sec01 {
 
 =================================================================================
 */
-.campaign-menu {
+.intro-bg {
+  background-image: url(../img/ny/bg-cloud.png);
+  background-position: center calc(10rem - 3.4375vw);
+  background-size: 100% auto;
+  background-repeat: repeat;
   background-color: #fffaf0;
+  @media (width >= 1920px) {
+    background-position: center 3.4rem;
+  }
+}
+.campaign-menu {
   padding: 2rem 4rem 4rem;
   @media (width < 768px) {
     padding: 4rem;
