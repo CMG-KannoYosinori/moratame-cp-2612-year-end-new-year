@@ -1580,9 +1580,11 @@ ul.circle-list > li {
   background: url(../img/ny/bg-1.png) center center / 211px repeat;
   color: #542819;
   font-family: "Zen Maru Gothic", sans-serif;
-  @media (width < 768px) {
-    background: url(../img/bg09_sp.webp) center center / cover no-repeat;
-  }
+}
+.sec05 .wave {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 .sec05 .bg-left {
   position: absolute;
