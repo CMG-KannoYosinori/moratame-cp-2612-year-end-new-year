@@ -92,63 +92,60 @@ body {
   }
 }
 
-@media screen and (min-width: 768px) {
-  /* PC用 */
-  .mv {
+.mv {
+  @media (width >= 768px) {
     height: 121.5rem;
     background: url(../img/ny/mv_bg.png) center center / cover no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;
     max-height: 58vw;
+
+    img {
+      width: 124rem;
+    }
+    .left_box {
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 1;
+      width: 58.3rem;
+      max-width: 30vw;
+      pointer-events: none;
+    }
+    .right_box {
+      position: absolute;
+      top: 0;
+      right: 0;
+      z-index: 1;
+      width: 63.5rem;
+      max-width: 30vw;
+      pointer-events: none;
+    }
+    .catch {
+      width: 124rem;
+      max-width: 60vw;
+      pointer-events: none;
+    }
   }
-  .mv img {
-    width: 124rem;
-  }
-  .mv .left_box {
-    position: absolute;
-    top: 0;
-    left: 0;
-    z-index: 1;
-    width: 58.3rem;
-    max-width: 30vw;
-    pointer-events: none;
-  }
-  .mv .right_box {
-    position: absolute;
-    top: 0;
-    right: 0;
-    z-index: 1;
-    width: 63.5rem;
-    max-width: 30vw;
-    pointer-events: none;
-  }
-  .mv .catch {
-    width: 124rem;
-    max-width: 60vw;
-    pointer-events: none;
-  }
-}
-@media screen and (max-width: 767px) {
-  /* SP用 */
-  .mv .left_box {
-    display: none;
-  }
-  .mv .right_box {
-    display: none;
-  }
-  .mv .bottom_box {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    z-index: 1;
-    transform: translateY(50%);
-    pointer-events: none;
-  }
-  .mv .catch img {
-    width: 100%;
-    height: auto;
+  @media (width < 768px) {
+    .left_box,
+    .right_box {
+      display: none;
+    }
+    .bottom_box {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1;
+      transform: translateY(50%);
+      pointer-events: none;
+    }
+    .catch img {
+      width: 100%;
+      height: auto;
+    }
   }
 }
 
