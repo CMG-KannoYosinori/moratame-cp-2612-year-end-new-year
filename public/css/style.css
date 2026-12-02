@@ -1,15 +1,13 @@
 @charset "utf-8";
-
 html {
   color: #000;
   font-weight: 500;
   line-height: 1.875;
   font-family: "Noto Sans JP", serif;
+  /* 最大値767px、文字サイズ10pxの場合 */
+  font-size: calc(10vw / 750 * 100);
   @media (width >= 768px) {
     font-size: 10px;
-  }
-  @media (width < 768px) {
-    font-size: calc(10vw / 750 * 100); /* 最大値767px、文字サイズ10pxの場合 */
   }
 }
 .inner {
@@ -17,26 +15,22 @@ html {
   position: relative;
   margin: 0 auto;
   width: 100%;
-  max-width: calc(100vw - 10rem);
-  @media (width < 768px) {
-    max-width: calc(100vw - 6rem);
+  max-width: calc(100vw - 6rem);
+  @media (width >= 768px) {
+    max-width: calc(100vw - 10rem);
   }
 }
-
 main {
   padding: 0;
 }
-
 section[class^="sec"] {
   position: relative;
   z-index: 10;
 }
-
 body {
   background: #fcf1ea;
   width: 100%;
 }
-
 .wrapper {
   position: relative;
   margin: 0 auto;
@@ -45,7 +39,6 @@ body {
   overflow: hidden;
   overflow: clip;
 }
-
 .mt120 {
   margin-top: 12rem !important;
 }
@@ -94,11 +87,9 @@ body .sp_left {
     text-align: left !important;
   }
 }
-
 .mv {
   position: relative;
   z-index: 11;
-
   @media (width >= 768px) {
     display: flex;
     justify-content: center;
@@ -106,7 +97,6 @@ body .sp_left {
     background: url(../img/ny/mv_bg.png) center center / cover no-repeat;
     height: auto;
     padding: 12rem 0 3rem;
-
     img {
       width: 124rem;
     }
@@ -154,8 +144,7 @@ body .sp_left {
     }
   }
   @media (width < 768px) {
-    .left_box,
-    .right_box {
+    .left_box, .right_box {
       display: none;
     }
     .catch img {
@@ -164,7 +153,6 @@ body .sp_left {
     }
   }
 }
-
 /* 
 =================================================================================
 
@@ -175,11 +163,13 @@ body .sp_left {
 .universal-footer {
   position: relative;
   background-color: #fff;
-  padding-top: 1rem;
-  padding-bottom: 1rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  @media (width >= 768px) {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
   @media (width < 768px) {
-    padding-top: 2rem;
-    padding-bottom: 2rem;
     text-align: center;
   }
 }
@@ -218,6 +208,8 @@ body .sp_left {
   clear: both;
 }
 .universal-footer .universal-footer__col-pmark-image {
+  position: absolute;
+  top: 2rem;
   @media (width >= 768px) {
     display: block;
     position: absolute;
@@ -225,10 +217,7 @@ body .sp_left {
     left: 0;
     font-size: 0;
   }
-
   @media (width < 768px) {
-    position: absolute;
-    top: 2rem;
     right: calc(50% + 10em);
     width: 5em;
   }
@@ -239,16 +228,14 @@ body .sp_left {
 .universal-footer .universal-footer__col-main {
   margin: 0 1rem;
   padding-top: 0;
-  font-size: 1rem;
+  font-size: 2rem;
   line-height: 2rem;
   line-height: 1.5rem;
-  line-height: 2;
-  @media (width < 768px) {
-    font-size: 2rem;
-    line-height: 1.5;
-  }
+  line-height: 1.5;
   @media (width >= 768px) {
     padding-top: 0.9rem;
+    font-size: 1rem;
+    line-height: 2;
   }
 }
 .universal-footer .universal-footer__col-main a {
@@ -256,10 +243,7 @@ body .sp_left {
   text-decoration: none;
 }
 .universal-footer .universal-footer__col-main p {
-  margin-top: 1rem;
-  @media (width < 768px) {
-    margin-top: 2rem;
-  }
+  margin-top: 2rem;
   @media (width >= 768px) {
     margin-top: 0;
   }
@@ -272,8 +256,11 @@ body .sp_left {
 .universal-footer
   .universal-footer__col-main
   .universal-footer__col-main__definition-term {
+  display: block;
+  @media (width >= 768px) {
+    display: inline-block;
+  }
   @media (width < 768px) {
-    display: block;
     margin-bottom: 0.5rem;
   }
 }
@@ -298,8 +285,9 @@ body .sp_left {
 .universal-footer
   .universal-footer__col-main
   .universal-footer__col-main__list {
-  @media (width < 768px) {
-    display: inline;
+  display: inline;
+  @media (width >= 768px) {
+    display: inline-block;
   }
 }
 .universal-footer
@@ -379,29 +367,29 @@ section.sec01 {
   --ornament-ratio: 3840 / 814;
   --ornament-flip: -1;
   /* 高さの約70%をセクション下へ出し、締めの一文が丘の上に乗る */
-  --ornament-padding: 14.95%;
+  --ornament-padding: 25.3%;
   background-image:
-    url(../img/ny/intro-bg-ume.png),
-    linear-gradient(to bottom, #feeadc 0%, #fffaf0 10rem);
+  url(../img/ny/intro-bg-ume.png),
+  linear-gradient(to bottom, #feeadc 0%, #fffaf0 10rem);
   /* 1920幅のカンプでは、梅の原点が本文より34px上 */
-  background-position:
-    center calc(10rem - 1.770833vw),
-    top center;
+  background-position: top center, top center;
   background-size:
-    100% auto,
-    100% 10rem;
+  100% auto,
+  100% 10rem;
   background-repeat: no-repeat;
   color: #542819;
   font-family: "Zen Maru Gothic", sans-serif;
-  @media (width >= 1920px) {
+  /* ポッケの足元から丘が始まる。締めの一文にはかぶせない */
+  @media (width >= 768px) {
+    --ornament-padding: 14.95%;
     background-position:
-      center 6.6rem,
-      top center;
+    center calc(10rem - 1.770833vw),
+    top center;
   }
-  @media (width < 768px) {
-    /* ポッケの足元から丘が始まる。締めの一文にはかぶせない */
-    --ornament-padding: 25.3%;
-    background-position: top center, top center;
+  @media (width >= 1920px) {
+  background-position:
+  center 6.6rem,
+  top center;
   }
 }
 .sec01 .bg {
@@ -424,21 +412,19 @@ section.sec01 {
     align-items: center;
     gap: 1em;
   }
-
   @media (width < 768px) {
     position: relative;
   }
 }
 .sec01 .box01 .img {
+  width: 10.4rem;
   @media (width >= 768px) {
     width: 13.4rem;
   }
-
   @media (width < 768px) {
     position: absolute;
     right: 5rem;
     bottom: -20rem;
-    width: 10.4rem;
   }
 }
 .sec01 .box02 {
@@ -493,18 +479,19 @@ section.sec01 {
   }
 }
 .campaign-menu {
-  padding: 2rem 4rem 4rem;
-  @media (width < 768px) {
-    padding: 4rem;
+  padding: 4rem;
+  @media (width >= 768px) {
+    padding: 2rem 4rem 4rem;
   }
 }
 .campaign-menu .heading {
-  width: 80rem;
+  width: 100%;
   max-width: 100%;
   margin: 0 auto 3rem;
-  @media (width < 768px) {
-    width: 100%;
-    margin-bottom: 3.2rem;
+  margin-bottom: 3.2rem;
+  @media (width >= 768px) {
+    width: 80rem;
+    margin: 0 auto 3rem;
   }
 }
 .campaign-menu .heading img {
@@ -513,16 +500,16 @@ section.sec01 {
 }
 .campaign-menu .cards {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 2.5rem;
-  max-width: 118.7rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem 1.7rem;
+  max-width: none;
   margin: 0 auto;
   padding: 0;
   list-style: none;
-  @media (width < 768px) {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.6rem 1.7rem;
-    max-width: none;
+  @media (width >= 768px) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2.5rem;
+    max-width: 118.7rem;
   }
 }
 .campaign-menu .cards a {
@@ -549,26 +536,27 @@ section.sec02 {
 }
 .sec02 .body {
   position: relative;
-  margin-top: -6.5vw;
+  margin-top: -23.2vw;
   background-color: #fee7da;
-  background-image: url(../img/ny/04decoration-point-back_pc.webp);
-  background-position: center 12rem;
+  background-image: url(../img/ny/04decoration-point-back_sp.webp);
+  background-position: center 30rem;
   background-size: 100% auto;
   background-repeat: no-repeat;
   padding-top: 0.1rem;
-  @media (width < 768px) {
-    margin-top: -23.2vw;
-    background-image: url(../img/ny/04decoration-point-back_sp.webp);
-    background-position: center 30rem;
+  @media (width >= 768px) {
+    margin-top: -6.5vw;
+    background-image: url(../img/ny/04decoration-point-back_pc.webp);
+    background-position: center 12rem;
   }
 }
 .sec02 .heading {
-  width: 84rem;
+  width: 67rem;
   max-width: 100%;
   margin: -8vw auto 0;
-  @media (width < 768px) {
-    width: 67rem;
-    margin-top: -4rem;
+  margin-top: -4rem;
+  @media (width >= 768px) {
+    width: 84rem;
+    margin: -8vw auto 0;
   }
 }
 .sec02 .heading img,
@@ -579,18 +567,19 @@ section.sec02 {
   height: auto;
 }
 .sec02 .count-box {
-  width: 72rem;
+  width: 62rem;
   max-width: 100%;
   margin: 3rem auto 0;
   border: 0.3rem solid #e4c99a;
   border-radius: 4rem;
   background: #fff8ee;
-  padding: 3.6rem 3rem 3rem;
+  padding: 4rem 2rem 3rem;
   text-align: center;
-  @media (width < 768px) {
-    width: 62rem;
-    margin-top: 2rem;
-    padding: 4rem 2rem 3rem;
+  margin-top: 2rem;
+  @media (width >= 768px) {
+    width: 72rem;
+    padding: 3.6rem 3rem 3rem;
+    margin: 3rem auto 0;
   }
 }
 .sec02 .count-box .txt01 {
@@ -602,10 +591,10 @@ section.sec02 {
   max-width: 100%;
   margin: 3rem auto 0;
   color: #7d695b;
-  font-size: 1.5rem;
+  font-size: 2.2rem;
   line-height: 1.75;
-  @media (width < 768px) {
-    font-size: 2.2rem;
+  @media (width >= 768px) {
+    font-size: 1.5rem;
   }
 }
 .sec02 .notes p {
@@ -622,12 +611,13 @@ section.sec02 {
   margin: 4rem auto 0;
 }
 .sec02 .bonus {
-  width: 117.3rem;
+  width: 64.5rem;
   max-width: 100%;
   margin: -2rem auto 0;
-  @media (width < 768px) {
-    width: 64.5rem;
-    margin-top: 0;
+  margin-top: 0;
+  @media (width >= 768px) {
+    width: 117.3rem;
+    margin: -2rem auto 0;
   }
 }
 .sec02 .more {
@@ -669,12 +659,12 @@ section.sec02 {
 }
 .midashi01 .img {
   position: absolute;
-  bottom: 3rem;
-  left: -19rem;
-  @media (width < 768px) {
+  bottom: 8rem;
+  left: -3.5rem;
+  @media (width >= 768px) {
     position: absolute;
-    bottom: 8rem;
-    left: -3.5rem;
+    bottom: 3rem;
+    left: -19rem;
   }
 }
 .midashi01 .txt {
@@ -702,9 +692,9 @@ section.sec02 {
 .sec03 {
   position: relative;
   background-color: #fff0e7;
-  padding: 6rem 0 10rem;
-  @media (width < 768px) {
-    padding: 4rem 0 8rem;
+  padding: 4rem 0 8rem;
+  @media (width >= 768px) {
+    padding: 6rem 0 10rem;
   }
 }
 .sec03 .bg-left {
@@ -730,11 +720,11 @@ section.sec02 {
   pointer-events: none;
 }
 .sec03 .heading {
-  width: 120rem;
+  width: 67rem;
   max-width: 100%;
   margin: 0 auto;
-  @media (width < 768px) {
-    width: 67rem;
+  @media (width >= 768px) {
+    width: 120rem;
   }
 }
 .sec03 .heading img,
@@ -745,12 +735,13 @@ section.sec02 {
 }
 .sec03 .coupon {
   position: relative;
-  width: 109.5rem;
+  width: 67rem;
   max-width: 100%;
   margin: 3rem auto 0;
-  @media (width < 768px) {
-    width: 67rem;
-    margin-top: 2rem;
+  margin-top: 2rem;
+  @media (width >= 768px) {
+    width: 109.5rem;
+    margin: 3rem auto 0;
   }
 }
 .sec03 .coupon-in {
@@ -769,61 +760,61 @@ section.sec02 {
 .sec03 .limit {
   margin: 0;
   font-weight: 700;
-  font-size: 2.2rem;
+  font-size: 2.6rem;
   letter-spacing: 0.14em;
-  @media (width < 768px) {
-    font-size: 2.6rem;
+  @media (width >= 768px) {
+    font-size: 2.2rem;
   }
 }
 .sec03 .off {
   margin: 0.6rem 0 0;
   color: #e53223;
   font-weight: 900;
-  font-size: 5.4rem;
+  font-size: 5.6rem;
   line-height: 1.15;
   letter-spacing: 0.04em;
-  @media (width < 768px) {
-    font-size: 5.6rem;
+  @media (width >= 768px) {
+    font-size: 5.4rem;
   }
 }
 .sec03 .code {
   width: 92%;
-  margin-top: 1.6rem;
-  padding: 0.8rem 2rem 1rem;
+  margin-top: 1.4rem;
+  padding: 1rem 1.6rem 1.2rem;
   border-radius: 1.2rem;
   background: #fbf3e4;
-  @media (width < 768px) {
-    margin-top: 1.4rem;
-    padding: 1rem 1.6rem 1.2rem;
+  @media (width >= 768px) {
+    margin-top: 1.6rem;
+    padding: 0.8rem 2rem 1rem;
   }
 }
 .sec03 .code p {
   margin: 0;
   font-weight: 700;
-  font-size: 1.6rem;
+  font-size: 2.2rem;
   line-height: 1.4;
-  @media (width < 768px) {
-    font-size: 2.2rem;
+  @media (width >= 768px) {
+    font-size: 1.6rem;
   }
 }
 .sec03 .code .num {
   color: #e53223;
   font-weight: 900;
-  font-size: 4.4rem;
+  font-size: 4.8rem;
   line-height: 1.15;
   letter-spacing: 0.06em;
-  @media (width < 768px) {
-    font-size: 4.8rem;
+  @media (width >= 768px) {
+    font-size: 4.4rem;
   }
 }
 .sec03 .period,
 .sec03 .target {
   margin: 0.8rem 0 0;
   font-weight: 700;
-  font-size: 1.7rem;
+  font-size: 2.2rem;
   line-height: 1.5;
-  @media (width < 768px) {
-    font-size: 2.2rem;
+  @media (width >= 768px) {
+    font-size: 1.7rem;
   }
 }
 .sec03 .howto {
@@ -831,12 +822,13 @@ section.sec02 {
   max-width: 100%;
   margin: 3rem auto 0;
   color: #5a3318;
-  font-size: 1.5rem;
+  font-size: 2.2rem;
   line-height: 1.75;
   text-align: center;
-  @media (width < 768px) {
-    margin-top: 2.4rem;
-    font-size: 2.2rem;
+  margin-top: 2.4rem;
+  @media (width >= 768px) {
+    font-size: 1.5rem;
+    margin: 3rem auto 0;
   }
 }
 .sec03 .howto p {
@@ -845,9 +837,9 @@ section.sec02 {
 .sec03 .howto-lead {
   margin-bottom: 1.4rem;
   font-weight: 700;
-  font-size: 1.8rem;
-  @media (width < 768px) {
-    font-size: 2.6rem;
+  font-size: 2.6rem;
+  @media (width >= 768px) {
+    font-size: 1.8rem;
   }
 }
 .sec03 .howto-lead span {
@@ -856,14 +848,15 @@ section.sec02 {
 .sec03 .cards {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 4rem 3.2rem;
+  gap: 2.4rem 1.2rem;
   max-width: 120rem;
   margin: 5rem auto 0;
   padding: 0;
   list-style: none;
-  @media (width < 768px) {
-    gap: 2.4rem 1.2rem;
-    margin-top: 4rem;
+  margin-top: 4rem;
+  @media (width >= 768px) {
+    gap: 4rem 3.2rem;
+    margin: 5rem auto 0;
   }
 }
 .sec03 .card {
@@ -871,14 +864,15 @@ section.sec02 {
   display: flex;
   flex-direction: column;
   align-items: center;
-  aspect-ratio: 1169 / 1516;
+  aspect-ratio: 626 / 836;
   background: url(../img/ny/05coupon-frame_pc.webp) center / 100% 100% no-repeat;
-  padding: 34% 7% 6%;
+  padding: 16% 4% 4%;
   text-align: center;
-  @media (width < 768px) {
-    aspect-ratio: 626 / 836;
-    background-image: url(../img/ny/05coupon-frame_sp.webp);
-    padding: 16% 4% 4%;
+  background-image: url(../img/ny/05coupon-frame_sp.webp);
+  @media (width >= 768px) {
+    aspect-ratio: 1169 / 1516;
+    padding: 34% 7% 6%;
+    background: url(../img/ny/05coupon-frame_pc.webp) center / 100% 100% no-repeat;
   }
 }
 .sec03 .card .osusume {
@@ -904,45 +898,47 @@ section.sec02 {
 }
 .sec03 .card .date p {
   position: absolute;
-  top: 34%;
-  right: 16%;
-  left: 22%;
+  top: 32%;
+  right: 14%;
+  left: 24%;
   margin: 0;
   color: #c45a12;
   font-weight: 700;
-  font-size: 1.4rem;
+  font-size: 1.5rem;
   line-height: 1.25;
-  @media (width < 768px) {
-    top: 32%;
-    right: 14%;
-    left: 24%;
-    font-size: 1.5rem;
+  @media (width >= 768px) {
+    top: 34%;
+    right: 16%;
+    left: 22%;
+    font-size: 1.4rem;
   }
 }
 .sec03 .card h3 {
-  position: absolute;
-  top: 6%;
-  right: 4%;
-  left: 32%;
+  position: relative;
+  top: auto;
+  right: auto;
+  left: auto;
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 14%;
-  margin: 0;
+  height: auto;
+  margin: 0 0 0.8rem 28%;
   color: #e53223;
   font-weight: 700;
   font-size: 1.8rem;
   line-height: 1.35;
-  @media (width < 768px) {
-    position: relative;
-    top: auto;
-    right: auto;
-    left: auto;
-    width: auto;
-    height: auto;
-    min-height: 7rem;
-    margin: 0 0 0.8rem 28%;
+  @media (width >= 768px) {
+    position: absolute;
+    top: 6%;
+    right: 4%;
+    left: 32%;
+    height: 14%;
+    margin: 0;
     font-size: 1.8rem;
+  }
+  @media (width < 768px) {
+    width: auto;
+    min-height: 7rem;
   }
 }
 .sec03 .card .photo {
@@ -971,10 +967,10 @@ section.sec02 {
 .sec03 .card .point p {
   margin: 0;
   color: #5a3318;
-  font-size: 1.3rem;
+  font-size: 1.7rem;
   line-height: 1.45;
-  @media (width < 768px) {
-    font-size: 1.7rem;
+  @media (width >= 768px) {
+    font-size: 1.3rem;
   }
 }
 .sec03 .card .point .label {
@@ -985,16 +981,16 @@ section.sec02 {
 }
 .sec03 .card .point .note {
   color: #e53223;
-  font-size: 1.1rem;
-  @media (width < 768px) {
-    font-size: 1.4rem;
+  font-size: 1.4rem;
+  @media (width >= 768px) {
+    font-size: 1.1rem;
   }
 }
 .sec03 .card .pokke {
   flex: none;
-  width: 7.6rem;
-  @media (width < 768px) {
-    width: 8rem;
+  width: 8rem;
+  @media (width >= 768px) {
+    width: 7.6rem;
   }
 }
 .sec03 .card .apply {
@@ -1006,43 +1002,44 @@ section.sec02 {
   margin: 5rem 0 0;
   color: #5a3318;
   font-weight: 700;
-  font-size: 2.6rem;
+  font-size: 3rem;
   line-height: 1.5;
   text-align: center;
-  @media (width < 768px) {
-    margin-top: 4rem;
-    font-size: 3rem;
+  margin-top: 4rem;
+  @media (width >= 768px) {
+    font-size: 2.6rem;
+    margin: 5rem 0 0;
   }
 }
 .sec03 .more {
   display: block;
-  width: 76rem;
+  width: 62rem;
   max-width: 100%;
   margin: 2rem auto 0;
-  @media (width < 768px) {
-    width: 62rem;
+  @media (width >= 768px) {
+    width: 76rem;
   }
 }
 .anniversary {
   position: relative;
   z-index: 10;
   container-type: inline-size;
-  padding: 6rem 0 12rem;
+  padding: 4rem 0 10rem;
   background-color: #fffaf0;
   background-image: url(../img/ny/06anniversary-back_pc.webp);
   background-repeat: repeat;
-  background-size: 100rem auto;
-  @media (width < 768px) {
-    padding: 4rem 0 10rem;
-    background-size: 75rem auto;
+  background-size: 75rem auto;
+  @media (width >= 768px) {
+    padding: 6rem 0 12rem;
+    background-size: 100rem auto;
   }
 }
 .anniversary .heading {
-  width: 120rem;
+  width: 67rem;
   max-width: 100%;
   margin: 0 auto;
-  @media (width < 768px) {
-    width: 67rem;
+  @media (width >= 768px) {
+    width: 120rem;
   }
 }
 .anniversary .heading img,
@@ -1057,30 +1054,31 @@ section.sec02 {
 .anniversary .panel {
   display: grid;
   position: relative;
-  grid-template-columns: minmax(0, 45.7rem) minmax(22rem, 1fr);
+  grid-template-columns: 1fr;
   align-items: center;
-  gap: 4rem;
+  gap: 2rem;
   max-width: 112rem;
   margin: 4rem auto 0;
-  padding: 4.5rem 5rem;
+  padding: 3rem 2.4rem 3.6rem;
   border-radius: 2rem;
   background: #fff;
+  margin-top: 3rem;
   @container (width < 120rem) {
-    grid-template-columns: 1fr;
+  grid-template-columns: 1fr;
   }
-  @media (width < 768px) {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-    margin-top: 3rem;
-    padding: 3rem 2.4rem 3.6rem;
+  @media (width >= 768px) {
+    grid-template-columns: minmax(0, 45.7rem) minmax(22rem, 1fr);
+    gap: 4rem;
+    padding: 4.5rem 5rem;
+    margin: 4rem auto 0;
   }
 }
 .anniversary .photo {
   width: 100%;
-  max-width: 45.7rem;
+  max-width: none;
   margin: 0 auto;
-  @media (width < 768px) {
-    max-width: none;
+  @media (width >= 768px) {
+    max-width: 45.7rem;
   }
 }
 .anniversary .photo img {
@@ -1103,31 +1101,32 @@ section.sec02 {
   margin: 2rem 0 0;
   color: #5a3318;
   font-weight: 700;
-  font-size: 1.6rem;
+  font-size: 2.2rem;
   line-height: 1.5;
-  @media (width < 768px) {
-    font-size: 2.2rem;
+  @media (width >= 768px) {
+    font-size: 1.6rem;
   }
 }
 .anniversary .period {
   margin: 0.2rem 0 0;
   color: #5a3318;
   font-weight: 700;
-  font-size: 1.8rem;
+  font-size: 2.4rem;
   line-height: 1.5;
   white-space: nowrap;
-  @media (width < 768px) {
-    font-size: 2.4rem;
+  @media (width >= 768px) {
+    font-size: 1.8rem;
   }
 }
 .anniversary .apply {
   display: block;
-  width: 100%;
+  width: 55rem;
   max-width: 56rem;
   margin: 2.4rem auto 0;
-  @media (width < 768px) {
-    width: 55rem;
-    margin-top: 2rem;
+  margin-top: 2rem;
+  @media (width >= 768px) {
+    width: 100%;
+    margin: 2.4rem auto 0;
   }
 }
 .anniversary .deco {
@@ -1136,23 +1135,23 @@ section.sec02 {
   pointer-events: none;
 }
 .anniversary .deco-berry {
-  top: -3rem;
-  right: -2rem;
-  width: 17.4rem;
-  @media (width < 768px) {
-    top: -2rem;
-    right: -1rem;
-    width: 14rem;
+  top: -2rem;
+  right: -1rem;
+  width: 14rem;
+  @media (width >= 768px) {
+    top: -3rem;
+    right: -2rem;
+    width: 17.4rem;
   }
 }
 .anniversary .deco-leaf {
-  bottom: -4rem;
-  left: -4rem;
-  width: 21.4rem;
-  @media (width < 768px) {
-    bottom: -3rem;
-    left: -2rem;
-    width: 16rem;
+  bottom: -3rem;
+  left: -2rem;
+  width: 16rem;
+  @media (width >= 768px) {
+    bottom: -4rem;
+    left: -4rem;
+    width: 21.4rem;
   }
 }
 .kazari01 {
@@ -1179,13 +1178,13 @@ section.sec02 {
   transform: translate(-50%, -50%);
   z-index: 2;
   background: url(../img/bg02.webp) center center / contain no-repeat;
-  width: 14.8rem;
-  height: 14.8rem;
+  width: 10.7rem;
+  height: 10.7rem;
   pointer-events: none;
   content: "";
-  @media (width < 768px) {
-    width: 10.7rem;
-    height: 10.7rem;
+  @media (width >= 768px) {
+    width: 14.8rem;
+    height: 14.8rem;
   }
 }
 /* ul.item-list */
@@ -1210,23 +1209,23 @@ ul.item-list > li .day {
   left: 0;
   justify-content: center;
   align-items: center;
-  width: 10.5rem;
-  height: 10.5rem;
+  width: 9.1rem;
+  height: 9.1rem;
   color: #fff;
   font-weight: 900;
   line-height: 1.3;
   text-align: center;
-  @media (width < 768px) {
-    width: 9.1rem;
-    height: 9.1rem;
+  @media (width >= 768px) {
+    width: 10.5rem;
+    height: 10.5rem;
   }
 }
 ul.item-list > li .content-box {
   position: absolute;
-  padding: 7.5% 10% 0 15%;
+  padding: 13% 1% 1% 5%;
   width: 100%;
-  @media (width < 768px) {
-    padding: 13% 1% 1% 5%;
+  @media (width >= 768px) {
+    padding: 7.5% 10% 0 15%;
   }
 }
 ul.item-list > li .content-box .cap {
@@ -1286,28 +1285,29 @@ ul.item-list > li .content-box .img img {
 .sec04 {
   position: relative;
   z-index: 10;
-  background-image: url(../img/ny/07daily-back_pc.webp);
-  background-position: center -20rem;
-  background-size: 192rem auto;
+  background-image: url(../img/ny/07daily-back_sp.webp);
+  background-position: center top;
+  background-size: 100% auto;
   background-repeat: no-repeat;
   background-color: #fee0d6;
-  padding: 2.4rem 0 12rem;
+  padding: 3rem 0 8rem;
   color: #4f2d1f;
   font-family: "Zen Maru Gothic", sans-serif;
-  @media (width < 768px) {
-    background-image: url(../img/ny/07daily-back_sp.webp);
-    background-position: center top;
-    background-size: 100% auto;
-    padding: 3rem 0 8rem;
+  @media (width >= 768px) {
+    background-image: url(../img/ny/07daily-back_pc.webp);
+    background-position: center -20rem;
+    background-size: 192rem auto;
+    padding: 2.4rem 0 12rem;
   }
 }
 .sec04 .heading {
   margin: 0 auto -5.7rem;
-  width: 139.1rem;
+  width: 67rem;
   max-width: 100%;
-  @media (width < 768px) {
-    margin-bottom: -3.4rem;
-    width: 67rem;
+  margin-bottom: -3.4rem;
+  @media (width >= 768px) {
+    width: 139.1rem;
+    margin: 0 auto -5.7rem;
   }
 }
 .sec04 .heading img,
@@ -1320,25 +1320,27 @@ ul.item-list > li .content-box .img img {
   container-type: inline-size;
   margin: 0 auto;
   background: url(../img/ny/07daily-content_pc.webp) center / 100% 100%
-    no-repeat;
-  aspect-ratio: 2428 / 1412;
-  width: 121.2rem;
+  no-repeat;
+  aspect-ratio: 1360 / 1875;
+  width: 67.8rem;
   max-width: 100%;
-  @media (width < 768px) {
-    background-image: url(../img/ny/07daily-content_sp.webp);
-    aspect-ratio: 1360 / 1875;
-    width: 67.8rem;
+  background-image: url(../img/ny/07daily-content_sp.webp);
+  @media (width >= 768px) {
+    aspect-ratio: 2428 / 1412;
+    width: 121.2rem;
+    background: url(../img/ny/07daily-content_pc.webp) center / 100% 100%
+    no-repeat;
   }
 }
 .sec04 .photo {
   position: absolute;
-  top: 18.6%;
-  left: 6.6%;
-  width: 30.45%;
-  @media (width < 768px) {
-    top: 4.9%;
-    left: 32.6%;
-    width: 35.5%;
+  top: 4.9%;
+  left: 32.6%;
+  width: 35.5%;
+  @media (width >= 768px) {
+    top: 18.6%;
+    left: 6.6%;
+    width: 30.45%;
   }
 }
 .sec04 .photo img {
@@ -1347,69 +1349,72 @@ ul.item-list > li .content-box .img img {
 .sec04 .info {
   display: flex;
   position: absolute;
-  top: 15.2%;
-  left: 45.88%;
+  top: 38.5%;
+  left: 8%;
   flex-direction: column;
   align-items: center;
-  width: 47.61%;
-  height: 77.6%;
+  width: 84%;
+  height: 54%;
   text-align: center;
-  @media (width < 768px) {
-    top: 38.5%;
-    left: 8%;
-    width: 84%;
-    height: 54%;
+  @media (width >= 768px) {
+    top: 15.2%;
+    left: 45.88%;
+    width: 47.61%;
+    height: 77.6%;
   }
 }
 .sec04 .badge {
   margin: 0;
   color: #ec596f;
   font-weight: 700;
-  font-size: 3.4cqi;
+  font-size: 4.7cqi;
   line-height: 1.2;
-  @media (width < 768px) {
-    font-size: 4.7cqi;
+  @media (width >= 768px) {
+    font-size: 3.4cqi;
   }
 }
 .sec04 .lead {
   margin: 2.2cqi 0 0;
   font-weight: 700;
-  font-size: 2.35cqi;
-  line-height: 1.7;
-  @media (width < 768px) {
-    margin-top: 3.2cqi;
-    font-size: 3.6cqi;
-    line-height: 1.6;
+  font-size: 3.6cqi;
+  line-height: 1.6;
+  margin-top: 3.2cqi;
+  @media (width >= 768px) {
+    font-size: 2.35cqi;
+    line-height: 1.7;
+    margin: 2.2cqi 0 0;
   }
 }
 .sec04 .prize {
   margin: 2.4cqi 0 0;
   font-weight: 700;
-  font-size: 4.6cqi;
+  font-size: 6.6cqi;
   line-height: 1.2;
-  @media (width < 768px) {
-    margin-top: 3cqi;
-    font-size: 6.6cqi;
+  margin-top: 3cqi;
+  @media (width >= 768px) {
+    font-size: 4.6cqi;
+    margin: 2.4cqi 0 0;
   }
 }
 .sec04 .period-label {
   margin: 2.6cqi 0 0;
   font-weight: 700;
-  font-size: 2.15cqi;
+  font-size: 3.3cqi;
   line-height: 1.4;
-  @media (width < 768px) {
-    margin-top: 3.4cqi;
-    font-size: 3.3cqi;
+  margin-top: 3.4cqi;
+  @media (width >= 768px) {
+    font-size: 2.15cqi;
+    margin: 2.6cqi 0 0;
   }
 }
 .sec04 .period {
   margin: 0.4cqi 0 0;
   font-weight: 700;
-  font-size: 2.15cqi;
+  font-size: 3.3cqi;
   line-height: 1.4;
   white-space: nowrap;
-  @media (width < 768px) {
-    font-size: 3.3cqi;
+  @media (width >= 768px) {
+    font-size: 2.15cqi;
   }
 }
 .sec04 .apply {
@@ -1418,19 +1423,19 @@ ul.item-list > li .content-box .img img {
   justify-content: center;
   align-items: center;
   margin-top: auto;
-  border-radius: 1.2rem;
+  border-radius: 1.6rem;
   background: #ed586d;
   width: 100%;
-  height: 7.26cqi;
+  height: 14cqi;
   color: #fff;
   font-weight: 700;
-  font-size: 2.2cqi;
+  font-size: 3.6cqi;
   letter-spacing: 0.08em;
   text-decoration: none;
-  @media (width < 768px) {
-    border-radius: 1.6rem;
-    height: 14cqi;
-    font-size: 3.6cqi;
+  @media (width >= 768px) {
+    border-radius: 1.2rem;
+    height: 7.26cqi;
+    font-size: 2.2cqi;
   }
 }
 .sec04 .chevron {
@@ -1444,25 +1449,27 @@ ul.item-list > li .content-box .img img {
   margin: 4.8rem auto 0;
   border-radius: 1.6rem;
   background: #fff9f2;
-  padding: 4.2rem 5.6rem 3.6rem;
-  width: 121.2rem;
+  padding: 3.2rem 2.8rem 2.8rem;
+  width: 67.8rem;
   max-width: 100%;
-  @media (width < 768px) {
-    margin-top: 3.2rem;
-    padding: 3.2rem 2.8rem 2.8rem;
-    width: 67.8rem;
+  margin-top: 3.2rem;
+  @media (width >= 768px) {
+    padding: 4.2rem 5.6rem 3.6rem;
+    width: 121.2rem;
+    margin: 4.8rem auto 0;
   }
 }
 .sec04 .caution-title {
   margin: 0 0 1.6rem;
   color: #b3202c;
   font-weight: 700;
-  font-size: 2.2rem;
+  font-size: 3rem;
   line-height: 1.4;
   text-align: center;
-  @media (width < 768px) {
-    margin-bottom: 1.6rem;
-    font-size: 3rem;
+  margin-bottom: 1.6rem;
+  @media (width >= 768px) {
+    font-size: 2.2rem;
+    margin: 0 0 1.6rem;
   }
 }
 .sec04 .caution ul {
@@ -1470,12 +1477,12 @@ ul.item-list > li .content-box .img img {
   padding: 0;
   color: #71655d;
   font-weight: 500;
-  font-size: 1.6rem;
-  line-height: 1.75;
+  font-size: 2.2rem;
+  line-height: 1.7;
   list-style: none;
-  @media (width < 768px) {
-    font-size: 2.2rem;
-    line-height: 1.7;
+  @media (width >= 768px) {
+    font-size: 1.6rem;
+    line-height: 1.75;
   }
 }
 .sec04 .caution li + li {
@@ -1492,16 +1499,16 @@ ul.item-list02 {
 ul.item-list02:before {
   display: block;
   position: absolute;
-  top: -5.5rem;
-  left: -14rem;
+  top: -17rem;
+  left: 4rem;
   background: url(../img/img20.webp) center center / contain no-repeat;
   width: 11.7rem;
   height: 19rem;
   pointer-events: none;
   content: "";
-  @media (width < 768px) {
-    top: -17rem;
-    left: 4rem;
+  @media (width >= 768px) {
+    top: -5.5rem;
+    left: -14rem;
     width: 11.7rem;
     height: 19rem;
   }
@@ -1537,11 +1544,11 @@ ul.item-list02 > li .content-box {
   left: 0;
   justify-content: center;
   align-items: center;
-  padding: 20% 2% 1%;
+  padding: 18% 5% 1% 1%;
   width: 100%;
   height: 100%;
-  @media (width < 768px) {
-    padding: 18% 5% 1% 1%;
+  @media (width >= 768px) {
+    padding: 20% 2% 1%;
   }
 }
 ul.item-list02 > li .content-box .cap {
@@ -1614,7 +1621,6 @@ ul.circle-list > li {
     max-width: 85vw;
   }
 }
-
 /* 
 =================================================================================
 
@@ -1630,7 +1636,6 @@ ul.circle-list > li {
   background: #000 !important;
 }
 /* ▲ black ▲ */
-
 /* ▼ brown ▼ */
 .brown {
   color: #2f1411 !important;
@@ -1639,7 +1644,6 @@ ul.circle-list > li {
   background: #2f1411 !important;
 }
 /* ▲ brown ▲ */
-
 /* ▼ red ▼ */
 .red {
   color: #e53223 !important;
@@ -1648,7 +1652,6 @@ ul.circle-list > li {
   background: #e53223 !important;
 }
 /* ▲ red ▲ */
-
 /* ▼ white ▼ */
 .white {
   color: #fff !important;
@@ -1657,7 +1660,6 @@ ul.circle-list > li {
   background: #fff !important;
 }
 /* ▲ white ▲ */
-
 /* 
 =================================================================================
 
@@ -1680,7 +1682,6 @@ ul.circle-list > li {
 .m {
   font-weight: 500;
 }
-
 /* googleマテリアルアイコン */
 body .material-symbols-outlined {
   vertical-align: baseline;
@@ -1691,7 +1692,6 @@ a.link {
   color: #e33224;
   text-decoration: underline;
 }
-
 /* 
 =================================================================================
 
@@ -1699,7 +1699,6 @@ a.link {
 
 =================================================================================
 */
-
 /* ▼ btn01 ▼ */
 .btn01 > a {
   display: flex;
@@ -1713,7 +1712,6 @@ a.link {
   line-height: 1.5;
 }
 /* ▲ btn01 ▲ */
-
 /* ▼ btn03 ▼ */
 .btn03 {
   filter: drop-shadow(0px 0px 5px rgba(0, 0, 0, 0.3));
@@ -1756,7 +1754,6 @@ a.link {
   transform: translateX(0);
 }
 /* ▲ btn03 ▲ */
-
 /* ▼ btn04 ▼ */
 .btn04 {
   filter: drop-shadow(0px 0px 5px rgba(0, 0, 0, 0.3));
@@ -1831,7 +1828,6 @@ a.link {
   }
 }
 /* ▲ btn04 ▲ */
-
 /* ▼ btn05 ▼ */
 .btn05 {
   padding-bottom: 1rem;
@@ -1862,7 +1858,6 @@ a.link {
   font-size: 60%;
 }
 /* ▲ btn05 ▲ */
-
 /* ▼ btn06 ▼ */
 .btn06 {
 }
@@ -1893,7 +1888,6 @@ a.link {
   margin: auto;
 }
 /* ▲ btn06 ▲ */
-
 /* ▼ btn07 ▼ */
 .btn07 {
   padding-bottom: 1rem;
@@ -1925,7 +1919,6 @@ a.link {
   font-size: 60%;
 }
 /* ▲ btn07 ▲ */
-
 /* ▼ btn08 ▼ */
 .btn08 > a {
   display: flex;
@@ -1951,7 +1944,6 @@ a.link {
     0 0 2rem rgba(0, 220, 255, 0.5);
 }
 /* ▲ btn08 ▲ */
-
 /* ▼ btn09 ▼ */
 .btn09 > a {
   display: flex;
@@ -1973,11 +1965,9 @@ a.link {
   color: #fff;
   text-decoration: none;
 }
-
 .btn09 > a:hover {
   transform: scale(1.05);
 }
-
 /* グラデーションアニメーション */
 @keyframes gradientFlow {
   0% {
@@ -1988,7 +1978,6 @@ a.link {
   }
 }
 /* ▲ btn09 ▲ */
-
 /* 
 =================================================================================
 
@@ -2017,8 +2006,9 @@ header > .box {
   padding: 0 0 0 5rem;
   width: 100%;
   min-height: var(--hamburger-size);
-  @media (width < 768px) {
-    padding-right: 0;
+  padding-right: 0;
+  @media (width >= 768px) {
+    padding: 0 0 0 5rem;
   }
 }
 ul.header01 {
@@ -2064,12 +2054,9 @@ h1 a {
   width: 100%;
 }
 h1 img {
+  width: 144px;
   @media (width >= 768px) {
     width: 160px;
-  }
-
-  @media (width < 768px) {
-    width: 144px;
   }
 }
 /* 
@@ -2129,7 +2116,6 @@ ul.mega_area > li > a {
   border-bottom: none;
 }
 /* ▲ ul.mega_area ▲ */
-
 /* 
 =================================================================================
 
@@ -2137,7 +2123,6 @@ ul.mega_area > li > a {
 
 =================================================================================
 */
-
 /* ▼▼ トグルボタン ▼▼ */
 :root {
   --hamburger-size: 13rem; /* ハンバーガーアイコンサイズ */
@@ -2185,7 +2170,6 @@ ul.mega_area > li > a {
   transform: translateY(calc(var(--hamburger-size) * 0.2));
   font-size: calc(var(--hamburger-size) * 0.2);
 }
-
 /* オープン時 */
 body.open .toggle_btn {
   box-shadow: none;
@@ -2223,7 +2207,6 @@ body.open .toggle_btn span:nth-child(3):before {
 }
 /* ▲ ３ライン目をMENU/CLOSEという文字に変更 ▲ */
 /* ▲▲ トグルボタン ▲▲ */
-
 /* ▼ グローバルナビ ▼ */
 .gloval-nav {
   position: fixed;
@@ -2279,13 +2262,11 @@ body.open .toggle_btn span:nth-child(3):before {
 .gloval-nav ul.gloval_ul > li:nth-child(n + 10) {
   transition-delay: 0.9s;
 }
-
 .gloval-nav ul.gloval_ul > li > a {
   display: block;
   transition: color 0.6s ease;
   padding: 2rem 1em 2rem 0;
 }
-
 /* open時 */
 .open {
   overflow: hidden;
@@ -2304,7 +2285,6 @@ body.open .toggle_btn span:nth-child(3):before {
     opacity 0.9s ease;
 }
 /* ▲ グローバルナビ ▲ */
-
 /* ▼ アコーディオン ▼ */
 .ac_btn {
   display: block;
@@ -2335,7 +2315,6 @@ ul.sub_gloval_ul > li > a {
   padding: 0.75em 1em;
 }
 /* ▲ アコーディオン ▲ */
-
 /* ▼ 背景網掛け ▼ */
 .hamburger_bg {
   position: fixed;
@@ -2350,7 +2329,6 @@ ul.sub_gloval_ul > li > a {
   max-height: 100vh;
 }
 /* ▲ 背景網掛け ▲ */
-
 /* 
 =================================================================================
 
@@ -2382,7 +2360,6 @@ ul.pankuzu_list > li:not(:last-child):before {
 ul.pankuzu_list > li:last-child > a {
   pointer-events: none;
 }
-
 /* 
 =================================================================================
 
@@ -2390,7 +2367,6 @@ ul.pankuzu_list > li:last-child > a {
 
 =================================================================================
 */
-
 .loading {
   display: flex;
   position: fixed;
@@ -2404,12 +2380,10 @@ ul.pankuzu_list > li:last-child > a {
   height: 100%;
   pointer-events: all;
 }
-
 /* ローディングアニメーション */
 .loading img {
   animation: loadingRotate 2s linear infinite;
 }
-
 /* ローディングアイコンの回転アニメーション */
 @keyframes loadingRotate {
   0% {
@@ -2419,13 +2393,11 @@ ul.pankuzu_list > li:last-child > a {
     transform: rotate(360deg);
   }
 }
-
 /* ローディング完了後の状態 */
 .loading.loaded {
   opacity: 0;
   pointer-events: none;
 }
-
 /* 
 =================================================================================
 
@@ -2433,7 +2405,6 @@ ul.pankuzu_list > li:last-child > a {
 
 =================================================================================
 */
-
 .floatig_menu {
   position: sticky;
   bottom: 0;
@@ -2445,7 +2416,6 @@ ul.pankuzu_list > li:last-child > a {
   width: 100%;
   color: #fff;
 }
-
 /* 
 =================================================================================
 
@@ -2453,7 +2423,6 @@ ul.pankuzu_list > li:last-child > a {
 
 =================================================================================
 */
-
 .go_head {
   position: fixed;
   right: 5rem;
@@ -2466,11 +2435,11 @@ ul.pankuzu_list > li:last-child > a {
   overflow: hidden;
 }
 .nav_active .go_head {
-  bottom: 5rem;
+  bottom: 30vw;
   opacity: 1;
   filter: alpha(opacity=100);
-  @media (width < 768px) {
-    bottom: 30vw;
+  @media (width >= 768px) {
+    bottom: 5rem;
   }
 }
 .go_head > a {
@@ -2553,63 +2522,62 @@ ul.pankuzu_list > li:last-child > a {
   align-items: center;
   z-index: 1;
 }
-
 /* ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
 　▼▼　以降SP用　▼▼
 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ */
-
 .fs14 {
-  @media (width < 768px) {
+  font-size: 2.8rem !important;
+  @media (width >= 768px) {
+    font-size: 1.4rem !important;
+  }
+}
+.fs16 {
+  font-size: 3rem !important;
+  @media (width >= 768px) {
+    font-size: 1.6rem !important;
+  }
+}
+.fs20 {
+  font-size: 3.4rem !important;
+  @media (width >= 768px) {
+    font-size: 2rem !important;
+  }
+}
+.fs24 {
+  font-size: 3.6rem !important;
+  @media (width >= 768px) {
+    font-size: 2.4rem !important;
+  }
+}
+.fs28 {
+  font-size: 4.2rem !important;
+  @media (width >= 768px) {
     font-size: 2.8rem !important;
   }
 }
-
-.fs16 {
-  @media (width < 768px) {
+.fs30 {
+  font-size: 4.4rem !important;
+  @media (width >= 768px) {
     font-size: 3rem !important;
   }
 }
-
-.fs20 {
-  @media (width < 768px) {
-    font-size: 3.4rem !important;
-  }
-}
-
-.fs24 {
-  @media (width < 768px) {
-    font-size: 3.6rem !important;
-  }
-}
-
-.fs28 {
-  @media (width < 768px) {
-    font-size: 4.2rem !important;
-  }
-}
-
-.fs30 {
-  @media (width < 768px) {
-    font-size: 4.4rem !important;
-  }
-}
-
 .fs32 {
-  @media (width < 768px) {
-    font-size: 4.8rem !important;
+  font-size: 4.8rem !important;
+  @media (width >= 768px) {
+    font-size: 3.2rem !important;
   }
 }
-
 .fs40 {
-  @media (width < 768px) {
-    font-size: 5rem !important;
+  font-size: 5rem !important;
+  @media (width >= 768px) {
+    font-size: 4rem !important;
   }
 }
-
 .fs50 {
-  @media (width < 768px) {
-    font-size: 6rem !important;
+  font-size: 6rem !important;
+  @media (width >= 768px) {
+    font-size: 5rem !important;
   }
 }
