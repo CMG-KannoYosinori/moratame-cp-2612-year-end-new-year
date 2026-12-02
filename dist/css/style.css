@@ -139,15 +139,6 @@ body .sp_left {
     .right_box {
       display: none;
     }
-    .bottom_box {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      transform: translateY(50%);
-      z-index: 1;
-      width: 100%;
-      pointer-events: none;
-    }
     .catch img {
       width: 100%;
       height: auto;
