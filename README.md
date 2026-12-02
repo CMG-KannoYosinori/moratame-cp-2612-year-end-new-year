@@ -23,6 +23,12 @@ npm run preview
 
 `npm run build` で `dist/index.html` と `dist/login.html` を更新します。CSS・画像・JS も `dist/` にコピーされます。パスは相対のままなので、サブディレクトリに置いても `css/` `img/` `js/` を読めます。
 
+```sh
+npm run format:css
+```
+
+`style.css`、`common.css`、`news.css`、`contact.css` のプロパティを、外側の配置から内側の文字へ向かう視覚順（`concentric-css`）に並べます。`destyle.css` などのライブラリは対象外です。
+
 ## 編集する場所
 
 | 場所 | 内容 |
@@ -34,4 +40,4 @@ npm run preview
 
 `dist/` はビルド結果です。ここを直接直すと、次の `npm run build` で上書きされます。
 
-PC 表示は幅 768px 以上、それより狭い幅はスマホ表示です。
+PC 表示は幅 768px 以上、それより狭い幅はスマホ表示です。メディアクエリは対象セレクタの中に書き、`@media (width >= 768px)` と `@media (width < 768px)` を使います。
