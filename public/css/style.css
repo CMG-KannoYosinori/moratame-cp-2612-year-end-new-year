@@ -616,22 +616,10 @@ section.sec02 {
 .sec02 .notes .alert {
   color: #db4d54;
 }
-.sec02 .lead {
-  margin: 4rem 0 0;
-  color: #1a1a1a;
-  font-weight: 700;
-  font-size: 3.2rem;
-  line-height: 1.6;
-  text-align: center;
-  @media (width < 768px) {
-    margin-top: 4rem;
-    font-size: 3.4rem;
-  }
-}
 .sec02 .steps {
   width: 91rem;
   max-width: 100%;
-  margin: 1rem auto 0;
+  margin: 4rem auto 0;
 }
 .sec02 .bonus {
   width: 117.3rem;
