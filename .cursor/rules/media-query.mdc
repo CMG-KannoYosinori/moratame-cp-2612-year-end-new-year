@@ -1,0 +1,30 @@
+---
+description: メディアクエリは不等号の短い記法で、セレクタの中にネストする
+alwaysApply: true
+---
+
+# メディアクエリ
+
+PC は幅 768px 以上、SP はそれ未満。メディアクエリは対象セレクタの中に書き、幅は不等号で書く。
+
+- PC: `@media (width >= 768px)`
+- SP: `@media (width < 768px)`
+- 子要素も同じブロックの中にネストする
+
+```css
+.mv {
+  @media (width >= 768px) {
+    height: 121.5rem;
+
+    img {
+      width: 124rem;
+    }
+  }
+  @media (width < 768px) {
+    .catch img {
+      width: 100%;
+      height: auto;
+    }
+  }
+}
+```
