@@ -324,7 +324,7 @@ body .sp_left {
 どのブロックにも付けられる飾り。画像と位置はカスタムプロパティで渡す。
 
 <section class="sec02 ornament"> に対して:
-  --ornament-image: url(../img/ny/ornament-2.png);
+  --ornament-image: url(../img/ny/ornament-sheep-3.png);
   --ornament-ratio: 3840 / 920;
   --ornament-top / --ornament-right / --ornament-bottom / --ornament-left
   --ornament-width / --ornament-height
@@ -365,7 +365,7 @@ body .sp_left {
 */
 section.sec01 {
   position: relative;
-  --ornament-image: url(../img/ny/ornament-1.png);
+  --ornament-image: url(../img/ny/ornament-sheep-2.png);
   --ornament-ratio: 3840 / 814;
   --ornament-flip: -1;
   /* 高さの約70%をセクション下へ出し、締めの一文が丘の上に乗る */
