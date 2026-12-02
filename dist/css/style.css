@@ -93,6 +93,8 @@ body {
 }
 
 .mv {
+  position: relative;
+
   @media (width >= 768px) {
     display: flex;
     justify-content: center;
@@ -345,12 +347,56 @@ body {
 /* 
 =================================================================================
 
+▼▼▼　ornament　▼▼▼
+どのブロックにも付けられる飾り。画像と位置はカスタムプロパティで渡す。
+
+<section class="sec02 ornament"> に対して:
+  --ornament-image: url(../img/ny/ornament-2.png);
+  --ornament-ratio: 3840 / 920;
+  --ornament-top / --ornament-right / --ornament-bottom / --ornament-left
+  --ornament-width / --ornament-height
+  --ornament-flip: -1;       左右反転
+  --ornament-padding: 10%;   下にはみ出す分。% は幅基準
+
+=================================================================================
+*/
+.ornament {
+  position: relative;
+  z-index: 0;
+  padding-bottom: var(--ornament-padding, 0);
+}
+.ornament::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  top: var(--ornament-top, auto);
+  right: var(--ornament-right, auto);
+  bottom: var(--ornament-bottom, 0);
+  left: var(--ornament-left, 0);
+  width: var(--ornament-width, 100%);
+  height: var(--ornament-height, auto);
+  aspect-ratio: var(--ornament-ratio, auto);
+  transform: scaleX(var(--ornament-flip, 1));
+  background-image: var(--ornament-image);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+}
+/* 
+=================================================================================
+
 ▼▼▼　sec01　▼▼▼
 
 =================================================================================
 */
 section.sec01 {
   position: relative;
+  --ornament-image: url(../img/ny/ornament-1.png);
+  --ornament-ratio: 3840 / 814;
+  --ornament-flip: -1;
+  /* 高さの約70%をセクション下へ出し、締めの一文が丘の上に乗る */
+  --ornament-padding: 14.95%;
   background-image:
     url(../img/ny/intro-bg-ume.png), url(../img/ny/bg-cloud.png),
     linear-gradient(to bottom, #feeadc 0%, #fffaf1 10rem);
@@ -1363,9 +1409,6 @@ ol.header02 > li {
 }
 h1 a {
   display: inline-block;
-}
-.mv {
-  position: relative;
 }
 .mv picture,
 .mv img,
