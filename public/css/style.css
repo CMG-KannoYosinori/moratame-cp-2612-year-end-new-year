@@ -438,6 +438,14 @@ section.sec01 {
     width: 10.4rem;
   }
 }
+.sec01 .box02 {
+  @media (width < 768px) {
+    margin: 16.4rem 0 0;
+    font-weight: 700;
+    font-size: 4.2rem;
+    line-height: 1.85;
+  }
+}
 .sec01 .bg-left {
   @media (width >= 768px) {
     position: absolute;
