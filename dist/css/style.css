@@ -466,6 +466,54 @@ section.sec01 {
 /* 
 =================================================================================
 
+▼▼▼　キャンペーン目次　▼▼▼
+
+=================================================================================
+*/
+.campaign-menu {
+  background-color: #fffaf0;
+  padding: 2rem 4rem 4rem;
+  @media (width < 768px) {
+    padding: 4rem;
+  }
+}
+.campaign-menu .heading {
+  width: 80rem;
+  max-width: 100%;
+  margin: 0 auto 3rem;
+  @media (width < 768px) {
+    width: 100%;
+    margin-bottom: 3.2rem;
+  }
+}
+.campaign-menu .heading img {
+  width: 100%;
+  height: auto;
+}
+.campaign-menu .cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2.5rem;
+  max-width: 118.7rem;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+  @media (width < 768px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem 1.7rem;
+    max-width: none;
+  }
+}
+.campaign-menu .cards a {
+  display: block;
+}
+.campaign-menu .cards img {
+  width: 100%;
+  height: auto;
+}
+/* 
+=================================================================================
+
 ▼▼▼　sec02　▼▼▼
 
 =================================================================================
