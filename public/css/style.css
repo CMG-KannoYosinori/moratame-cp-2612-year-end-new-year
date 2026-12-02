@@ -1508,11 +1508,11 @@ ul.item-list > li .content-box .img img {
   }
 }
 .sec04 .prize {
-  margin: 2.4cqi 0 0;
+  margin: 0 0 0;
   font-family: "Zen Maru Gothic", sans-serif;
   font-weight: 700;
   font-size: 6.4rem;
-  line-height: 1.65;
+  line-height: 1;
   margin-top: 3cqi;
   @media (width < 768px) {
     .unit {
@@ -1522,7 +1522,7 @@ ul.item-list > li .content-box .img img {
   @media (width >= 768px) {
     color: #542819;
     font-size: 6.7rem;
-    margin: 2.4cqi 0 0;
+    margin: 0 0 0;
     .num {
       font-weight: 900;
     }
