@@ -1,0 +1,7 @@
+node_modules
+dist
+design
+public/css/destyle.css
+public/css/slick.css
+public/css/animate.min.css
+public/css/scroll-hint.css

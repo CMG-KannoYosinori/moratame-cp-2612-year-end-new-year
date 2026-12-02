@@ -5,9 +5,14 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "format:css": "prettier --write public/css/style.css public/css/common.css public/css/news.css public/css/contact.css"
   },
   "dependencies": {
     "astro": "^7.3.8"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.1",
+    "prettier-plugin-css-order": "^2.2.0"
   }
 }
