@@ -1278,32 +1278,201 @@ ul.item-list > li .content-box .img img {
 */
 .sec04 {
   position: relative;
-  background: url(../img/bg08.webp) center center / cover no-repeat;
+  z-index: 10;
+  background-image: url(../img/ny/07daily-back_pc.webp);
+  background-position: center -20rem;
+  background-size: 192rem auto;
+  background-repeat: no-repeat;
+  background-color: #fee0d6;
+  padding: 2.4rem 0 12rem;
+  color: #4f2d1f;
+  font-family: "Zen Maru Gothic", sans-serif;
   @media (width < 768px) {
-    background: url(../img/bg08_sp.webp) center center / cover no-repeat;
+    background-image: url(../img/ny/07daily-back_sp.webp);
+    background-position: center top;
+    background-size: 100% auto;
+    padding: 3rem 0 8rem;
   }
 }
-.sec04 .bg-left {
-  position: absolute;
-  top: 0;
-  left: 0;
-  z-index: -1;
-  background: url(../img/sec04-bg-left.webp) top left / 100% auto repeat-y;
-  width: 80rem;
-  max-width: 40vw;
-  height: 100%;
-  pointer-events: none;
+.sec04 .heading {
+  margin: 0 auto -5.7rem;
+  width: 139.1rem;
+  max-width: 100%;
+  @media (width < 768px) {
+    margin-bottom: -3.4rem;
+    width: 67rem;
+  }
 }
-.sec04 .bg-right {
+.sec04 .heading img,
+.sec04 .photo img {
+  width: 100%;
+  height: auto;
+}
+.sec04 .panel {
+  position: relative;
+  container-type: inline-size;
+  margin: 0 auto;
+  background: url(../img/ny/07daily-content_pc.webp) center / 100% 100%
+    no-repeat;
+  aspect-ratio: 2428 / 1412;
+  width: 121.2rem;
+  max-width: 100%;
+  @media (width < 768px) {
+    background-image: url(../img/ny/07daily-content_sp.webp);
+    aspect-ratio: 1360 / 1875;
+    width: 67.8rem;
+  }
+}
+.sec04 .photo {
   position: absolute;
-  top: 0;
-  right: 0;
-  z-index: -1;
-  background: url(../img/sec04-bg-right.webp) top right / 100% auto repeat-y;
-  width: 80rem;
-  max-width: 40vw;
-  height: 100%;
-  pointer-events: none;
+  top: 18.6%;
+  left: 6.6%;
+  width: 30.45%;
+  @media (width < 768px) {
+    top: 4.9%;
+    left: 32.6%;
+    width: 35.5%;
+  }
+}
+.sec04 .photo img {
+  border-radius: 1.2rem;
+}
+.sec04 .info {
+  display: flex;
+  position: absolute;
+  top: 15.2%;
+  left: 45.88%;
+  flex-direction: column;
+  align-items: center;
+  width: 47.61%;
+  height: 77.6%;
+  text-align: center;
+  @media (width < 768px) {
+    top: 38.5%;
+    left: 8%;
+    width: 84%;
+    height: 54%;
+  }
+}
+.sec04 .badge {
+  margin: 0;
+  color: #ec596f;
+  font-weight: 700;
+  font-size: 3.4cqi;
+  line-height: 1.2;
+  @media (width < 768px) {
+    font-size: 4.7cqi;
+  }
+}
+.sec04 .lead {
+  margin: 2.2cqi 0 0;
+  font-weight: 700;
+  font-size: 2.35cqi;
+  line-height: 1.7;
+  @media (width < 768px) {
+    margin-top: 3.2cqi;
+    font-size: 3.6cqi;
+    line-height: 1.6;
+  }
+}
+.sec04 .prize {
+  margin: 2.4cqi 0 0;
+  font-weight: 700;
+  font-size: 4.6cqi;
+  line-height: 1.2;
+  @media (width < 768px) {
+    margin-top: 3cqi;
+    font-size: 6.6cqi;
+  }
+}
+.sec04 .period-label {
+  margin: 2.6cqi 0 0;
+  font-weight: 700;
+  font-size: 2.15cqi;
+  line-height: 1.4;
+  @media (width < 768px) {
+    margin-top: 3.4cqi;
+    font-size: 3.3cqi;
+  }
+}
+.sec04 .period {
+  margin: 0.4cqi 0 0;
+  font-weight: 700;
+  font-size: 2.15cqi;
+  line-height: 1.4;
+  white-space: nowrap;
+  @media (width < 768px) {
+    font-size: 3.3cqi;
+  }
+}
+.sec04 .apply {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  margin-top: auto;
+  border-radius: 1.2rem;
+  background: #ed586d;
+  width: 100%;
+  height: 7.26cqi;
+  color: #fff;
+  font-weight: 700;
+  font-size: 2.2cqi;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  @media (width < 768px) {
+    border-radius: 1.6rem;
+    height: 14cqi;
+    font-size: 3.6cqi;
+  }
+}
+.sec04 .chevron {
+  position: absolute;
+  right: 4%;
+  font-weight: 500;
+  font-size: 1.4em;
+  line-height: 1;
+}
+.sec04 .caution {
+  margin: 4.8rem auto 0;
+  border-radius: 1.6rem;
+  background: #fff9f2;
+  padding: 4.2rem 5.6rem 3.6rem;
+  width: 121.2rem;
+  max-width: 100%;
+  @media (width < 768px) {
+    margin-top: 3.2rem;
+    padding: 3.2rem 2.8rem 2.8rem;
+    width: 67.8rem;
+  }
+}
+.sec04 .caution-title {
+  margin: 0 0 1.6rem;
+  color: #b3202c;
+  font-weight: 700;
+  font-size: 2.2rem;
+  line-height: 1.4;
+  text-align: center;
+  @media (width < 768px) {
+    margin-bottom: 1.6rem;
+    font-size: 3rem;
+  }
+}
+.sec04 .caution ul {
+  margin: 0;
+  padding: 0;
+  color: #71655d;
+  font-weight: 500;
+  font-size: 1.6rem;
+  line-height: 1.75;
+  list-style: none;
+  @media (width < 768px) {
+    font-size: 2.2rem;
+    line-height: 1.7;
+  }
+}
+.sec04 .caution li + li {
+  margin-top: 0.4rem;
 }
 /* ul.item-list02 */
 ul.item-list02 {
@@ -1392,11 +1561,6 @@ ul.circle-list > li {
   text-indent: -1em;
 }
 /* ▲ ul.circle-list ▲ */
-.sec04 .inner {
-  @media (width < 768px) {
-    max-width: 85vw;
-  }
-}
 /* 
 =================================================================================
 
