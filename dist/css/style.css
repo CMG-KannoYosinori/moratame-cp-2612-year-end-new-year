@@ -104,11 +104,30 @@ body .sp_left {
     justify-content: center;
     align-items: center;
     background: url(../img/ny/mv_bg.png) center center / cover no-repeat;
-    height: 121.5rem;
-    max-height: 58vw;
+    height: auto;
+    padding: 12rem 0 3rem;
 
     img {
       width: 124rem;
+    }
+    .period {
+      margin: 5.2rem 0 0;
+      color: #542819;
+      font-weight: 900;
+      line-height: 1;
+      text-align: center;
+      white-space: nowrap;
+    }
+    .period-label {
+      display: block;
+      font-size: 3.6rem;
+      letter-spacing: 0;
+    }
+    .period-date {
+      display: block;
+      margin-top: 2rem;
+      font-size: 3.6rem;
+      letter-spacing: 0;
     }
     .left_box {
       position: absolute;
