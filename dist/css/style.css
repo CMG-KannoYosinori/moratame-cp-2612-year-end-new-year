@@ -1437,7 +1437,8 @@ ul.item-list > li .content-box .img img {
   }
 }
 .sec04 .heading img,
-.sec04 .photo img {
+.sec04 .photo img,
+.sec04 .badge img {
   width: 100%;
   height: auto;
 }
@@ -1490,15 +1491,8 @@ ul.item-list > li .content-box .img img {
   }
 }
 .sec04 .badge {
+  width: 100%;
   margin: 0;
-  color: #ec596f;
-  font-weight: 700;
-  font-size: 3.8rem;
-  line-height: 1.65;
-  @media (width >= 768px) {
-    color: #ea3e03;
-    font-size: 3.8rem;
-  }
 }
 .sec04 .lead {
   margin: 2.2cqi 0 0;
