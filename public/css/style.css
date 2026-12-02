@@ -23,10 +23,6 @@ html {
 main {
   padding: 0;
 }
-section[class^="sec"] {
-  position: relative;
-  z-index: 10;
-}
 body {
   background: #fcf1ea;
   width: 100%;
