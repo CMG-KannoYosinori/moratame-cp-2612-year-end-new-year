@@ -8,43 +8,43 @@
 =================================================================================
 */
 
-@media screen and (min-width: 768px) {/* PC用 */
+@media screen and (min-width: 768px) {
   .blog_box {
     display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
     flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
     gap: 6rem;
-  }
+  } /* PC用 */
 }
 
 .blog_box .content_box {
   flex: 1;
 }
 
-@media screen and (max-width: 767px) {/* SP用 */
+@media screen and (max-width: 767px) {
   .blog_box .content_box {
     margin-bottom: 2em;
-  }
+  } /* SP用 */
 }
 
 .diary_box {
-  background: #fff;
+  border: 1px solid #a9a9a9;
   border-radius: 1rem;
+  background: #fff;
   padding: 2em;
-  border: 1px solid #A9A9A9;
 }
 
-@media screen and (max-width: 767px) {/* SP用 */
+@media screen and (max-width: 767px) {
   .diary_box {
     padding: 1em;
-  }
+  } /* SP用 */
 }
 
 ul.diary_box_list > li > a {
   display: flex;
-  align-items: center;
   justify-content: flex-start;
+  align-items: center;
   gap: 0.5em;
 }
 
@@ -55,69 +55,69 @@ ul.diary_box_list > li > a .material-symbols-rounded {
 /* ul.category_list */
 .category_list_outer {
   display: flex;
+  flex-wrap: wrap;
   justify-content: flex-start;
   align-items: flex-end;
   gap: 2rem 5rem;
-  flex-wrap: wrap;
 }
 
 ul.category_list {
   display: flex;
-  align-items: stretch;
-  justify-content: flex-start;
-  gap: 0.3rem;
   flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 0.3rem;
 }
 ul.category_list > li > a {
-  border-radius: 0.3rem;
   display: flex;
-  align-items: center;
   justify-content: center;
-  text-align: center;
+  align-items: center;
+  border-radius: 0.3rem;
   background: #000;
-  color: #fff;
   padding: 0 1.3em;
+  color: #fff;
+  text-align: center;
 }
 /* ▲ ul.category_list ▲ */
 
 /* ul.blog_list */
 ul.blog_list > li {
-  border-bottom: 2px dotted #A9A9A9;
   display: flex;
-  align-items: center;
   justify-content: flex-start;
+  align-items: center;
   gap: 0 2em;
+  border-bottom: 2px dotted #a9a9a9;
   padding: 1em;
 }
 ul.blog_list > li .cat > a {
-  border-radius: 0.3rem;
   display: flex;
-  align-items: center;
   justify-content: center;
-  text-align: center;
+  align-items: center;
+  border-radius: 0.3rem;
   background: #000;
-  color: #fff;
   padding: 0 0.5em;
   width: 10em;
+  color: #fff;
+  text-align: center;
 }
 ul.blog_list > li .ttl {
   flex: 1;
-  text-overflow: ellipsis;
   overflow: hidden;
+  text-overflow: ellipsis;
   white-space: nowrap;
 }
-@media screen and (max-width: 767px) {/* SP用 */
+@media screen and (max-width: 767px) {
   ul.blog_list > li {
     flex-wrap: wrap;
     gap: 0.5em 1em;
     padding: 1em 0;
-  }
+  } /* SP用 */
   ul.blog_list > li .day {
     flex: 1;
   }
   ul.blog_list > li .ttl {
-    width: 100%;
     flex: inherit;
+    width: 100%;
   }
 }
 /* ▲ ul.blog_list ▲ */
@@ -125,10 +125,10 @@ ul.blog_list > li .ttl {
 /* ul.roop_list */
 ul.roop_list {
   display: flex;
-  align-items: stretch;
-  justify-content: flex-start;
-  gap: 2em;
   flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 2em;
 }
 ul.roop_list > li {
   width: calc((99.99% - 2em) / 3);
@@ -152,19 +152,19 @@ ul.roop_list > li .r-txt {
   padding-left: 1em;
 }
 .blog_ttl:before {
-  content: "";
   display: block;
   position: absolute;
-  width: 0.4em;
-  height: 100%;
   top: 0;
   left: 0;
-  background: #D45033;
   border-radius: 50vmin;
+  background: #d45033;
+  width: 0.4em;
+  height: 100%;
   pointer-events: none;
+  content: "";
 }
 .blog_detail_ttl {
-  border-bottom: 2px dotted #D45033;
+  border-bottom: 2px dotted #d45033;
   padding: 0 0 0.5em 0;
 }
 
@@ -185,23 +185,23 @@ ul.roop_list > li .r-txt {
 */
 .pagination {
   display: flex;
-  align-items: center;
   justify-content: center;
+  align-items: center;
   gap: 1rem;
   text-align: center;
 }
 .pagination > a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50vmin;
+  background: #000;
   width: 3em;
   height: 3em;
-  border-radius: 50vmin;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #000;
   color: #fff;
 }
 .pagination > a.current {
-  background: #D45033;
+  background: #d45033;
   color: #fff;
 }
 
@@ -215,8 +215,8 @@ ul.roop_list > li .r-txt {
 
 .move_box {
   display: flex;
-  align-items: center;
   justify-content: space-between;
+  align-items: center;
   gap: 2em;
 }
 .move_box > * {
@@ -225,38 +225,37 @@ ul.roop_list > li .r-txt {
 }
 .move_box > .prev_btn > a {
   display: flex;
-  align-items: center;
   justify-content: flex-start;
+  align-items: center;
   gap: 1.5em;
 }
 .move_box > .return_btn {
 }
 .move_box > .next_btn > a {
   display: flex;
-  align-items: center;
   justify-content: flex-end;
+  align-items: center;
   gap: 1.5em;
 }
 .move_box > .prev_btn > a .circle,
 .move_box > .next_btn > a .circle {
   border-radius: 50%;
-  background: #D45033;
-  color: #fff;
-  font-size: 70%;
+  background: #d45033;
   width: 2.5em;
   height: 2.5em;
+  color: #fff;
+  font-size: 70%;
   line-height: 2.5em;
   text-align: center;
 }
 
-@media screen and (max-width: 767px) {/* SP用 */
+@media screen and (max-width: 767px) {
   .move_box > .prev_btn > a,
   .move_box > .next_btn > a {
+    gap: 0.5em;
     border-radius: 50vmin;
-    background: #D45033;
-    color: #fff;
+    background: #d45033;
     padding: 1em;
-    gap: .5em;
-  }
+    color: #fff;
+  } /* SP用 */
 }
-
