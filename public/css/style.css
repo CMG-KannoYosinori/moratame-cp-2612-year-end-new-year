@@ -965,7 +965,7 @@ section.sec02 {
   padding: 0;
   list-style: none;
   @media (width >= 768px) {
-    gap: 6rem 3.2rem;
+    gap: 7.2rem 3.2rem;
   }
 }
 .coupon__card {
@@ -977,15 +977,17 @@ section.sec02 {
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
     background-image: url(../img/ny/05coupon-frame_pc.webp);
+    background-size: calc(1169px * 0.5) calc(1516px * 0.5);
+    width: calc(1169px * 0.5);
+    height: calc(1516px * 0.5);
   }
 }
 .coupon__osusume {
   position: absolute;
-  top: -7%;
-  left: 50%;
-  width: 52%;
+  top: -3.8rem;
+  right: 2.5rem;
+  width: 30rem;
   margin: 0;
-  transform: translateX(-42%);
 }
 .coupon__osusume-img,
 .coupon__date-img,
@@ -995,18 +997,19 @@ section.sec02 {
 }
 .coupon__date {
   position: absolute;
-  top: 1%;
-  left: -4%;
-  width: 42%;
+  top: -4rem;
+  left: -6rem;
+  width: calc(55.2rem * 0.5);
+  height: calc(55.3rem * 0.5);
 }
 .coupon__date-text {
   position: absolute;
-  top: 28%;
+  top: 20rem;
   right: 18%;
   left: 22%;
   margin: 0;
   color: #966b24;
-  font-weight: 900;
+  font-weight: 700;
   font-size: 5.1cqi;
   line-height: 1.21;
   text-align: center;
@@ -1104,16 +1107,12 @@ section.sec02 {
   color: #5a3318;
   font-weight: 700;
   font-size: 3.2rem;
-  line-height: 1.5;
+  line-height: 1.65;
+  font-family: "Zen Maru Gothic", sans-serif;
   text-align: center;
   margin-top: 4rem;
-  @media (width < 768px) {
-    font-family: "Zen Maru Gothic", sans-serif;
-    font-weight: 900;
-    line-height: 1.65;
-  }
   @media (width >= 768px) {
-    font-size: 2.6rem;
+    font-size: 4.2rem;
     margin: 5rem 0 0;
   }
 }
