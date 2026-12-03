@@ -323,7 +323,7 @@ body .sp_left {
 どのブロックにも付けられる飾り。画像と位置はカスタムプロパティで渡す。
 
 <section class="sec02 ornament"> に対して:
-  --ornament-image: url(../img/ny/ornament-sheep-3.png);
+  --ornament-image: url(../img/ny/05coupon-wave.webp);
   --ornament-ratio: 3840 / 920;
   --ornament-top / --ornament-right / --ornament-bottom / --ornament-left
   --ornament-width / --ornament-height
@@ -761,7 +761,7 @@ section.sec02 {
   top: 0;
   left: 0;
   z-index: -1;
-  background: url(../img/sec03-bg-left.webp) top left / 100% auto repeat-y;
+  background: url(../img/ny/05coupon-bg-left.webp) top left / 100% auto repeat-y;
   width: 80rem;
   max-width: 40vw;
   height: 100%;
@@ -772,7 +772,7 @@ section.sec02 {
   top: 0;
   right: 0;
   z-index: -1;
-  background: url(../img/sec03-bg-right.webp) top right / 100% auto repeat-y;
+  background: url(../img/ny/05coupon-bg-right.webp) top right / 100% auto repeat-y;
   width: 80rem;
   max-width: 40vw;
   height: 100%;
