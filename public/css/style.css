@@ -748,8 +748,13 @@ section.sec02 {
   background-color: #fff0e7;
   padding: 4rem 0 8rem;
   @media (width >= 768px) {
-    padding: 6rem 0 10rem;
+    padding: 6rem 0 50rem;
   }
+}
+.sec03 .wave {
+  position: absolute;
+  bottom: -88px;
+  z-index: 11;
 }
 .sec03 .bg-left {
   position: absolute;
