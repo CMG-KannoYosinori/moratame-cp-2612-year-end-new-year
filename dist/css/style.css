@@ -1214,6 +1214,7 @@ section.sec02 {
     line-height: 1.65;
   }
   @media (width >= 768px) {
+    margin-top: 3rem;
     font-size: 1.6rem;
   }
 }
