@@ -364,7 +364,7 @@ body .sp_left {
 */
 section.sec01 {
   position: relative;
-  --ornament-image: url(../img/ny/ornament-sheep-2.png);
+  --ornament-image: url(../img/ny/ornament-sheep-2.webp);
   --ornament-ratio: 3840 / 814;
   --ornament-flip: -1;
   /* 高さの約70%をセクション下へ出し、締めの一文が丘の上に乗る */
