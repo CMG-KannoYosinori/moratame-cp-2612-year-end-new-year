@@ -953,40 +953,33 @@ section.sec02 {
 .sec03 .cards {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2.4rem 1.2rem;
+  gap: 4.8rem 1.6rem;
   max-width: 120rem;
   margin: 5rem auto 0;
   padding: 0;
   list-style: none;
-  margin-top: 4rem;
   @media (width >= 768px) {
-    gap: 4rem 3.2rem;
-    margin: 5rem auto 0;
+    gap: 6rem 3.2rem;
   }
 }
 .sec03 .card {
   position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  aspect-ratio: 626 / 836;
-  background: url(../img/ny/05coupon-frame_pc.webp) center / 100% 100% no-repeat;
-  padding: 16% 4% 4%;
-  text-align: center;
-  background-image: url(../img/ny/05coupon-frame_sp.webp);
+  container-type: inline-size;
+  aspect-ratio: 625 / 758;
+  background: url(../img/ny/05coupon-frame_sp.webp) 10.4% 3.3% / 86.1% 93.4%
+    no-repeat;
+  font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
-    aspect-ratio: 1169 / 1516;
-    padding: 34% 7% 6%;
-    background: url(../img/ny/05coupon-frame_pc.webp) center / 100% 100% no-repeat;
+    background-image: url(../img/ny/05coupon-frame_pc.webp);
   }
 }
 .sec03 .card .osusume {
   position: absolute;
-  top: 0.6%;
+  top: -7%;
   left: 50%;
-  width: 50%;
+  width: 52%;
   margin: 0;
-  transform: translateX(-50%);
+  transform: translateX(-42%);
 }
 .sec03 .card .osusume img,
 .sec03 .card .date img,
@@ -997,111 +990,107 @@ section.sec02 {
 }
 .sec03 .card .date {
   position: absolute;
-  top: -2%;
-  left: -3%;
-  width: 38%;
+  top: 1%;
+  left: -4%;
+  width: 42%;
 }
 .sec03 .card .date p {
   position: absolute;
-  top: 32%;
-  right: 14%;
-  left: 24%;
+  top: 28%;
+  right: 18%;
+  left: 22%;
   margin: 0;
-  color: #c45a12;
-  font-weight: 700;
-  font-size: 1.5rem;
-  line-height: 1.25;
-  @media (width >= 768px) {
-    top: 34%;
-    right: 16%;
-    left: 22%;
-    font-size: 1.4rem;
-  }
+  color: #966b24;
+  font-weight: 900;
+  font-size: 5.1cqi;
+  line-height: 1.21;
+  text-align: center;
+}
+.sec03 .card .date .num {
+  display: block;
+  margin-top: 0.2cqi;
+  font-size: 4.2cqi;
+  letter-spacing: 0;
 }
 .sec03 .card h3 {
-  position: relative;
-  top: auto;
-  right: auto;
-  left: auto;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: auto;
-  margin: 0 0 0.8rem 28%;
-  color: #e53223;
+  position: absolute;
+  top: 8.6%;
+  left: 36%;
+  width: 32%;
+  margin: 0;
+  color: #966b24;
+  font-weight: 900;
+  font-size: 5.1cqi;
+  line-height: 1.65;
+  text-align: center;
+}
+.sec03 .card h3 .num {
+  font-family: "Fredoka", sans-serif;
   font-weight: 700;
-  font-size: 1.8rem;
-  line-height: 1.35;
-  @media (width >= 768px) {
-    position: absolute;
-    top: 6%;
-    right: 4%;
-    left: 32%;
-    height: 14%;
-    margin: 0;
-    font-size: 1.8rem;
-  }
-  @media (width < 768px) {
-    width: auto;
-    min-height: 7rem;
-  }
 }
 .sec03 .card .photo {
   display: flex;
+  position: absolute;
+  top: 21.8%;
+  left: 24.8%;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  width: 78%;
-  margin-top: 0;
-  border-radius: 1.6rem;
-  background: #fff6ea;
-  aspect-ratio: 1.2;
-  overflow: hidden;
+  width: 59.7%;
+  height: 34.6%;
+  border-radius: 1.9cqi;
+  background: #f8f2e8;
+  text-align: center;
 }
-.sec03 .card .photo img {
-  width: 78%;
-  height: auto;
+.sec03 .card .photo .index {
+  margin: 0;
+  color: #bfa77e;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 700;
+  font-size: 14.1cqi;
+  line-height: 1;
+}
+.sec03 .card .photo .cap {
+  margin: 1.2cqi 0 0;
+  color: #756555;
+  font-weight: 500;
+  font-size: 4.5cqi;
+  line-height: calc(36 / 28);
 }
 .sec03 .card .point {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  width: 100%;
-  margin-top: auto;
-  text-align: left;
+  position: absolute;
+  top: 58%;
+  left: 8%;
+  width: 60%;
+  text-align: center;
 }
 .sec03 .card .point p {
   margin: 0;
-  color: #5a3318;
-  font-size: 1.7rem;
-  line-height: 1.45;
-  @media (width >= 768px) {
-    font-size: 1.3rem;
-  }
 }
 .sec03 .card .point .label {
-  margin-bottom: 0.3rem;
-  color: #c45a12;
+  color: #542819;
   font-weight: 700;
-  text-align: center;
+  font-size: 4.5cqi;
+  line-height: 1.65;
 }
-.sec03 .card .point .note {
-  color: #e53223;
-  font-size: 1.4rem;
-  @media (width >= 768px) {
-    font-size: 1.1rem;
-  }
+.sec03 .card .point .body {
+  color: #756555;
+  font-weight: 500;
+  font-size: 3.7cqi;
+  line-height: 1.65;
 }
 .sec03 .card .pokke {
-  flex: none;
-  width: 8rem;
-  @media (width >= 768px) {
-    width: 7.6rem;
-  }
+  position: absolute;
+  top: 57.5%;
+  right: 17.4%;
+  width: 11.5%;
 }
 .sec03 .card .apply {
   display: block;
-  width: 80%;
-  margin-top: 1rem;
+  position: absolute;
+  top: 82%;
+  left: 23%;
+  width: 60%;
 }
 .sec03 .more-lead {
   margin: 5rem 0 0;
