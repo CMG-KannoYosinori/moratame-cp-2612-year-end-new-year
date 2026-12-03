@@ -1126,11 +1126,10 @@ section.sec02 {
   background-color: #fffaf0;
   background-image: url(../img/ny/06anniversary-back_pc.webp);
   background-repeat: repeat;
-  background-size: 75rem auto;
+  background-size: 72.4rem auto;
   /* カード下の青海波。梅の帯の中心が毎日キャンペーンの上端に乗る */
   padding: 4rem 0 calc(100% * 189 / 750);
   @media (width >= 768px) {
-    background-size: 100rem auto;
     padding: 12rem 0 calc(100vw * 200 / 1920);
   }
 }
