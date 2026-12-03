@@ -1722,7 +1722,7 @@ ul.item-list > li .content-box .img img {
 */
 .sec05 {
   position: relative;
-  background: url(../img/ny/bg-1.png) center center / 211px repeat;
+  background: url(../img/ny/closing-pattern.webp) center center / 211px repeat;
   color: #542819;
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
