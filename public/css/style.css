@@ -739,11 +739,11 @@ section.sec02 {
 /* 
 =================================================================================
 
-▼▼▼　sec03　▼▼▼
+▼▼▼　coupon　▼▼▼
 
 =================================================================================
 */
-.sec03 {
+.coupon {
   position: relative;
   background-color: #fff0e7;
   padding: 4rem 0 8rem;
@@ -751,12 +751,12 @@ section.sec02 {
     padding: 6rem 0 50rem;
   }
 }
-.sec03 .wave {
+.coupon__wave {
   position: absolute;
   bottom: -88px;
   z-index: 11;
 }
-.sec03 .bg-left {
+.coupon__bg-left {
   position: absolute;
   top: 0;
   left: 0;
@@ -767,7 +767,7 @@ section.sec02 {
   height: 100%;
   pointer-events: none;
 }
-.sec03 .bg-right {
+.coupon__bg-right {
   position: absolute;
   top: 0;
   right: 0;
@@ -778,7 +778,7 @@ section.sec02 {
   height: 100%;
   pointer-events: none;
 }
-.sec03 .heading {
+.coupon__heading {
   width: 67rem;
   max-width: 100%;
   margin: 0 auto;
@@ -786,13 +786,13 @@ section.sec02 {
     width: 120rem;
   }
 }
-.sec03 .heading img,
-.sec03 .coupon > img,
-.sec03 .more img {
+.coupon__heading-img,
+.coupon__sheet-img,
+.coupon__more-img {
   width: 100%;
   height: auto;
 }
-.sec03 .coupon {
+.coupon__sheet {
   position: relative;
   width: 67rem;
   max-width: 100%;
@@ -803,7 +803,7 @@ section.sec02 {
     margin: 3rem auto 0;
   }
 }
-.sec03 .coupon-in {
+.coupon__detail {
   position: absolute;
   top: 8%;
   right: 8%;
@@ -816,7 +816,7 @@ section.sec02 {
   color: #5a3318;
   text-align: center;
 }
-.sec03 .limit {
+.coupon__limit {
   margin: 0;
   font-family: "Zen Maru Gothic", sans-serif;
   font-weight: 700;
@@ -829,7 +829,7 @@ section.sec02 {
     font-size: 3.2rem;
   }
 }
-.sec03 .off {
+.coupon__off {
   margin: 0.6rem 0 0;
   color: #e53223;
   font-family: "Zen Maru Gothic", sans-serif;
@@ -837,25 +837,29 @@ section.sec02 {
   font-size: 4rem;
   line-height: 1.65;
   letter-spacing: 0;
-  @media (width < 768px) {
-    .amount,
-    .latin {
-      font-family: "Fredoka", sans-serif;
-      font-weight: 700;
-    }
-    .amount {
-      font-size: 6rem;
-    }
-  }
   @media (width >= 768px) {
     color: #e24533;
     font-size: 6.8rem;
-    .yen {
-      font-size: 6rem;
-    }
   }
 }
-.sec03 .code {
+.coupon__amount,
+.coupon__latin {
+  @media (width < 768px) {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 700;
+  }
+}
+.coupon__amount {
+  @media (width < 768px) {
+    font-size: 6rem;
+  }
+}
+.coupon__yen {
+  @media (width >= 768px) {
+    font-size: 6rem;
+  }
+}
+.coupon__code {
   width: 92%;
   margin-top: 1.4rem;
   padding: 1rem 1.6rem 1.2rem;
@@ -866,7 +870,8 @@ section.sec02 {
     padding: 0.8rem 2rem 1rem;
   }
 }
-.sec03 .code p {
+.coupon__code-label,
+.coupon__code-num {
   margin: 0;
   font-family: "Zen Maru Gothic", sans-serif;
   font-weight: 700;
@@ -877,7 +882,7 @@ section.sec02 {
     font-size: 2.2rem;
   }
 }
-.sec03 .code .num {
+.coupon__code-num {
   color: #e53223;
   font-family: "Noto Sans JP", sans-serif;
   font-weight: 700;
@@ -889,8 +894,8 @@ section.sec02 {
     font-size: 7.6rem;
   }
 }
-.sec03 .period,
-.sec03 .target {
+.coupon__period,
+.coupon__target {
   margin: 0.8rem 0 0;
   font-weight: 700;
   font-size: 2.8rem;
@@ -899,21 +904,21 @@ section.sec02 {
     font-size: 1.7rem;
   }
 }
-.sec03 .period {
+.coupon__period {
   @media (width < 768px) {
     font-family: "Zen Maru Gothic", sans-serif;
     font-weight: 700;
     line-height: calc(40 / 28);
   }
 }
-.sec03 .target {
+.coupon__target {
   @media (width < 768px) {
     font-family: "Zen Maru Gothic", sans-serif;
     font-weight: 700;
     line-height: 1.65;
   }
 }
-.sec03 .howto {
+.coupon__howto {
   width: 92rem;
   max-width: 100%;
   margin: 3rem auto 0;
@@ -933,10 +938,11 @@ section.sec02 {
     margin: 3rem auto 0;
   }
 }
-.sec03 .howto p {
+.coupon__howto-lead,
+.coupon__howto-note {
   margin: 0;
 }
-.sec03 .howto-lead {
+.coupon__howto-lead {
   margin-bottom: 1.4rem;
   font-family: "Zen Maru Gothic", sans-serif;
   font-weight: 700;
@@ -947,10 +953,10 @@ section.sec02 {
     font-size: 2.9rem;
   }
 }
-.sec03 .howto-lead span {
+.coupon__howto-em {
   font-weight: 900;
 }
-.sec03 .cards {
+.coupon__cards {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 4.8rem 1.6rem;
@@ -962,7 +968,7 @@ section.sec02 {
     gap: 6rem 3.2rem;
   }
 }
-.sec03 .card {
+.coupon__card {
   position: relative;
   container-type: inline-size;
   aspect-ratio: 625 / 758;
@@ -973,7 +979,7 @@ section.sec02 {
     background-image: url(../img/ny/05coupon-frame_pc.webp);
   }
 }
-.sec03 .card .osusume {
+.coupon__osusume {
   position: absolute;
   top: -7%;
   left: 50%;
@@ -981,20 +987,19 @@ section.sec02 {
   margin: 0;
   transform: translateX(-42%);
 }
-.sec03 .card .osusume img,
-.sec03 .card .date img,
-.sec03 .card .apply img,
-.sec03 .card .pokke {
+.coupon__osusume-img,
+.coupon__date-img,
+.coupon__apply-img {
   width: 100%;
   height: auto;
 }
-.sec03 .card .date {
+.coupon__date {
   position: absolute;
   top: 1%;
   left: -4%;
   width: 42%;
 }
-.sec03 .card .date p {
+.coupon__date-text {
   position: absolute;
   top: 28%;
   right: 18%;
@@ -1006,13 +1011,13 @@ section.sec02 {
   line-height: 1.21;
   text-align: center;
 }
-.sec03 .card .date .num {
+.coupon__date-num {
   display: block;
   margin-top: 0.2cqi;
   font-size: 4.2cqi;
   letter-spacing: 0;
 }
-.sec03 .card h3 {
+.coupon__title {
   position: absolute;
   top: 8.6%;
   left: 36%;
@@ -1024,11 +1029,11 @@ section.sec02 {
   line-height: 1.65;
   text-align: center;
 }
-.sec03 .card h3 .num {
+.coupon__title-num {
   font-family: "Fredoka", sans-serif;
   font-weight: 700;
 }
-.sec03 .card .photo {
+.coupon__photo {
   display: flex;
   position: absolute;
   top: 21.8%;
@@ -1042,7 +1047,7 @@ section.sec02 {
   background: #f8f2e8;
   text-align: center;
 }
-.sec03 .card .photo .index {
+.coupon__index {
   margin: 0;
   color: #bfa77e;
   font-family: "Fredoka", sans-serif;
@@ -1050,49 +1055,51 @@ section.sec02 {
   font-size: 14.1cqi;
   line-height: 1;
 }
-.sec03 .card .photo .cap {
+.coupon__cap {
   margin: 1.2cqi 0 0;
   color: #756555;
   font-weight: 500;
   font-size: 4.5cqi;
   line-height: calc(36 / 28);
 }
-.sec03 .card .point {
+.coupon__point {
   position: absolute;
   top: 58%;
   left: 8%;
   width: 60%;
   text-align: center;
 }
-.sec03 .card .point p {
+.coupon__point-label,
+.coupon__point-body {
   margin: 0;
 }
-.sec03 .card .point .label {
+.coupon__point-label {
   color: #542819;
   font-weight: 700;
   font-size: 4.5cqi;
   line-height: 1.65;
 }
-.sec03 .card .point .body {
+.coupon__point-body {
   color: #756555;
   font-weight: 500;
   font-size: 3.7cqi;
   line-height: 1.65;
 }
-.sec03 .card .pokke {
+.coupon__pokke {
   position: absolute;
   top: 57.5%;
   right: 17.4%;
   width: 11.5%;
+  height: auto;
 }
-.sec03 .card .apply {
+.coupon__apply {
   display: block;
   position: absolute;
   top: 82%;
   left: 23%;
   width: 60%;
 }
-.sec03 .more-lead {
+.coupon__more-lead {
   margin: 5rem 0 0;
   color: #5a3318;
   font-weight: 700;
@@ -1110,7 +1117,7 @@ section.sec02 {
     margin: 5rem 0 0;
   }
 }
-.sec03 .more {
+.coupon__more {
   display: block;
   width: 62rem;
   max-width: 100%;
@@ -1369,12 +1376,12 @@ ul.item-list > li .content-box .img img {
   height: 14.5rem;
   object-fit: contain;
 }
-.sec03 .kazari02 {
+.coupon__kazari {
   @media (width < 768px) {
     position: relative;
   }
 }
-.sec03 .kazari02 .img {
+.coupon__kazari-img {
   @media (width < 768px) {
     position: absolute;
     top: 50%;
