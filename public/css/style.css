@@ -972,28 +972,39 @@ section.sec02 {
   }
 }
 .coupon__card {
+  display: grid;
   position: relative;
+  align-content: space-between;
   container-type: inline-size;
-  background: url(../img/ny/05coupon-frame_sp.webp) 10.4% 3.3% / 86.1% 93.4%
+  background: url(../img/ny/05coupon-frame_sp.webp) center center / contain
     no-repeat;
-  aspect-ratio: 625 / 758;
+  padding: 3.8rem 3.2rem 3.6rem;
+  aspect-ratio: 626 / 836;
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
     background-image: url(../img/ny/05coupon-frame_pc.webp);
     background-size: calc(1169px * 0.5) calc(1516px * 0.5);
-    padding: 64px 32px 48px;
+    padding: 6.4rem 4.4rem 6.4rem;
     width: calc(1169px * 0.5);
     height: calc(1516px * 0.5);
   }
 }
 .coupon__osusume {
   position: absolute;
-  top: -3.8rem;
-  right: 2.5rem;
+  top: -2.5rem;
+  right: 1.7rem;
   margin: 0;
-  width: 30rem;
+  width: 21.8rem;
+  height: auto;
+  @media (width >= 768px) {
+    position: absolute;
+    top: -3.8rem;
+    right: 2.5rem;
+    margin: 0;
+    width: 30rem;
+  }
 }
-.coupon__osusume-img,
+
 .coupon__date-img,
 .coupon__apply-img {
   width: 100%;
@@ -1003,48 +1014,66 @@ section.sec02 {
   display: grid;
   position: absolute;
   top: -4rem;
-  left: -6rem;
+  left: -4rem;
   place-items: center;
   background: url(../img/ny/05coupon-sheep_pc.webp) center center / contain
     no-repeat;
-  width: 27.6rem;
-  height: 27.65rem;
+  width: 14rem;
+  height: 14rem;
+  @media (width >= 768px) {
+    top: -4rem;
+    left: -6rem;
+    width: 27.6rem;
+    height: 27.6rem;
+  }
 }
 .coupon__date-text {
   margin: 0;
-  margin-top: -2.1rem;
-  margin-left: 1.4rem;
+  margin-top: -0.8rem;
+  margin-left: 0.4rem;
   color: #966b24;
   font-weight: 700;
-  font-size: 3.2rem;
+  font-size: 1.8rem;
   line-height: 1.21;
   text-align: center;
+  @media (width >= 768px) {
+    font-size: 3.2rem;
+  }
 }
 .coupon__date-num {
   display: block;
-  margin-top: 0.4rem;
-  font-size: 2.8rem;
+  margin-top: 0.2rem;
+  font-size: 1.4rem;
   letter-spacing: 0;
+  @media (width >= 768px) {
+    margin-top: 0.4rem;
+    font-size: 2.8rem;
+  }
 }
 .coupon__title {
+  align-content: center;
   margin: 0;
+  height: calc(1.3em * 3);
   color: #966b24;
   font-weight: 900;
-  font-size: 3.2rem;
-  line-height: 1.65;
+  font-size: 2rem;
+  line-height: 1.3;
   text-align: center;
-}
-.coupon__title-num {
-  font-weight: 700;
-  font-family: "Fredoka", sans-serif;
+  @media (width >= 768px) {
+    font-size: 2.8rem;
+  }
 }
 .coupon__photo {
   display: block;
   margin: 0 auto;
-  margin-top: 4.8rem;
   border-radius: 1.2rem;
-  width: 37.3rem;
+  width: 18rem;
   height: auto;
+  @media (width >= 768px) {
+    aspect-ratio: 4 / 3;
+    width: 31rem;
+    object-fit: cover;
+  }
 }
 .coupon__point {
   display: grid;
@@ -1053,7 +1082,6 @@ section.sec02 {
   align-items: center;
   margin: 0.8rem auto;
   width: 37.3rem;
-  text-align: center;
 }
 .coupon__point-label,
 .coupon__point-body {
@@ -1064,12 +1092,13 @@ section.sec02 {
   font-weight: 700;
   font-size: 2.8rem;
   line-height: 1.65;
+  text-align: center;
 }
 .coupon__point-body {
   color: #756555;
   font-weight: 400;
   font-size: 2.3rem;
-  line-height: 1.65;
+  line-height: 1.5;
 }
 .coupon__pokke {
   width: 7.6rem;
@@ -1078,7 +1107,10 @@ section.sec02 {
 .coupon__apply {
   display: block;
   margin: 0 auto;
-  width: 38.6rem;
+  width: 25.9rem;
+  @media (width >= 768px) {
+    width: 38.6rem;
+  }
 }
 .coupon__more-lead {
   margin: 5rem 0 0;
