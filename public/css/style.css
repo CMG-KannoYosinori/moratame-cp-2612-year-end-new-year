@@ -1387,11 +1387,11 @@ ul.item-list > li .content-box .img img {
 /* 
 =================================================================================
 
-▼▼▼　sec04　▼▼▼
+▼▼▼　daily　▼▼▼
 
 =================================================================================
 */
-.sec04 {
+.daily {
   position: relative;
   z-index: 10;
   background-image: url(../img/ny/07daily-back_sp.webp);
@@ -1411,7 +1411,7 @@ ul.item-list > li .content-box .img img {
     padding: 15.5rem 0 calc(100% * 718 / 3840 + 10rem);
   }
 }
-.sec04 .ume {
+.daily__ume {
   position: absolute;
   top: 0;
   left: 0;
@@ -1420,7 +1420,7 @@ ul.item-list > li .content-box .img img {
   transform: translateY(-50%);
   pointer-events: none;
 }
-.sec04 .wave {
+.daily__wave {
   position: absolute;
   bottom: 0;
   left: 0;
@@ -1431,7 +1431,7 @@ ul.item-list > li .content-box .img img {
   transform: translateY(calc(100% * 96 / 814));
   pointer-events: none;
 }
-.sec04 .heading {
+.daily__heading {
   margin: 0 auto -5.7rem;
   width: 67rem;
   max-width: 100%;
@@ -1441,13 +1441,13 @@ ul.item-list > li .content-box .img img {
     margin: 0 auto -5.7rem;
   }
 }
-.sec04 .heading img,
-.sec04 .photo img,
-.sec04 .badge img {
+.daily__heading-img,
+.daily__photo-img,
+.daily__badge-img {
   width: 100%;
   height: auto;
 }
-.sec04 .panel {
+.daily__panel {
   position: relative;
   container-type: inline-size;
   margin: 0 auto;
@@ -1465,7 +1465,7 @@ ul.item-list > li .content-box .img img {
     no-repeat;
   }
 }
-.sec04 .photo {
+.daily__photo {
   position: absolute;
   top: 4.9%;
   left: 32.6%;
@@ -1476,10 +1476,10 @@ ul.item-list > li .content-box .img img {
     width: 30.45%;
   }
 }
-.sec04 .photo img {
+.daily__photo-img {
   border-radius: 1.2rem;
 }
-.sec04 .info {
+.daily__info {
   display: flex;
   position: absolute;
   top: 38.5%;
@@ -1496,12 +1496,12 @@ ul.item-list > li .content-box .img img {
     height: 77.6%;
   }
 }
-.sec04 .badge {
+.daily__badge {
   width: 100%;
   margin: 0;
   margin-top: -1rem;
 }
-.sec04 .lead {
+.daily__lead {
   margin: 0 0 0;
   font-weight: 700;
   font-size: 2.5rem;
@@ -1514,31 +1514,31 @@ ul.item-list > li .content-box .img img {
     margin: 0 0 0;
   }
 }
-.sec04 .prize {
+.daily__prize {
   margin: 0 0 0;
   font-family: "Zen Maru Gothic", sans-serif;
   font-weight: 700;
   font-size: 6.4rem;
   line-height: 1;
   margin-top: 3cqi;
-  @media (width < 768px) {
-    .unit {
-      font-size: 4.7rem;
-    }
-  }
   @media (width >= 768px) {
     color: #542819;
     font-size: 6.7rem;
     margin: 0 0 0;
-    .num {
-      font-weight: 900;
-    }
-    .unit {
-      font-size: 4.8rem;
-    }
   }
 }
-.sec04 .period-label {
+.daily__num {
+  @media (width >= 768px) {
+    font-weight: 900;
+  }
+}
+.daily__unit {
+  font-size: 4.7rem;
+  @media (width >= 768px) {
+    font-size: 4.8rem;
+  }
+}
+.daily__period-label {
   margin: 2.6cqi 0 0;
   font-weight: 700;
   font-size: 2.9rem;
@@ -1552,7 +1552,7 @@ ul.item-list > li .content-box .img img {
     font-size: 2.8rem;
   }
 }
-.sec04 .period {
+.daily__period {
   margin: 0.4cqi 0 0;
   font-weight: 700;
   font-size: 2.9rem;
@@ -1566,7 +1566,7 @@ ul.item-list > li .content-box .img img {
     font-size: 2.8rem;
   }
 }
-.sec04 .apply {
+.daily__apply {
   display: flex;
   position: relative;
   justify-content: center;
@@ -1588,14 +1588,14 @@ ul.item-list > li .content-box .img img {
     font-size: 2.8rem;
   }
 }
-.sec04 .chevron {
+.daily__chevron {
   position: absolute;
   right: 4%;
   font-weight: 500;
   font-size: 1em;
   line-height: 1;
 }
-.sec04 .caution {
+.daily__caution {
   margin: 4.8rem auto 0;
   border-radius: 1.6rem;
   background: #fff9f2;
@@ -1609,7 +1609,7 @@ ul.item-list > li .content-box .img img {
     margin: 4.8rem auto 0;
   }
 }
-.sec04 .caution-title {
+.daily__caution-title {
   margin: 0 0 1.6rem;
   color: #b3202c;
   font-weight: 700;
@@ -1623,7 +1623,7 @@ ul.item-list > li .content-box .img img {
     margin: 0 0 1.6rem;
   }
 }
-.sec04 .caution ul {
+.daily__notes {
   margin: 0;
   padding: 0;
   color: #71655d;
@@ -1639,18 +1639,18 @@ ul.item-list > li .content-box .img img {
     line-height: 1.65;
   }
 }
-.sec04 .caution li + li {
+.daily__note + .daily__note {
   margin-top: 0.4rem;
 }
-/* ul.item-list02 */
-ul.item-list02 {
+/* item-list02 */
+.item-list02 {
   position: relative;
   @media (width < 768px) {
     width: 88vw;
     max-width: none;
   }
 }
-ul.item-list02:before {
+.item-list02::before {
   display: block;
   position: absolute;
   top: -17rem;
@@ -1667,17 +1667,17 @@ ul.item-list02:before {
     height: 19rem;
   }
 }
-ul.item-list02 > li {
+.item-list02__item {
   display: flex;
   position: relative;
   justify-content: center;
   align-items: center;
   width: 100%;
 }
-ul.item-list02 > li + li {
+.item-list02__item + .item-list02__item {
   margin-top: 10rem;
 }
-ul.item-list02 > li .day {
+.item-list02__day {
   display: flex;
   position: absolute;
   top: 0;
@@ -1691,7 +1691,7 @@ ul.item-list02 > li .day {
   line-height: 1.3;
   text-align: center;
 }
-ul.item-list02 > li .content-box {
+.item-list02__content {
   display: flex;
   position: absolute;
   top: 0;
@@ -1705,7 +1705,7 @@ ul.item-list02 > li .content-box {
     padding: 20% 2% 1%;
   }
 }
-ul.item-list02 > li .content-box .cap {
+.item-list02__cap {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -1713,22 +1713,22 @@ ul.item-list02 > li .content-box .cap {
   margin: 0.5em 0;
   min-height: 9em;
 }
-ul.item-list02 > li .content-box .cap .cap-left {
+.item-list02__cap-label {
   flex: 1;
 }
-/* ▲ ul.item-list02 ▲ */
+/* ▲ item-list02 ▲ */
 .caution-box {
   border: 4px solid #fd0000;
   border-radius: 1rem;
   background: #fff;
   padding: 2em 1em;
 }
-/* ul.circle-list */
-ul.circle-list > li {
+/* circle-list */
+.circle-list__item {
   padding-left: 1em;
   text-indent: -1em;
 }
-/* ▲ ul.circle-list ▲ */
+/* ▲ circle-list ▲ */
 /* 
 =================================================================================
 
