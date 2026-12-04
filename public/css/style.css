@@ -1224,11 +1224,13 @@ body .sp_left {
   width: 18rem;
   height: auto;
   @media (width >= 768px) {
-    border-radius: calc(12 / 1200 * (100vw - 10rem));
-    width: calc(310 / 1200 * (100vw - 10rem));
+    margin-top: calc(20 / 1200 * 100vw);
+    border-radius: calc(12 / 1200 * 100vw);
+    width: calc(310 / 1200 * 100vw);
     max-width: 100%;
   }
-  @media (width >= 1300px) {
+  @media (width >= 1200px) {
+    margin-top: 2rem;
     border-radius: 1.2rem;
     width: 31rem;
   }
