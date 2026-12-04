@@ -1315,7 +1315,7 @@ body .sp_left {
   z-index: 10;
   container-type: inline-size;
   background-image: url(../img/ny/06anniversary-back_pc.webp);
-  background-size: 72.4rem auto;
+  background-size: 36.2rem auto;
   background-repeat: repeat;
   background-color: #fffaf0;
   /* カード下の青海波。梅の帯の中心が毎日キャンペーンの上端に乗る */
@@ -1413,13 +1413,13 @@ body .sp_left {
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
     margin-top: calc(30 / 1200 * 100vw);
-    font-size: calc(16 / 1200 * 100vw);
+    font-size: calc(28 / 1200 * 100vw);
     line-height: 1.5;
     font-family: inherit;
   }
   @media (width >= 1200px) {
     margin-top: 3rem;
-    font-size: 1.6rem;
+    font-size: 2.8rem;
   }
 }
 .anniversary__period {
@@ -1431,12 +1431,12 @@ body .sp_left {
   font-family: "Zen Maru Gothic", sans-serif;
   white-space: nowrap;
   @media (width >= 768px) {
-    font-size: calc(18 / 1200 * 100vw);
+    font-size: calc(24 / 1200 * 100vw);
     line-height: 1.5;
     font-family: inherit;
   }
   @media (width >= 1200px) {
-    font-size: 1.8rem;
+    font-size: 2.4rem;
   }
 }
 .anniversary__apply {
@@ -1447,11 +1447,10 @@ body .sp_left {
   max-width: 56rem;
   @media (width >= 768px) {
     margin: calc(24 / 1200 * 100vw) auto 0;
-    width: calc(560 / 1200 * 100vw);
+    width: 100%;
   }
   @media (width >= 1200px) {
     margin: 2.4rem auto 0;
-    width: 56rem;
   }
 }
 .anniversary__deco {
