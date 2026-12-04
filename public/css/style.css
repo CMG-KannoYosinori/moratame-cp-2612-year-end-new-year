@@ -768,6 +768,8 @@ body .sp_left {
     width: 76rem;
   }
 }
+.more--coupon {
+}
 .more__img {
   width: 100%;
   height: auto;
@@ -1220,10 +1222,8 @@ body .sp_left {
   height: auto;
   @media (width >= 768px) {
     border-radius: calc(12 / 1200 * (100vw - 10rem));
-    aspect-ratio: 4 / 3;
     width: calc(310 / 1200 * (100vw - 10rem));
     max-width: 100%;
-    object-fit: cover;
   }
   @media (width >= 1300px) {
     border-radius: 1.2rem;
