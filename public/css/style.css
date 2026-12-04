@@ -369,12 +369,13 @@ body .sp_left {
 /* 
 =================================================================================
 
-▼▼▼　sec01　▼▼▼
+▼▼▼　intro　▼▼▼
 
 =================================================================================
 */
-section.sec01 {
+.intro {
   position: relative;
+  padding-top: 10rem;
   --ornament-image: url(../img/ny/ornament-sheep-2.webp);
   --ornament-ratio: 3840 / 814;
   --ornament-flip: -1;
@@ -406,23 +407,15 @@ section.sec01 {
       top center;
   }
 }
-.sec01 .bg {
-  display: flex;
-  position: absolute;
-  justify-content: center;
-  align-items: flex-start;
-  z-index: -1;
-  width: 100%;
-  pointer-events: none;
+.intro .inner {
+  @media (width >= 768px) {
+    width: 80rem;
+  }
 }
-.sec01 .bg img {
-  width: 230rem;
-  max-width: none;
-}
-.sec01 .box01 {
+.intro__body {
   position: relative;
   font-weight: 500;
-  font-size: 3.2rem !important;
+  font-size: 3.2rem;
   line-height: 1.8;
   @media (width >= 768px) {
     display: flex;
@@ -430,16 +423,16 @@ section.sec01 {
     justify-content: space-between;
     align-items: center;
     gap: 1em;
-    font-size: 2.9rem !important;
+    font-size: 2.9rem;
   }
 }
-.sec01 .box01 .tail {
+.intro__text-tail {
   font-size: 3.3rem;
   @media (width >= 768px) {
     font-size: inherit;
   }
 }
-.sec01 .box01 .img {
+.intro__pokke {
   position: absolute;
   right: 5rem;
   bottom: -20rem;
@@ -451,19 +444,37 @@ section.sec01 {
     width: 13.4rem;
   }
 }
-.sec01 .box02 {
+.intro__pokke-img {
+  width: 100%;
+  height: auto;
+}
+.intro__invite {
   margin: 16.4rem 0 0;
   font-weight: 700;
   font-size: 4.2rem;
   line-height: 1.8;
   @media (width >= 768px) {
-    margin: unset;
+    margin: 5rem 0 0;
     font-weight: unset;
     font-size: unset;
     line-height: unset;
+    text-align: center;
   }
 }
-.sec01 .bg-left {
+.intro__bg {
+  display: flex;
+  position: absolute;
+  justify-content: center;
+  align-items: flex-start;
+  z-index: -1;
+  width: 100%;
+  pointer-events: none;
+}
+.intro__bg img {
+  width: 230rem;
+  max-width: none;
+}
+.intro__bg-left {
   @media (width >= 768px) {
     position: absolute;
     top: 0;
@@ -476,7 +487,7 @@ section.sec01 {
     pointer-events: none;
   }
 }
-.sec01 .bg-right {
+.intro__bg-right {
   @media (width >= 768px) {
     position: absolute;
     top: 0;
