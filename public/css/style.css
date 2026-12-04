@@ -512,7 +512,7 @@ body .sp_left {
 
 =================================================================================
 */
-.intro-bg {
+.bg-cloud {
   background-image: url(../img/ny/bg-cloud.png);
   background-position: center calc(10rem - 3.4375vw);
   background-size: 100% auto;
@@ -1981,6 +1981,23 @@ ul.item-list > li .content-box .img img {
 */
 .bg-pattern {
   background: url(../img/ny/closing-pattern.webp) center center / 21.1rem repeat;
+}
+.bg-pattern.bg-cloud {
+  background-image:
+    url(../img/ny/bg-cloud.png), url(../img/ny/closing-pattern.webp);
+  background-position:
+    center calc(10rem - 3.4375vw),
+    center center;
+  background-size:
+    100% auto,
+    21.1rem;
+  background-repeat: repeat, repeat;
+  background-color: #fffaf0;
+  @media (width >= 1920px) {
+    background-position:
+      center 3.4rem,
+      center center;
+  }
 }
 .closing {
   position: relative;
