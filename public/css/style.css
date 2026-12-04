@@ -1259,7 +1259,7 @@ section.sec02 {
     padding: 12rem 0 20rem;
   }
 }
-.anniversary .heading {
+.anniversary__heading {
   margin: 0 auto;
   width: 67rem;
   max-width: 100%;
@@ -1270,16 +1270,16 @@ section.sec02 {
     width: 120rem;
   }
 }
-.anniversary .heading img,
-.anniversary .photo img,
-.anniversary .badge img,
-.anniversary .name img,
-.anniversary .apply img,
-.anniversary .deco {
+.anniversary__heading-img,
+.anniversary__photo-img,
+.anniversary__badge-img,
+.anniversary__name-img,
+.anniversary__apply-img,
+.anniversary__deco {
   width: 100%;
   height: auto;
 }
-.anniversary .panel {
+.anniversary__panel {
   display: grid;
   position: relative;
   grid-template-columns: 1fr;
@@ -1308,7 +1308,7 @@ section.sec02 {
     padding: 4.5rem 5rem;
   }
 }
-.anniversary .photo {
+.anniversary__photo {
   margin: 0 auto;
   width: 100%;
   max-width: none;
@@ -1319,23 +1319,23 @@ section.sec02 {
     max-width: 45.7rem;
   }
 }
-.anniversary .photo img {
+.anniversary__photo-img {
   border-radius: 1.2rem;
 }
-.anniversary .info {
+.anniversary__info {
   text-align: center;
 }
-.anniversary .badge {
+.anniversary__badge {
   margin: 0 auto;
   width: 100%;
   max-width: 42rem;
 }
-.anniversary .name {
+.anniversary__name {
   margin: 1.6rem auto 0;
   width: 100%;
   max-width: 46rem;
 }
-.anniversary .period-label {
+.anniversary__period-label {
   margin: 2rem 0 0;
   color: #5a3318;
   font-weight: 700;
@@ -1353,7 +1353,7 @@ section.sec02 {
     font-size: 1.6rem;
   }
 }
-.anniversary .period {
+.anniversary__period {
   margin: 0.2rem 0 0;
   color: #5a3318;
   font-weight: 700;
@@ -1370,7 +1370,7 @@ section.sec02 {
     font-size: 1.8rem;
   }
 }
-.anniversary .apply {
+.anniversary__apply {
   display: block;
   margin: 2.4rem auto 0;
   margin-top: 2rem;
@@ -1384,12 +1384,12 @@ section.sec02 {
     margin: 2.4rem auto 0;
   }
 }
-.anniversary .deco {
+.anniversary__deco {
   position: absolute;
   z-index: 1;
   pointer-events: none;
 }
-.anniversary .deco-berry {
+.anniversary__deco--berry {
   top: -2rem;
   right: -1rem;
   width: 14rem;
@@ -1404,7 +1404,7 @@ section.sec02 {
     width: 17.4rem;
   }
 }
-.anniversary .deco-leaf {
+.anniversary__deco--leaf {
   bottom: -3rem;
   left: -2rem;
   width: 16rem;
