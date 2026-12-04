@@ -1584,10 +1584,17 @@ ul.item-list > li .content-box .img img {
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
     background-image: url(../img/ny/07daily-back_pc.webp);
-    background-position: center -20rem;
+    background-position: center calc(-200 / 1920 * 100vw);
     background-size: contain;
     /* 注意書きと丘のあいだはカンプで約100px */
+    padding: calc(155 / 1200 * 100vw) 0
+      calc(100% * 718 / 3840 + (100 / 1200 * 100vw));
+  }
+  @media (width >= 1200px) {
     padding: 15.5rem 0 calc(100% * 718 / 3840 + 10rem);
+  }
+  @media (width >= 1920px) {
+    background-position: center -20rem;
   }
 }
 .daily__ume {
