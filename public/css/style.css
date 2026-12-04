@@ -1146,15 +1146,15 @@ body .sp_left {
   height: 14rem;
   @media (width >= 768px) {
     top: calc(-83 / 1200 * (100vw - 10rem));
-    left: calc(-80 / 1200 * (100vw - 10rem));
-    width: calc(276 / 1200 * (100vw - 10rem));
-    height: calc(276 / 1200 * (100vw - 10rem));
+    left: calc(-60 / 1200 * (100vw - 10rem));
+    width: calc(240 / 1200 * (100vw - 10rem));
+    height: calc(240 / 1200 * (100vw - 10rem));
   }
   @media (width >= 1300px) {
     top: -8.3rem;
-    left: -8rem;
-    width: 27.6rem;
-    height: 27.6rem;
+    left: -6rem;
+    width: 24rem;
+    height: 24rem;
   }
   @media (width >= 1320px) {
     left: -6rem;
