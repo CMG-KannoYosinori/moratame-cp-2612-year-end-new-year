@@ -104,7 +104,8 @@
         <div class="intro-bg">
         <!-- ▼ 導入 ▼ -->
         <section class="intro ornament">
-          <div class="wow animate__animated animate__fadeInUp">
+          <div class="container">
+            <div class="wow animate__animated animate__fadeInUp">
             <div class="intro__body">
               <div class="intro__text">
                 <p>いつもモラタメをご愛顧いただき、
@@ -117,15 +118,18 @@
 豪華賞品やモラタメポイントが当たります♪</span>
               </p>
               </div>
-              <div class="intro__pokke"><img class="intro__pokke-img" src="img/ny/intro-pokke.webp" alt=""></div>
+              <div class="intro__pokke"><img class="intro__pokke-img" src="img/ny/intro-pokke.webp" width="332" height="926" alt=""></div>
             </div>
             <div class="intro__invite pc"><img class="intro__invite-img" src="img/ny/intro-invite_pc.webp" width="737" alt="皆さまのご参加をお待ちしております！"></div>
             <p class="intro__invite sp">皆さまのご参加を<br>お待ちしております！</p>
+          </div>
           </div>
         </section>
         <!-- ▲ 導入 ▲ -->
         <!-- ▼ キャンペーン目次 ▼ -->
         <section class="campaign-menu">
+          <div class="container">
+
           <h2 class="heading">
             <img class="pc" src="img/ny/campaign-heading-pc.png" width="800" height="170" alt="CAMPAIGN MENU キャンペーン目次 気になる企画からご覧いただけます。">
             <img class="sp" src="img/ny/campaign-heading-sp.png" width="670" height="185" alt="CAMPAIGN MENU キャンペーン目次 気になる企画からご覧いただけます。">
@@ -145,6 +149,7 @@
             </li>
             <li>
               <a href="#sec-anniversary">
+
                 <img class="pc" src="img/ny/campaign-card-3-pc.png" width="279" height="417" alt="03 20周年記念！モラえる企画 抽選3名様 詳しく見る">
                 <img class="sp" src="img/ny/campaign-card-3-sp.png" width="327" height="174" alt="03 20周年記念！モラえる企画 詳しく見る">
               </a>
@@ -156,183 +161,193 @@
               </a>
             </li>
           </ul>
-        </section>
+        </div>
+      </section>
         <!-- ▲ キャンペーン目次 ▲ -->
         </div>
         <!-- ▼ sec02 ▼ -->
         <section class="sec02" id="sec02">
+          
           <div class="arch">
             <img class="pc" src="img/ny/04decoration-point-top_pc.webp" width="1920" height="597" alt="">
             <img class="sp" src="img/ny/04decoration-point-top_sp.webp" width="750" height="374" alt="">
-          </div>
-          <div class="body">
-            <div class="inner wow animate__animated animate__fadeInUp">
-              <h2 class="heading">
-                <img src="img/ny/04point-ttl_sp.webp" width="670" height="314" alt="01 POINT PRESENT 最大200ポイントが全員に貰える タメしてモラえるチャンス モラタメ年末年始キャンペーン期間 タメせるに申し込みした方へ 全員ポイントプレゼント！">
-              </h2>
-              <div class="count-box">
-                <!-- ▼ 切り替え ▼ -->
-                <div class="contents">
-                  <slot />
-                </div>
-                <!-- ▲ 切り替え ▲ -->
-              </div>
-              <div class="notes">
-                <p>※メディタメ、Eクーポン（フェリシモ）を除くタメせる商品が対象です。</p>
-                <p>【ポイント付与時期：2027年2月上旬】</p>
-                <p>※ポイント付与はマイページよりご確認頂けます。</p>
-                <p>※お申し込み後、会員様都合で申込みをキャンセルされた場合は対象外となります。</p>
-                <p class="alert">※本キャンペーンで付与されるポイントは、1回目からのお申し込み回数に応じて加算され、お一人様合計最大200ポイントまでとなります。</p>
-                <p class="alert">※4回目以降のお申し込みで合計200ポイントに達し次第、ポイント付与は終了となります。</p>
-              </div>
-              <div class="steps">
-                <img src="img/ny/04img-point-steps_pc.webp" width="910" height="548" alt="タメせる商品の1回のお申し込みで合計10ポイント、2回で合計40ポイント、3回で合計90ポイントプレゼント">
-              </div>
-              <div class="bonus">
-                <img src="img/ny/04img-point-bonus_pc.webp" width="1173" height="611" alt="タメせる商品の4回以上のお申し込みで合計最大200ポイント達成">
-              </div>
-              <a class="more" href="https://www.moratame.net/detail/tamesulist.php" target="_blank"><img src="img/ny/04img-point-button_sp.webp" width="550" height="100" alt="タメせる商品をみる"></a>
             </div>
-            <img class="coins" src="img/ny/04img-point-back_pc.webp" alt="">
+            <div class="body">
+              <div class="container">
+              <div class="inner wow animate__animated animate__fadeInUp">
+                <h2 class="heading">
+                  <img src="img/ny/04point-ttl_sp.webp" width="670" height="314" alt="01 POINT PRESENT 最大200ポイントが全員に貰える タメしてモラえるチャンス モラタメ年末年始キャンペーン期間 タメせるに申し込みした方へ 全員ポイントプレゼント！">
+                </h2>
+                <div class="count-box">
+                  <!-- ▼ 切り替え ▼ -->
+                  <div class="contents">
+                    <slot />
+                  </div>
+                  <!-- ▲ 切り替え ▲ -->
+                </div>
+                <div class="notes">
+                  <p>※メディタメ、Eクーポン（フェリシモ）を除くタメせる商品が対象です。</p>
+                  <p>【ポイント付与時期：2027年2月上旬】</p>
+                  <p>※ポイント付与はマイページよりご確認頂けます。</p>
+                  <p>※お申し込み後、会員様都合で申込みをキャンセルされた場合は対象外となります。</p>
+                  <p class="alert">※本キャンペーンで付与されるポイントは、1回目からのお申し込み回数に応じて加算され、お一人様合計最大200ポイントまでとなります。</p>
+                  <p class="alert">※4回目以降のお申し込みで合計200ポイントに達し次第、ポイント付与は終了となります。</p>
+                </div>
+                <div class="steps">
+                  <img src="img/ny/04img-point-steps_pc.webp" width="910" height="548" alt="タメせる商品の1回のお申し込みで合計10ポイント、2回で合計40ポイント、3回で合計90ポイントプレゼント">
+                </div>
+                <div class="bonus">
+                  <img src="img/ny/04img-point-bonus_pc.webp" width="1173" height="611" alt="タメせる商品の4回以上のお申し込みで合計最大200ポイント達成">
+                </div>
+                <a class="more" href="https://www.moratame.net/detail/tamesulist.php" target="_blank"><img src="img/ny/04img-point-button_sp.webp" width="550" height="100" alt="タメせる商品をみる"></a>
+              </div>
+              <img class="coins" src="img/ny/04img-point-back_pc.webp" alt="">
+            </div>
             <img class="hill" src="img/ny/04menu-compartment-kv_sp.webp" width="750" height="298" alt="">
+            
           </div>
         </section>
         <!-- ▲ sec02 ▲ -->
 
         <!-- ▼ coupon ▼ -->
-        <section class="coupon bg-pattern" id="coupon">
-          <div class="inner wow animate__animated animate__fadeInUp">
-            <h2 class="coupon__heading">
-              <img class="coupon__heading-img pc" src="img/ny/05coupon-ttl_pc.webp" width="1200" height="232" alt="02 SPECIAL COUPON ポッケの福福商品 年末年始だけのお得を、もっと。">
-              <img class="coupon__heading-img sp" src="img/ny/05coupon-ttl_sp.webp" width="670" height="193" alt="02 SPECIAL COUPON ポッケの福福商品 年末年始だけのお得を、もっと。">
-            </h2>
-            <div class="coupon__sheet">
-              <img class="coupon__sheet-img pc" src="img/ny/05coupon-content_pc.webp" width="1095" height="705" alt="">
-              <img class="coupon__sheet-img sp" src="img/ny/05coupon-content_sp.webp" width="670" height="720" alt="">
-              <div class="coupon__detail">
-                <p class="coupon__limit">ポッケの福福商品限定</p>
-                <p class="coupon__off"><span class="coupon__amount">50</span><span class="coupon__yen">円</span><span class="coupon__latin">OFF</span>クーポン</p>
-                <div class="coupon__code">
-                  <p class="coupon__code-label">クーポンコード</p>
-                  <p class="coupon__code-num">fuku2027</p>
+        <section class="coupon bg-patteßrn" id="coupon">
+          <div class="container">
+          <div class="inner">
+            <div class="wow animate__animated animate__fadeInUp">
+              <h2 class="coupon__heading">
+                <img class="coupon__heading-img pc" src="img/ny/05coupon-ttl_pc.webp" width="1200" height="232" alt="02 SPECIAL COUPON ポッケの福福商品 年末年始だけのお得を、もっと。">
+                <img class="coupon__heading-img sp" src="img/ny/05coupon-ttl_sp.webp" width="670" height="193" alt="02 SPECIAL COUPON ポッケの福福商品 年末年始だけのお得を、もっと。">
+              </h2>
+              <div class="coupon__sheet">
+                <img class="coupon__sheet-img pc" src="img/ny/05coupon-content_pc.webp" width="1095" height="705" alt="">
+                <img class="coupon__sheet-img sp" src="img/ny/05coupon-content_sp.webp" width="670" height="720" alt="">
+                <div class="coupon__detail">
+                  <p class="coupon__limit">ポッケの福福商品限定</p>
+                  <p class="coupon__off"><span class="coupon__amount">50</span><span class="coupon__yen">円</span><span class="coupon__latin">OFF</span>クーポン</p>
+                  <div class="coupon__code">
+                    <p class="coupon__code-label">クーポンコード</p>
+                    <p class="coupon__code-num">fuku2027</p>
+                  </div>
+                  <p class="coupon__period">対象期間：<br class="sp">2026年12月28日（月）～2027年1月4日（月）</p>
+                  <p class="coupon__target">対象商品：以下の「ポッケの福福商品」のみ</p>
                 </div>
-                <p class="coupon__period">対象期間：<br class="sp">2026年12月28日（月）～2027年1月4日（月）</p>
-                <p class="coupon__target">対象商品：以下の「ポッケの福福商品」のみ</p>
               </div>
+              <div class="coupon__cards-wrap">
+                <div class="coupon__howto">
+                  <p class="coupon__howto-lead">決済画面でクーポンコード「<span class="coupon__howto-em">fuku2027</span>」を入力し、<br>「<span class="coupon__howto-em">モラタメクーポンを適用する</span>」ボタンを押してください。</p>
+                  <p class="coupon__howto-note">※クーポンコードはすべて半角英数字で正しくご入力ください。</p>
+                  <p class="coupon__howto-note">※モラタメクーポンはクレジットカード決済のみ利用できます。</p>
+                  <p class="coupon__howto-note">※コードを入力せずに送料関係費をお支払いいただいた場合、後からの適用はできません。必ずお支払い手続き時にご利用ください。</p>
+                </div>
+                <ul class="coupon__cards">
+                  <li class="coupon__card">
+                    <img class="coupon__osusume" src="img/ny/05coupon-osusume_pc.webp" width="568" height="49" alt="年末年始のおすすめ商品">
+                    <div class="coupon__date">
+                      <p class="coupon__date-text"><span class="coupon__date-label">掲載日</span><span class="coupon__date-num">12/99</span></p>
+                    </div>
+                    <h3 class="coupon__title"><span class="coupon__title-text">福福商品<br>（仮商品名）<br>
+                      福福商品福福商品、福福商品福福商品、福福商品福福商品、</span></h3>
+                    <img src="https://placehold.jp/30/dd6699/ffffff/640x640.png?text=商品画像" alt="商品画像" class="coupon__photo">
+                    <div class="coupon__point pc">
+                    <div>
+                      <p class="coupon__point-label">おすすめポイント</p>
+                      <p class="coupon__point-body">商品名・掲載日・価格は<br>確定後に反映します。<br>確定後に反映します。<br>確定後に反映します。確定後に反映します。確定後に反映します。確定後に反映します。</p>
+                      </div>
+                      <img class="coupon__pokke" src="img/ny/05coupon-pokke_pc.webp" alt="">
+                    </div>
+                    <a class="coupon__apply" href="https://www.moratame.net/rd/?p=NewyearCP_14292" target="_blank"><img class="coupon__apply-img" src="img/ny/05coupon-button_pc.webp" width="772" height="173" alt="お申し込みはこちらから"></a>
+                  </li>
+                  <li class="coupon__card">
+                    <img class="coupon__osusume" src="img/ny/05coupon-osusume_pc.webp" width="568" height="49" alt="年末年始のおすすめ商品">
+                    <div class="coupon__date">
+                      <p class="coupon__date-text"><span class="coupon__date-label">掲載日</span><span class="coupon__date-num">12/99</span></p>
+                    </div>
+                    <h3 class="coupon__title"><span class="coupon__title-text">福福商品</span></h3>
+                    <img src="https://placehold.jp/30/dd6699/ffffff/640x640.png?text=商品画像" alt="商品画像" class="coupon__photo">
+                    <div class="coupon__point pc">
+                    <div>
+                      <p class="coupon__point-label">おすすめポイント</p>
+                      <p class="coupon__point-body">商品名・掲載日・価格は<br>確定後に反映します。</p>
+                      </div>
+                      <img class="coupon__pokke" src="img/ny/05coupon-pokke_pc.webp" alt="">
+                    </div>
+                    <a class="coupon__apply" href="https://www.moratame.net/rd/?p=NewyearCP_14217" target="_blank"><img class="coupon__apply-img" src="img/ny/05coupon-button_pc.webp" width="772" height="173" alt="お申し込みはこちらから"></a>
+                  </li>
+                  <li class="coupon__card">
+                    <img class="coupon__osusume" src="img/ny/05coupon-osusume_pc.webp" width="568" height="49" alt="年末年始のおすすめ商品">
+                    <div class="coupon__date">
+                      <p class="coupon__date-text"><span class="coupon__date-label">掲載日</span><span class="coupon__date-num">12/99</span></p>
+                    </div>
+                    <h3 class="coupon__title"><span class="coupon__title-text">福福商品</span></h3>
+                    <img src="https://placehold.jp/30/dd6699/ffffff/640x640.png?text=商品画像" alt="商品画像" class="coupon__photo">
+                    <div class="coupon__point pc">
+                    <div>
+                      <p class="coupon__point-label">おすすめポイント</p>
+                      <p class="coupon__point-body">商品名・掲載日・価格は<br>確定後に反映します。</p>
+                      </div>
+                      <img class="coupon__pokke" src="img/ny/05coupon-pokke_pc.webp" alt="">
+                    </div>
+                    <a class="coupon__apply" href="https://www.moratame.net/rd/?p=NewyearCP_14341" target="_blank"><img class="coupon__apply-img" src="img/ny/05coupon-button_pc.webp" width="772" height="173" alt="お申し込みはこちらから"></a>
+                  </li>
+                  <li class="coupon__card">
+                    <img class="coupon__osusume" src="img/ny/05coupon-osusume_pc.webp" width="568" height="49" alt="年末年始のおすすめ商品">
+                    <div class="coupon__date">
+                      <p class="coupon__date-text"><span class="coupon__date-label">掲載日</span><span class="coupon__date-num">12/99</span></p>
+                    </div>
+                    <h3 class="coupon__title"><span class="coupon__title-text">福福商品</span></h3>
+                    <img src="https://placehold.jp/30/dd6699/ffffff/640x640.png?text=商品画像" alt="商品画像" class="coupon__photo">
+                    <div class="coupon__point pc">
+                    <div>
+                      <p class="coupon__point-label">おすすめポイント</p>
+                      <p class="coupon__point-body">商品名・掲載日・価格は<br>確定後に反映します。</p>
+                      </div>
+                      <img class="coupon__pokke" src="img/ny/05coupon-pokke_pc.webp" alt="">
+                    </div>
+                    <a class="coupon__apply" href="https://www.moratame.net/rd/?p=NewyearCP_14335" target="_blank"><img class="coupon__apply-img" src="img/ny/05coupon-button_pc.webp" width="772" height="173" alt="お申し込みはこちらから"></a>
+                  </li>
+                  <li class="coupon__card">
+                    <img class="coupon__osusume" src="img/ny/05coupon-osusume_pc.webp" width="568" height="49" alt="年末年始のおすすめ商品">
+                    <div class="coupon__date">
+                      <p class="coupon__date-text"><span class="coupon__date-label">掲載日</span><span class="coupon__date-num">12/99</span></p>
+                    </div>
+                    <h3 class="coupon__title"><span class="coupon__title-text">福福商品</span></h3>
+                    <img src="https://placehold.jp/30/dd6699/ffffff/640x640.png?text=商品画像" alt="商品画像" class="coupon__photo">
+                    <div class="coupon__point pc">
+                    <div>
+                      <p class="coupon__point-label">おすすめポイント</p>
+                      <p class="coupon__point-body">商品名・掲載日・価格は<br>確定後に反映します。</p>
+                      </div>
+                      <img class="coupon__pokke" src="img/ny/05coupon-pokke_pc.webp" alt="">
+                    </div>
+                    <a class="coupon__apply" href="https://www.moratame.net/rd/?p=NewyearCP_14205" target="_blank"><img class="coupon__apply-img" src="img/ny/05coupon-button_pc.webp" width="772" height="173" alt="お申し込みはこちらから"></a>
+                  </li>
+                  <li class="coupon__card">
+                    <img class="coupon__osusume" src="img/ny/05coupon-osusume_pc.webp" width="568" height="49" alt="年末年始のおすすめ商品">
+                    <div class="coupon__date">
+                      <p class="coupon__date-text"><span class="coupon__date-label">掲載日</span><span class="coupon__date-num">12/99</span></p>
+                    </div>
+                    <h3 class="coupon__title"><span class="coupon__title-text">福福商品</span></h3>
+                    <img src="https://placehold.jp/30/dd6699/ffffff/640x640.png?text=商品画像" alt="商品画像" class="coupon__photo">
+                    <div class="coupon__point pc">
+                    <div>
+                      <p class="coupon__point-label">おすすめポイント</p>
+                      <p class="coupon__point-body">商品名・掲載日・価格は<br>確定後に反映します。</p>
+                      </div>
+                      <img class="coupon__pokke" src="img/ny/05coupon-pokke_pc.webp" alt="">
+                    </div>
+                    <a class="coupon__apply" href="https://www.moratame.net/rd/?p=NewyearCP_14202" target="_blank"><img class="coupon__apply-img" src="img/ny/05coupon-button_pc.webp" width="772" height="173" alt="お申し込みはこちらから"></a>
+                  </li>
+                </ul>
+  
+              </div>
+              <p class="coupon__more-lead">年末年始にお得な商品が<br>まだまだあります！</p>
+              <a class="coupon__more" href="https://www.moratame.net/detail/tamesulist.php" target="_blank">
+                <img class="coupon__more-img pc" src="img/ny/05coupon-more_pc.webp" width="760" height="101" alt="お得なおすすめ商品はこちら">
+                <img class="coupon__more-img sp" src="img/ny/05coupon-more_sp.webp" width="620" height="101" alt="お得なおすすめ商品はこちら">
+              </a>
             </div>
-            <div class="coupon__cards-wrap">
-              <div class="coupon__howto">
-                <p class="coupon__howto-lead">決済画面でクーポンコード「<span class="coupon__howto-em">fuku2027</span>」を入力し、<br>「<span class="coupon__howto-em">モラタメクーポンを適用する</span>」ボタンを押してください。</p>
-                <p class="coupon__howto-note">※クーポンコードはすべて半角英数字で正しくご入力ください。</p>
-                <p class="coupon__howto-note">※モラタメクーポンはクレジットカード決済のみ利用できます。</p>
-                <p class="coupon__howto-note">※コードを入力せずに送料関係費をお支払いいただいた場合、後からの適用はできません。必ずお支払い手続き時にご利用ください。</p>
-              </div>
-              <ul class="coupon__cards">
-                <li class="coupon__card">
-                  <img class="coupon__osusume" src="img/ny/05coupon-osusume_pc.webp" width="568" height="49" alt="年末年始のおすすめ商品">
-                  <div class="coupon__date">
-                    <p class="coupon__date-text"><span class="coupon__date-label">掲載日</span><span class="coupon__date-num">12/99</span></p>
-                  </div>
-                  <h3 class="coupon__title"><span class="coupon__title-text">福福商品<br>（仮商品名）<br>
-                    福福商品福福商品、福福商品福福商品、福福商品福福商品、</span></h3>
-                  <img src="https://placehold.jp/30/dd6699/ffffff/640x640.png?text=商品画像" alt="商品画像" class="coupon__photo">
-                  <div class="coupon__point pc">
-                  <div>
-                    <p class="coupon__point-label">おすすめポイント</p>
-                    <p class="coupon__point-body">商品名・掲載日・価格は<br>確定後に反映します。<br>確定後に反映します。<br>確定後に反映します。確定後に反映します。確定後に反映します。確定後に反映します。</p>
-                    </div>
-                    <img class="coupon__pokke" src="img/ny/05coupon-pokke_pc.webp" alt="">
-                  </div>
-                  <a class="coupon__apply" href="https://www.moratame.net/rd/?p=NewyearCP_14292" target="_blank"><img class="coupon__apply-img" src="img/ny/05coupon-button_pc.webp" width="772" height="173" alt="お申し込みはこちらから"></a>
-                </li>
-                <li class="coupon__card">
-                  <img class="coupon__osusume" src="img/ny/05coupon-osusume_pc.webp" width="568" height="49" alt="年末年始のおすすめ商品">
-                  <div class="coupon__date">
-                    <p class="coupon__date-text"><span class="coupon__date-label">掲載日</span><span class="coupon__date-num">12/99</span></p>
-                  </div>
-                  <h3 class="coupon__title"><span class="coupon__title-text">福福商品</span></h3>
-                  <img src="https://placehold.jp/30/dd6699/ffffff/640x640.png?text=商品画像" alt="商品画像" class="coupon__photo">
-                  <div class="coupon__point pc">
-                  <div>
-                    <p class="coupon__point-label">おすすめポイント</p>
-                    <p class="coupon__point-body">商品名・掲載日・価格は<br>確定後に反映します。</p>
-                    </div>
-                    <img class="coupon__pokke" src="img/ny/05coupon-pokke_pc.webp" alt="">
-                  </div>
-                  <a class="coupon__apply" href="https://www.moratame.net/rd/?p=NewyearCP_14217" target="_blank"><img class="coupon__apply-img" src="img/ny/05coupon-button_pc.webp" width="772" height="173" alt="お申し込みはこちらから"></a>
-                </li>
-                <li class="coupon__card">
-                  <img class="coupon__osusume" src="img/ny/05coupon-osusume_pc.webp" width="568" height="49" alt="年末年始のおすすめ商品">
-                  <div class="coupon__date">
-                    <p class="coupon__date-text"><span class="coupon__date-label">掲載日</span><span class="coupon__date-num">12/99</span></p>
-                  </div>
-                  <h3 class="coupon__title"><span class="coupon__title-text">福福商品</span></h3>
-                  <img src="https://placehold.jp/30/dd6699/ffffff/640x640.png?text=商品画像" alt="商品画像" class="coupon__photo">
-                  <div class="coupon__point pc">
-                  <div>
-                    <p class="coupon__point-label">おすすめポイント</p>
-                    <p class="coupon__point-body">商品名・掲載日・価格は<br>確定後に反映します。</p>
-                    </div>
-                    <img class="coupon__pokke" src="img/ny/05coupon-pokke_pc.webp" alt="">
-                  </div>
-                  <a class="coupon__apply" href="https://www.moratame.net/rd/?p=NewyearCP_14341" target="_blank"><img class="coupon__apply-img" src="img/ny/05coupon-button_pc.webp" width="772" height="173" alt="お申し込みはこちらから"></a>
-                </li>
-                <li class="coupon__card">
-                  <img class="coupon__osusume" src="img/ny/05coupon-osusume_pc.webp" width="568" height="49" alt="年末年始のおすすめ商品">
-                  <div class="coupon__date">
-                    <p class="coupon__date-text"><span class="coupon__date-label">掲載日</span><span class="coupon__date-num">12/99</span></p>
-                  </div>
-                  <h3 class="coupon__title"><span class="coupon__title-text">福福商品</span></h3>
-                  <img src="https://placehold.jp/30/dd6699/ffffff/640x640.png?text=商品画像" alt="商品画像" class="coupon__photo">
-                  <div class="coupon__point pc">
-                  <div>
-                    <p class="coupon__point-label">おすすめポイント</p>
-                    <p class="coupon__point-body">商品名・掲載日・価格は<br>確定後に反映します。</p>
-                    </div>
-                    <img class="coupon__pokke" src="img/ny/05coupon-pokke_pc.webp" alt="">
-                  </div>
-                  <a class="coupon__apply" href="https://www.moratame.net/rd/?p=NewyearCP_14335" target="_blank"><img class="coupon__apply-img" src="img/ny/05coupon-button_pc.webp" width="772" height="173" alt="お申し込みはこちらから"></a>
-                </li>
-                <li class="coupon__card">
-                  <img class="coupon__osusume" src="img/ny/05coupon-osusume_pc.webp" width="568" height="49" alt="年末年始のおすすめ商品">
-                  <div class="coupon__date">
-                    <p class="coupon__date-text"><span class="coupon__date-label">掲載日</span><span class="coupon__date-num">12/99</span></p>
-                  </div>
-                  <h3 class="coupon__title"><span class="coupon__title-text">福福商品</span></h3>
-                  <img src="https://placehold.jp/30/dd6699/ffffff/640x640.png?text=商品画像" alt="商品画像" class="coupon__photo">
-                  <div class="coupon__point pc">
-                  <div>
-                    <p class="coupon__point-label">おすすめポイント</p>
-                    <p class="coupon__point-body">商品名・掲載日・価格は<br>確定後に反映します。</p>
-                    </div>
-                    <img class="coupon__pokke" src="img/ny/05coupon-pokke_pc.webp" alt="">
-                  </div>
-                  <a class="coupon__apply" href="https://www.moratame.net/rd/?p=NewyearCP_14205" target="_blank"><img class="coupon__apply-img" src="img/ny/05coupon-button_pc.webp" width="772" height="173" alt="お申し込みはこちらから"></a>
-                </li>
-                <li class="coupon__card">
-                  <img class="coupon__osusume" src="img/ny/05coupon-osusume_pc.webp" width="568" height="49" alt="年末年始のおすすめ商品">
-                  <div class="coupon__date">
-                    <p class="coupon__date-text"><span class="coupon__date-label">掲載日</span><span class="coupon__date-num">12/99</span></p>
-                  </div>
-                  <h3 class="coupon__title"><span class="coupon__title-text">福福商品</span></h3>
-                  <img src="https://placehold.jp/30/dd6699/ffffff/640x640.png?text=商品画像" alt="商品画像" class="coupon__photo">
-                  <div class="coupon__point pc">
-                  <div>
-                    <p class="coupon__point-label">おすすめポイント</p>
-                    <p class="coupon__point-body">商品名・掲載日・価格は<br>確定後に反映します。</p>
-                    </div>
-                    <img class="coupon__pokke" src="img/ny/05coupon-pokke_pc.webp" alt="">
-                  </div>
-                  <a class="coupon__apply" href="https://www.moratame.net/rd/?p=NewyearCP_14202" target="_blank"><img class="coupon__apply-img" src="img/ny/05coupon-button_pc.webp" width="772" height="173" alt="お申し込みはこちらから"></a>
-                </li>
-              </ul>
+            </div>
 
-            </div>
-            <p class="coupon__more-lead">年末年始にお得な商品が<br>まだまだあります！</p>
-            <a class="coupon__more" href="https://www.moratame.net/detail/tamesulist.php" target="_blank">
-              <img class="coupon__more-img pc" src="img/ny/05coupon-more_pc.webp" width="760" height="101" alt="お得なおすすめ商品はこちら">
-              <img class="coupon__more-img sp" src="img/ny/05coupon-more_sp.webp" width="620" height="101" alt="お得なおすすめ商品はこちら">
-            </a>
           </div>
           <img class="coupon__wave" src="img/ny/05coupon-wave.webp" alt="">
         </section>
@@ -340,75 +355,84 @@
 
         <!-- ▼ 20周年記念 ▼ -->
         <section class="anniversary" id="sec-anniversary">
-          <div class="inner wow animate__animated animate__fadeInUp">
-            <h2 class="anniversary__heading">
-              <img class="anniversary__heading-img pc" src="img/ny/06anniversary-ttl_pc.webp" width="1200" height="333" alt="03 20TH ANNIVERSARY 20周年記念！モラえる企画 感謝を込めて、暮らしにうれしいプレゼント。">
-              <img class="anniversary__heading-img sp" src="img/ny/06anniversary-ttl_sp.webp" width="670" height="211" alt="03 20TH ANNIVERSARY 20周年記念！モラえる企画 感謝を込めて、暮らしにうれしいプレゼント。">
-            </h2>
-            <div class="anniversary__panel">
-              <img class="anniversary__deco anniversary__deco--berry" src="img/ny/06anniversary-decoration1_pc.webp" width="174" height="146" alt="">
-              <img class="anniversary__deco anniversary__deco--leaf" src="img/ny/06anniversary-decoration2_pc.webp" width="214" height="196" alt="">
-              <div class="anniversary__photo"><img class="anniversary__photo-img" src="img/ny/06anniversary-pcg_pc.webp" width="457" height="443" alt="recolte レコルト 自動調理ポット"></div>
-              <div class="anniversary__info">
-                <p class="anniversary__badge"><img class="anniversary__badge-img" src="img/ny/06anniversary-checkttl_pc.webp" width="509" height="76" alt="抽選で3名様に当たる！"></p>
-                <h3 class="anniversary__name"><img class="anniversary__name-img" src="img/ny/06anniversary-pcgttl_pc.webp" width="576" height="130" alt="recolte レコルト 自動調理ポット"></h3>
-                <p class="anniversary__period-label">応募期間</p>
-                <p class="anniversary__period">2026年12月28日（月）～2027年1月4日（月）</p>
-                <a class="anniversary__apply" href="https://www.moratame.net/rd/?p=NewyearCP_precam01" target="_blank">
-                  <img class="anniversary__apply-img pc" src="img/ny/06anniversary-br_pc.webp" width="560" height="90" alt="応募はこちら">
-                  <img class="anniversary__apply-img sp" src="img/ny/06anniversary-br_sp.webp" width="550" height="97" alt="応募はこちら">
-                </a>
+          <div class="container">
+            <div class="wow animate__animated animate__fadeInUp">
+              <h2 class="anniversary__heading">
+                <img class="anniversary__heading-img pc" src="img/ny/06anniversary-ttl_pc.webp" width="1200" height="333" alt="03 20TH ANNIVERSARY 20周年記念！モラえる企画 感謝を込めて、暮らしにうれしいプレゼント。">
+                <img class="anniversary__heading-img sp" src="img/ny/06anniversary-ttl_sp.webp" width="670" height="211" alt="03 20TH ANNIVERSARY 20周年記念！モラえる企画 感謝を込めて、暮らしにうれしいプレゼント。">
+              </h2>
+              <div class="anniversary__panel">
+                <img class="anniversary__deco anniversary__deco--berry" src="img/ny/06anniversary-decoration1_pc.webp" width="174" height="146" alt="">
+                <img class="anniversary__deco anniversary__deco--leaf" src="img/ny/06anniversary-decoration2_pc.webp" width="214" height="196" alt="">
+                <div class="anniversary__photo"><img class="anniversary__photo-img" src="img/ny/06anniversary-pcg_pc.webp" width="457" height="443" alt="recolte レコルト 自動調理ポット"></div>
+                <div class="anniversary__info">
+                  <p class="anniversary__badge"><img class="anniversary__badge-img" src="img/ny/06anniversary-checkttl_pc.webp" width="509" height="76" alt="抽選で3名様に当たる！"></p>
+                  <h3 class="anniversary__name"><img class="anniversary__name-img" src="img/ny/06anniversary-pcgttl_pc.webp" width="576" height="130" alt="recolte レコルト 自動調理ポット"></h3>
+                  <p class="anniversary__period-label">応募期間</p>
+                  <p class="anniversary__period">2026年12月28日（月）～2027年1月4日（月）</p>
+                  <a class="anniversary__apply" href="https://www.moratame.net/rd/?p=NewyearCP_precam01" target="_blank">
+                    <img class="anniversary__apply-img pc" src="img/ny/06anniversary-br_pc.webp" width="560" height="90" alt="応募はこちら">
+                    <img class="anniversary__apply-img sp" src="img/ny/06anniversary-br_sp.webp" width="550" height="97" alt="応募はこちら">
+                  </a>
+                </div>
               </div>
             </div>
+
           </div>
         </section>
         <!-- ▲ 20周年記念 ▲ -->
 
         <!-- ▼ daily ▼ -->
         <section class="daily" id="daily">
-          <img class="daily__ume" src="img/ny/07daily-ume.webp" width="3840" height="524" alt="">
-          <div class="inner wow animate__animated animate__fadeInUp">
-            <h2 class="daily__heading">
-              <img class="daily__heading-img pc" src="img/ny/07daily-ttl_pc.webp" width="2400" height="899" alt="04 EVERYDAY CAMPAIGN モラタメ毎日キャンペーン">
-              <img class="daily__heading-img sp" src="img/ny/07daily-ttl_sp.webp" width="1340" height="606" alt="04 EVERYDAY CAMPAIGN モラタメ毎日キャンペーン">
-            </h2>
-            <div class="daily__panel">
-              <div class="daily__photo"><img class="daily__photo-img" src="img/ny/07daily-placeholder.svg" width="708" height="708" alt=""></div>
-              <div class="daily__info">
-                <p class="daily__badge"><img class="daily__badge-img" src="img/ny/07daily-checkttl_pc.webp" width="1156" height="184" alt="抽選で100名様に当たる！"></p>
-                <p class="daily__lead">【すかいらーく各店舗】<br class="pc"><span class="sp"> </span>【Uber Eats】<br>などで使える！</p>
-                <p class="daily__prize">¥<span class="daily__num">500</span><span class="daily__unit">クーポン</span></p>
-                <p class="daily__period-label">応募期間</p>
-                <p class="daily__period">2026年12月28日（月）～2027年1月4日（月）</p>
-                <a class="daily__apply" href="https://www.moratame.net/rd/?p=NewyearCP_precam02" target="_blank">応募はこちら<span class="daily__chevron" aria-hidden="true">›</span></a>
+          <div class="container">
+            <img class="daily__ume" src="img/ny/07daily-ume.webp" width="3840" height="524" alt="">
+            <div class="inner wow animate__animated animate__fadeInUp">
+              <h2 class="daily__heading">
+                <img class="daily__heading-img pc" src="img/ny/07daily-ttl_pc.webp" width="2400" height="899" alt="04 EVERYDAY CAMPAIGN モラタメ毎日キャンペーン">
+                <img class="daily__heading-img sp" src="img/ny/07daily-ttl_sp.webp" width="1340" height="606" alt="04 EVERYDAY CAMPAIGN モラタメ毎日キャンペーン">
+              </h2>
+              <div class="daily__panel">
+                <div class="daily__photo"><img class="daily__photo-img" src="img/ny/07daily-placeholder.svg" width="708" height="708" alt=""></div>
+                <div class="daily__info">
+                  <p class="daily__badge"><img class="daily__badge-img" src="img/ny/07daily-checkttl_pc.webp" width="1156" height="184" alt="抽選で100名様に当たる！"></p>
+                  <p class="daily__lead">【すかいらーく各店舗】<br class="pc"><span class="sp"> </span>【Uber Eats】<br>などで使える！</p>
+                  <p class="daily__prize">¥<span class="daily__num">500</span><span class="daily__unit">クーポン</span></p>
+                  <p class="daily__period-label">応募期間</p>
+                  <p class="daily__period">2026年12月28日（月）～2027年1月4日（月）</p>
+                  <a class="daily__apply" href="https://www.moratame.net/rd/?p=NewyearCP_precam02" target="_blank">応募はこちら<span class="daily__chevron" aria-hidden="true">›</span></a>
+                </div>
+              </div>
+              <div class="daily__caution">
+                <p class="daily__caution-title">参加上の注意</p>
+                <ul class="daily__notes">
+                  <li class="daily__note">・キャンペーンに参加するためには、モラタメへの会員登録（住所などのプロフィール登録）またはログインが必要です。</li>
+                  <li class="daily__note">・本企画は予告なく変更または中止する場合があります。</li>
+                  <li class="daily__note">・賞品は、予告なく変更される場合があります。</li>
+                  <li class="daily__note">・住所不明などで賞品をお届けできない場合は、当選を取消させていただく場合がございます。</li>
+                  <li class="daily__note">・当選可否についてのお問い合わせには、お答えできません。</li>
+                </ul>
               </div>
             </div>
-            <div class="daily__caution">
-              <p class="daily__caution-title">参加上の注意</p>
-              <ul class="daily__notes">
-                <li class="daily__note">・キャンペーンに参加するためには、モラタメへの会員登録（住所などのプロフィール登録）またはログインが必要です。</li>
-                <li class="daily__note">・本企画は予告なく変更または中止する場合があります。</li>
-                <li class="daily__note">・賞品は、予告なく変更される場合があります。</li>
-                <li class="daily__note">・住所不明などで賞品をお届けできない場合は、当選を取消させていただく場合がございます。</li>
-                <li class="daily__note">・当選可否についてのお問い合わせには、お答えできません。</li>
-              </ul>
-            </div>
+            <img class="daily__wave" src="img/ny/ornament-sheep-2.webp" alt="">
+
           </div>
-          <img class="daily__wave" src="img/ny/ornament-sheep-2.webp" alt="">
+
         </section>
         <!-- ▲ daily ▲ -->
         <!-- ▼ closing ▼ -->
         <section class="closing bg-pattern">
-          <div class="inner wow animate__animated animate__fadeInUp">
-            <img class="closing__character" src="img/ny/closing-pokke.webp" width="657" alt="">
-            <p class="closing__message">
-              2026年もご利用いただき、<br class="sp">ありがとうございました。<br>
-              感謝の気持ちを込めて、<br class="sp">今回のキャンペーンをご用意しました。<br>
-              この機会に、ぜひご参加ください！<br><br>
-              2027年もモラタメでは、皆さまに<br class="sp">ワクワクを与えられるような<br>サービス運営に努めてまいりますので、<br>今後とも何卒よろしくお願いいたします。<br>
-              <br>
-              モラタメ編集部一同
-            </p>
+          <div class="container">
+            <div class="inner wow animate__animated animate__fadeInUp">
+              <img class="closing__character" src="img/ny/closing-pokke.webp" width="657" alt="">
+              <p class="closing__message">
+                2026年もご利用いただき、<br class="sp">ありがとうございました。<br>
+                感謝の気持ちを込めて、<br class="sp">今回のキャンペーンをご用意しました。<br>
+                この機会に、ぜひご参加ください！<br><br>
+                2027年もモラタメでは、皆さまに<br class="sp">ワクワクを与えられるような<br>サービス運営に努めてまいりますので、<br>今後とも何卒よろしくお願いいたします。<br>
+                <br>
+                モラタメ編集部一同
+              </p>
+            </div>
           </div>
         </section>
         <!-- ▲ closing ▲ -->
