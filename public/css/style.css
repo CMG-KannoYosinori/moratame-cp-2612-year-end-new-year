@@ -1307,11 +1307,12 @@ section.sec02 {
   background: #fff;
   padding: 3rem 2.4rem 3.6rem;
   max-width: 112rem;
-  @container (width < 120rem) {
+  /* @container (width < 120rem) {
     grid-template-columns: 1fr;
-  }
+  } */
   @media (width >= 768px) {
-    grid-template-columns: minmax(0, calc(457 / 1200 * 100vw))
+    grid-template-columns:
+      minmax(0, calc(457 / 1200 * 100vw))
       minmax(calc(220 / 1200 * 100vw), 1fr);
     gap: calc(40 / 1200 * 100vw);
     margin: calc(40 / 1200 * 100vw) auto 0;
@@ -1390,14 +1391,15 @@ section.sec02 {
   display: block;
   margin: 2.4rem auto 0;
   margin-top: 2rem;
-  width: 55rem;
+  width: 100%;
   max-width: 56rem;
   @media (width >= 768px) {
     margin: calc(24 / 1200 * 100vw) auto 0;
-    width: 100%;
+    width: calc(560 / 1200 * 100vw);
   }
   @media (width >= 1200px) {
     margin: 2.4rem auto 0;
+    width: 56rem;
   }
 }
 .anniversary__deco {
