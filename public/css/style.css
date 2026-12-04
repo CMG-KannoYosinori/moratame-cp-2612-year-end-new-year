@@ -376,57 +376,16 @@ body .sp_left {
 /* 
 =================================================================================
 
-▼▼▼　ornament　▼▼▼
-どのブロックにも付けられる飾り。画像と位置はカスタムプロパティで渡す。
-
-<section class="point ornament"> に対して:
-  --ornament-image: url(../img/ny/05coupon-wave.webp);
-  --ornament-ratio: 3840 / 920;
-  --ornament-top / --ornament-right / --ornament-bottom / --ornament-left
-  --ornament-width / --ornament-height
-  --ornament-flip: -1;       左右反転
-  --ornament-padding: 10%;   下にはみ出す分。% は幅基準
-
-=================================================================================
-*/
-.ornament {
-  position: relative;
-  z-index: 0;
-  padding-bottom: var(--ornament-padding, 0);
-}
-.ornament::before {
-  position: absolute;
-  top: var(--ornament-top, auto);
-  right: var(--ornament-right, auto);
-  bottom: var(--ornament-bottom, 0);
-  left: var(--ornament-left, 0);
-  transform: scaleX(var(--ornament-flip, 1));
-  z-index: -1;
-  background-image: var(--ornament-image);
-  background-position: center;
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-  aspect-ratio: var(--ornament-ratio, auto);
-  width: var(--ornament-width, 100%);
-  height: var(--ornament-height, auto);
-  pointer-events: none;
-  content: "";
-}
-/* 
-=================================================================================
-
 ▼▼▼　intro　▼▼▼
 
 =================================================================================
 */
 .intro {
   position: relative;
+  z-index: 0;
   padding-top: 10rem;
-  --ornament-image: url(../img/ny/ornament-sheep-2.webp);
-  --ornament-ratio: 3840 / 814;
-  --ornament-flip: -1;
   /* 高さの約70%をセクション下へ出し、締めの一文が丘の上に乗る */
-  --ornament-padding: 25.3%;
+  padding-bottom: 25.3%;
   background-image:
     url(../img/ny/intro-ume.webp),
     linear-gradient(to bottom, #feeadc 0%, #fffaf0 10rem);
@@ -440,9 +399,9 @@ body .sp_left {
   background-repeat: no-repeat;
   color: #542819;
   font-family: "Zen Maru Gothic", sans-serif;
-  /* ポッケの足元から丘が始まる。締めの一文にはかぶせない */
   @media (width >= 768px) {
-    --ornament-padding: 14.95%;
+    /* ポッケの足元から丘が始まる。締めの一文にはかぶせない */
+    padding-bottom: 14.95%;
     background-position:
       center calc(10rem - 1.770833vw),
       top center;
@@ -452,6 +411,21 @@ body .sp_left {
       center 6.6rem,
       top center;
   }
+}
+.intro::before {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  transform: scaleX(-1);
+  z-index: -1;
+  background-image: url(../img/ny/ornament-sheep-2.webp);
+  background-position: center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  aspect-ratio: 3840 / 814;
+  width: 100%;
+  pointer-events: none;
+  content: "";
 }
 .intro .inner {
   @media (width >= 768px) {
