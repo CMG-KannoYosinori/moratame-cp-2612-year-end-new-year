@@ -1008,10 +1008,10 @@ section.sec02 {
   padding: 0;
   list-style: none;
   @media (width >= 768px) {
-    gap: calc(72 / 1920 * 100vw) calc(32 / 1920 * 100vw);
+    gap: calc(72 / 1200 * 100vw) calc(32 / 1200 * 100vw);
     width: fit-content;
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     gap: 7.2rem 3.2rem;
   }
 }
@@ -1027,13 +1027,13 @@ section.sec02 {
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
     background-image: url(../img/ny/05coupon-frame_pc.webp);
-    background-size: calc(584.5 / 1920 * 100vw) calc(758 / 1920 * 100vw);
-    padding: calc(64 / 1920 * 100vw) calc(44 / 1920 * 100vw)
-      calc(64 / 1920 * 100vw);
-    width: calc(584.5 / 1920 * 100vw);
-    height: calc(758 / 1920 * 100vw);
+    background-size: calc(584.5 / 1200 * 100vw) calc(758 / 1200 * 100vw);
+    padding: calc(64 / 1200 * 100vw) calc(44 / 1200 * 100vw)
+      calc(64 / 1200 * 100vw);
+    width: calc(584.5 / 1200 * 100vw);
+    height: calc(758 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     background-size: 58.45rem 75.8rem;
     padding: 6.4rem 4.4rem 6.4rem;
     width: 58.45rem;
@@ -1048,11 +1048,11 @@ section.sec02 {
   width: 21.8rem;
   height: auto;
   @media (width >= 768px) {
-    top: calc(-38 / 1920 * 100vw);
-    right: calc(25 / 1920 * 100vw);
-    width: calc(300 / 1920 * 100vw);
+    top: calc(-38 / 1200 * 100vw);
+    right: calc(25 / 1200 * 100vw);
+    width: calc(300 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     top: -3.8rem;
     right: 2.5rem;
     width: 30rem;
@@ -1075,12 +1075,12 @@ section.sec02 {
   width: 14rem;
   height: 14rem;
   @media (width >= 768px) {
-    top: calc(-40 / 1920 * 100vw);
-    left: calc(-60 / 1920 * 100vw);
-    width: calc(276 / 1920 * 100vw);
-    height: calc(276 / 1920 * 100vw);
+    top: calc(-40 / 1200 * 100vw);
+    left: calc(-60 / 1200 * 100vw);
+    width: calc(276 / 1200 * 100vw);
+    height: calc(276 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     top: -4rem;
     left: -6rem;
     width: 27.6rem;
@@ -1097,11 +1097,11 @@ section.sec02 {
   line-height: 1.21;
   text-align: center;
   @media (width >= 768px) {
-    margin-top: calc(-8 / 1920 * 100vw);
-    margin-left: calc(4 / 1920 * 100vw);
-    font-size: calc(32 / 1920 * 100vw);
+    margin-top: calc(-8 / 1200 * 100vw);
+    margin-left: calc(4 / 1200 * 100vw);
+    font-size: calc(32 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     margin-top: -0.8rem;
     margin-left: 0.4rem;
     font-size: 3.2rem;
@@ -1113,10 +1113,10 @@ section.sec02 {
   font-size: 1.4rem;
   letter-spacing: 0;
   @media (width >= 768px) {
-    margin-top: calc(4 / 1920 * 100vw);
-    font-size: calc(28 / 1920 * 100vw);
+    margin-top: calc(4 / 1200 * 100vw);
+    font-size: calc(28 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     margin-top: 0.4rem;
     font-size: 2.8rem;
   }
@@ -1132,9 +1132,9 @@ section.sec02 {
   line-height: 1.3;
   text-align: center;
   @media (width >= 768px) {
-    font-size: calc(28 / 1920 * 100vw);
+    font-size: calc(28 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     font-size: 2.8rem;
   }
 }
@@ -1151,12 +1151,12 @@ section.sec02 {
   width: 18rem;
   height: auto;
   @media (width >= 768px) {
-    border-radius: calc(12 / 1920 * 100vw);
+    border-radius: calc(12 / 1200 * 100vw);
     aspect-ratio: 4 / 3;
-    width: calc(310 / 1920 * 100vw);
+    width: calc(310 / 1200 * 100vw);
     object-fit: cover;
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     border-radius: 1.2rem;
     width: 31rem;
   }
@@ -1169,12 +1169,12 @@ section.sec02 {
   margin: 0.8rem auto;
   width: 37.3rem;
   @media (width >= 768px) {
-    top: calc(20 / 1920 * 100vw);
-    grid-template-columns: 1fr calc(68 / 1920 * 100vw);
-    margin: calc(8 / 1920 * 100vw) auto;
-    width: calc(373 / 1920 * 100vw);
+    top: calc(20 / 1200 * 100vw);
+    grid-template-columns: 1fr calc(68 / 1200 * 100vw);
+    margin: calc(8 / 1200 * 100vw) auto;
+    width: calc(373 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     top: 2rem;
     grid-template-columns: 1fr 6.8rem;
     margin: 0.8rem auto;
@@ -1192,9 +1192,9 @@ section.sec02 {
   line-height: 1.65;
   text-align: center;
   @media (width >= 768px) {
-    font-size: calc(28 / 1920 * 100vw);
+    font-size: calc(28 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     font-size: 2.8rem;
   }
 }
@@ -1208,9 +1208,9 @@ section.sec02 {
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 4;
   @media (width >= 768px) {
-    font-size: calc(23 / 1920 * 100vw);
+    font-size: calc(23 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     font-size: 2.3rem;
   }
 }
@@ -1218,9 +1218,9 @@ section.sec02 {
   width: 7.6rem;
   height: auto;
   @media (width >= 768px) {
-    width: calc(76 / 1920 * 100vw);
+    width: calc(76 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     width: 7.6rem;
   }
 }
@@ -1229,9 +1229,9 @@ section.sec02 {
   margin: 0 auto;
   width: 25.9rem;
   @media (width >= 768px) {
-    width: calc(386 / 1920 * 100vw);
+    width: calc(386 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     width: 38.6rem;
   }
 }
@@ -1269,9 +1269,9 @@ section.sec02 {
   /* カード下の青海波。梅の帯の中心が毎日キャンペーンの上端に乗る */
   padding: 4rem 0 calc(100% * 189 / 750);
   @media (width >= 768px) {
-    padding: calc(120 / 1920 * 100vw) 0 calc(200 / 1920 * 100vw);
+    padding: calc(120 / 1200 * 100vw) 0 calc(200 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     padding: 12rem 0 20rem;
   }
 }
@@ -1280,9 +1280,9 @@ section.sec02 {
   width: 67rem;
   max-width: 100%;
   @media (width >= 768px) {
-    width: calc(1200 / 1920 * 100vw);
+    width: calc(1200 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     width: 120rem;
   }
 }
@@ -1311,13 +1311,13 @@ section.sec02 {
     grid-template-columns: 1fr;
   }
   @media (width >= 768px) {
-    grid-template-columns: minmax(0, calc(457 / 1920 * 100vw))
-      minmax(calc(220 / 1920 * 100vw), 1fr);
-    gap: calc(40 / 1920 * 100vw);
-    margin: calc(40 / 1920 * 100vw) auto 0;
-    padding: calc(45 / 1920 * 100vw) calc(50 / 1920 * 100vw);
+    grid-template-columns: minmax(0, calc(457 / 1200 * 100vw))
+      minmax(calc(220 / 1200 * 100vw), 1fr);
+    gap: calc(40 / 1200 * 100vw);
+    margin: calc(40 / 1200 * 100vw) auto 0;
+    padding: calc(45 / 1200 * 100vw) calc(50 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     grid-template-columns: minmax(0, 45.7rem) minmax(22rem, 1fr);
     gap: 4rem;
     margin: 4rem auto 0;
@@ -1329,9 +1329,9 @@ section.sec02 {
   width: 100%;
   max-width: none;
   @media (width >= 768px) {
-    max-width: calc(457 / 1920 * 100vw);
+    max-width: calc(457 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     max-width: 45.7rem;
   }
 }
@@ -1359,12 +1359,12 @@ section.sec02 {
   line-height: 1.65;
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
-    margin-top: calc(30 / 1920 * 100vw);
-    font-size: calc(16 / 1920 * 100vw);
+    margin-top: calc(30 / 1200 * 100vw);
+    font-size: calc(16 / 1200 * 100vw);
     line-height: 1.5;
     font-family: inherit;
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     margin-top: 3rem;
     font-size: 1.6rem;
   }
@@ -1378,11 +1378,11 @@ section.sec02 {
   font-family: "Zen Maru Gothic", sans-serif;
   white-space: nowrap;
   @media (width >= 768px) {
-    font-size: calc(18 / 1920 * 100vw);
+    font-size: calc(18 / 1200 * 100vw);
     line-height: 1.5;
     font-family: inherit;
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     font-size: 1.8rem;
   }
 }
@@ -1393,10 +1393,10 @@ section.sec02 {
   width: 55rem;
   max-width: 56rem;
   @media (width >= 768px) {
-    margin: calc(24 / 1920 * 100vw) auto 0;
+    margin: calc(24 / 1200 * 100vw) auto 0;
     width: 100%;
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     margin: 2.4rem auto 0;
   }
 }
@@ -1410,11 +1410,11 @@ section.sec02 {
   right: -1rem;
   width: 14rem;
   @media (width >= 768px) {
-    top: calc(-30 / 1920 * 100vw);
-    right: calc(-20 / 1920 * 100vw);
-    width: calc(174 / 1920 * 100vw);
+    top: calc(-30 / 1200 * 100vw);
+    right: calc(-20 / 1200 * 100vw);
+    width: calc(174 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     top: -3rem;
     right: -2rem;
     width: 17.4rem;
@@ -1425,11 +1425,11 @@ section.sec02 {
   left: -2rem;
   width: 16rem;
   @media (width >= 768px) {
-    bottom: calc(-40 / 1920 * 100vw);
-    left: calc(-40 / 1920 * 100vw);
-    width: calc(214 / 1920 * 100vw);
+    bottom: calc(-40 / 1200 * 100vw);
+    left: calc(-40 / 1200 * 100vw);
+    width: calc(214 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     bottom: -4rem;
     left: -4rem;
     width: 21.4rem;
@@ -1637,9 +1637,9 @@ ul.item-list > li .content-box .img img {
     background: url(../img/ny/07daily-content_pc.webp) center / 100% 100%
       no-repeat;
     aspect-ratio: 2428 / 1412;
-    width: calc(1212 / 1920 * 100vw);
+    width: calc(1212 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     width: 121.2rem;
   }
 }
@@ -1688,10 +1688,10 @@ ul.item-list > li .content-box .img img {
   @media (width >= 768px) {
     margin: 0 0 0;
     color: #542819;
-    font-size: calc(28 / 1920 * 100vw);
+    font-size: calc(28 / 1200 * 100vw);
     line-height: 1.65;
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     font-size: 2.8rem;
   }
 }
@@ -1705,9 +1705,9 @@ ul.item-list > li .content-box .img img {
   @media (width >= 768px) {
     margin: 0 0 0;
     color: #542819;
-    font-size: calc(67 / 1920 * 100vw);
+    font-size: calc(67 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     font-size: 6.7rem;
   }
 }
@@ -1719,9 +1719,9 @@ ul.item-list > li .content-box .img img {
 .daily__unit {
   font-size: 4.7rem;
   @media (width >= 768px) {
-    font-size: calc(48 / 1920 * 100vw);
+    font-size: calc(48 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     font-size: 4.8rem;
   }
 }
@@ -1734,10 +1734,10 @@ ul.item-list > li .content-box .img img {
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
     color: #542819;
-    font-size: calc(28 / 1920 * 100vw);
+    font-size: calc(28 / 1200 * 100vw);
     font-family: inherit;
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     font-size: 2.8rem;
   }
 }
@@ -1750,10 +1750,10 @@ ul.item-list > li .content-box .img img {
   white-space: nowrap;
   @media (width >= 768px) {
     color: #542819;
-    font-size: calc(28 / 1920 * 100vw);
+    font-size: calc(28 / 1200 * 100vw);
     font-family: inherit;
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     font-size: 2.8rem;
   }
 }
@@ -1774,11 +1774,11 @@ ul.item-list > li .content-box .img img {
   letter-spacing: 0;
   text-decoration: none;
   @media (width >= 768px) {
-    border-radius: calc(12 / 1920 * 100vw);
+    border-radius: calc(12 / 1200 * 100vw);
     height: 7.26cqi;
-    font-size: calc(28 / 1920 * 100vw);
+    font-size: calc(28 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     border-radius: 1.2rem;
     font-size: 2.8rem;
   }
@@ -1799,12 +1799,12 @@ ul.item-list > li .content-box .img img {
   width: 67.8rem;
   max-width: 100%;
   @media (width >= 768px) {
-    margin: calc(48 / 1920 * 100vw) auto 0;
-    padding: calc(42 / 1920 * 100vw) calc(56 / 1920 * 100vw)
-      calc(36 / 1920 * 100vw);
-    width: calc(1212 / 1920 * 100vw);
+    margin: calc(48 / 1200 * 100vw) auto 0;
+    padding: calc(42 / 1200 * 100vw) calc(56 / 1200 * 100vw)
+      calc(36 / 1200 * 100vw);
+    width: calc(1212 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     margin: 4.8rem auto 0;
     padding: 4.2rem 5.6rem 3.6rem;
     width: 121.2rem;
@@ -1819,11 +1819,11 @@ ul.item-list > li .content-box .img img {
   line-height: 1.65;
   text-align: center;
   @media (width >= 768px) {
-    margin: 0 0 calc(16 / 1920 * 100vw);
+    margin: 0 0 calc(16 / 1200 * 100vw);
     color: #b71626;
-    font-size: calc(28 / 1920 * 100vw);
+    font-size: calc(28 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     margin: 0 0 1.6rem;
     font-size: 2.8rem;
   }
@@ -1842,10 +1842,10 @@ ul.item-list > li .content-box .img img {
   @media (width >= 768px) {
     color: #756555;
     font-weight: 500;
-    font-size: calc(24 / 1920 * 100vw);
+    font-size: calc(24 / 1200 * 100vw);
     line-height: 1.65;
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     font-size: 2.4rem;
   }
 }
@@ -1957,10 +1957,10 @@ ul.item-list > li .content-box .img img {
   color: #542819;
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
-    padding-top: calc(120 / 1920 * 100vw);
-    padding-bottom: calc(100 / 1920 * 100vw);
+    padding-top: calc(120 / 1200 * 100vw);
+    padding-bottom: calc(100 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     padding-top: 12rem;
     padding-bottom: 10rem;
   }
@@ -1974,12 +1974,12 @@ ul.item-list > li .content-box .img img {
   max-width: 100%;
   height: auto;
   @media (width >= 768px) {
-    width: calc(500 / 1920 * 100vw);
+    width: calc(500 / 1200 * 100vw);
   }
   @media (width >= 1024px) {
-    width: calc(657 / 1920 * 100vw);
+    width: calc(657 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     width: 65.7rem;
   }
 }
@@ -1991,12 +1991,12 @@ ul.item-list > li .content-box .img img {
   line-height: 1.7;
   text-align: center;
   @media (width >= 768px) {
-    font-size: calc(22 / 1920 * 100vw);
+    font-size: calc(22 / 1200 * 100vw);
   }
   @media (width >= 1024px) {
-    font-size: calc(29 / 1920 * 100vw);
+    font-size: calc(29 / 1200 * 100vw);
   }
-  @media (width >= 1920px) {
+  @media (width >= 1200px) {
     font-size: 2.9rem;
   }
 }
