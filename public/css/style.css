@@ -781,7 +781,10 @@ section.sec02 {
   position: relative;
   padding: 4rem 0 8rem;
   @media (width >= 768px) {
-    padding: 6rem 0 50rem;
+    padding: calc(60 / 1200 * 100vw) 0 calc(320 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    padding: 6rem 0 32rem;
   }
 }
 .coupon__wave {
