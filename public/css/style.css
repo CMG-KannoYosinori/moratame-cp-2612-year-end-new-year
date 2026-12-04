@@ -1932,14 +1932,19 @@ ul.item-list > li .content-box .img img {
 =================================================================================
 */
 .bg-pattern {
-  background: url(../img/ny/closing-pattern.webp) center center / 211px repeat;
+  background: url(../img/ny/closing-pattern.webp) center center / 21.1rem repeat;
 }
 .closing {
   position: relative;
+  padding-top: 6.4rem;
   padding-bottom: 6.4rem;
   color: #542819;
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
+    padding-top: calc(120 / 1920 * 100vw);
+    padding-bottom: calc(100 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
     padding-top: 12rem;
     padding-bottom: 10rem;
   }
@@ -1949,28 +1954,33 @@ ul.item-list > li .content-box .img img {
   margin-right: auto;
   margin-left: auto;
   width: 33.5rem;
-  @media (width >= 768px) {
-    width: auto;
-  }
-}
-.closing__character-img {
-  width: 65.7rem;
+  width: 50rem;
   max-width: 100%;
   height: auto;
+  @media (width >= 768px) {
+    width: calc(500 / 1920 * 100vw);
+  }
+  @media (width >= 1024px) {
+    width: calc(657 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
+    width: 65.7rem;
+  }
 }
 .closing__message {
   margin-top: 7rem;
   margin-right: auto;
   margin-left: auto;
-  max-width: 85vw;
-  font-weight: 500;
   font-size: 2.8rem;
   line-height: 1.7;
   text-align: center;
   @media (width >= 768px) {
-    margin-right: 0;
-    margin-left: 0;
-    max-width: none;
+    font-size: calc(22 / 1920 * 100vw);
+  }
+  @media (width >= 1024px) {
+    font-size: calc(29 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
     font-size: 2.9rem;
   }
 }
