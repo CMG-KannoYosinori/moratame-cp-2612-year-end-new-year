@@ -1993,12 +1993,11 @@ ul.item-list > li .content-box .img img {
   line-height: 1.7;
   text-align: center;
   @media (width >= 768px) {
-    font-size: calc(22 / 1200 * 100vw);
-  }
-  @media (width >= 1024px) {
+    margin-top: calc(64 / 1200 * 100vw);
     font-size: calc(29 / 1200 * 100vw);
   }
   @media (width >= 1200px) {
+    margin-top: 6.4rem;
     font-size: 2.9rem;
   }
 }
