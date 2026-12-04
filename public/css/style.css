@@ -525,7 +525,11 @@ body .sp_left {
 .campaign-menu {
   padding: 4rem;
   @media (width >= 768px) {
-    padding: 2rem 4rem 4rem;
+    padding: calc(80 / 1200 * 100vw) calc(40 / 1200 * 100vw)
+      calc(160 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    padding: 8rem 4rem 16rem;
   }
 }
 .campaign-menu .heading {
