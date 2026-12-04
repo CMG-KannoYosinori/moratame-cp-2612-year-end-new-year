@@ -338,7 +338,7 @@ body .sp_left {
 ▼▼▼　ornament　▼▼▼
 どのブロックにも付けられる飾り。画像と位置はカスタムプロパティで渡す。
 
-<section class="sec02 ornament"> に対して:
+<section class="point ornament"> に対して:
   --ornament-image: url(../img/ny/05coupon-wave.webp);
   --ornament-ratio: 3840 / 920;
   --ornament-top / --ornament-right / --ornament-bottom / --ornament-left
@@ -566,22 +566,22 @@ body .sp_left {
 /* 
 =================================================================================
 
-▼▼▼　sec02　▼▼▼
+▼▼▼　point　▼▼▼
 
 =================================================================================
 */
-section.sec02 {
+.point {
   z-index: 9;
   margin-top: 8rem;
 }
-.sec02 .arch img {
+.point__arch-img {
   width: 100%;
   height: auto;
 }
-.sec02 .body {
+.point__body {
   position: relative;
   margin-top: -23.2vw;
-  background-image: url(../img/ny/04decoration-point-back_sp.webp);
+  background-image: url(../img/ny/point-body_sp.webp);
   background-position: center 30rem;
   background-size: 100% auto;
   background-repeat: no-repeat;
@@ -589,11 +589,11 @@ section.sec02 {
   padding-top: 0.1rem;
   @media (width >= 768px) {
     margin-top: -6.5vw;
-    background-image: url(../img/ny/04decoration-point-back_pc.webp);
+    background-image: url(../img/ny/point-body_pc.webp);
     background-position: center 12rem;
   }
 }
-.sec02 .heading {
+.point__heading {
   margin: -8vw auto 0;
   margin-top: -4rem;
   width: 67rem;
@@ -603,14 +603,14 @@ section.sec02 {
     width: 84rem;
   }
 }
-.sec02 .heading img,
-.sec02 .steps img,
-.sec02 .bonus img,
-.sec02 .more img {
+.point__heading-img,
+.point__steps-img,
+.point__bonus-img,
+.point__more-img {
   width: 100%;
   height: auto;
 }
-.sec02 .count-box {
+.point__count {
   margin: 3rem auto 0;
   margin-top: 2rem;
   border: 0.3rem solid #e4c99a;
@@ -626,7 +626,7 @@ section.sec02 {
     width: 72rem;
   }
 }
-.sec02 .count-box .txt01 {
+.point__count-label {
   color: #5a3318;
   font-weight: 700;
   font-size: 3.2rem !important;
@@ -638,7 +638,16 @@ section.sec02 {
     line-height: 1.6 !important;
   }
 }
-.sec02 .btn01 > a {
+.point__login > a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5em;
+  border-radius: 0.6rem;
+  background: #f24f4b;
+  padding: 0.5em 1.5em;
+  color: #fff;
+  line-height: 1.5;
   @media (width >= 768px) {
     font-weight: 700;
     font-size: 3.4rem;
@@ -646,7 +655,7 @@ section.sec02 {
     font-family: "Zen Maru Gothic", sans-serif;
   }
 }
-.sec02 .count-box .txt02 {
+.point__count-note {
   @media (width >= 768px) {
     color: #542819;
     font-weight: 500;
@@ -655,12 +664,26 @@ section.sec02 {
     font-family: "Noto Sans JP", sans-serif;
   }
 }
-.sec02 .count-box a.link {
+.point__count-link {
+  color: #e33224;
+  text-decoration: underline;
   @media (width >= 768px) {
     color: #ff3b42;
   }
 }
-.sec02 .notes {
+.point__count-num {
+  font-weight: 900;
+  font-size: 6.8rem;
+  line-height: 1.6;
+  font-family: "Zen Maru Gothic", sans-serif;
+  text-align: center;
+  @media (width >= 768px) {
+    font-size: 11.6rem;
+    line-height: 1;
+    font-family: inherit;
+  }
+}
+.point__notes {
   margin: 3rem auto 0;
   width: 82rem;
   max-width: 100%;
@@ -675,23 +698,23 @@ section.sec02 {
     line-height: 1.6;
   }
 }
-.sec02 .notes p {
+.point__note {
   margin: 0;
   padding-left: 1em;
   text-indent: -1em;
 }
-.sec02 .notes .alert {
+.point__note--alert {
   color: #db4d54;
   @media (width >= 768px) {
     color: #ff3b42;
   }
 }
-.sec02 .steps {
+.point__steps {
   margin: 4rem auto 0;
   width: 91rem;
   max-width: 100%;
 }
-.sec02 .bonus {
+.point__bonus {
   margin: -2rem auto 0;
   margin-top: 0;
   width: 64.5rem;
@@ -701,7 +724,7 @@ section.sec02 {
     width: 117.3rem;
   }
 }
-.sec02 .more {
+.point__more {
   display: block;
   position: relative;
   z-index: 1;
@@ -709,7 +732,7 @@ section.sec02 {
   width: 55rem;
   max-width: 100%;
 }
-.sec02 .coins {
+.point__coins {
   position: absolute;
   right: 0;
   bottom: 18rem;
@@ -719,7 +742,7 @@ section.sec02 {
   height: auto;
   pointer-events: none;
 }
-.sec02 .hill {
+.point__hill {
   display: block;
   position: relative;
   z-index: 1;
@@ -729,7 +752,7 @@ section.sec02 {
   height: auto;
   pointer-events: none;
 }
-.sec02 .inner {
+.point .inner {
   position: relative;
   z-index: 1;
 }
@@ -750,18 +773,6 @@ section.sec02 {
 }
 .midashi01 .txt {
   display: inline-block;
-}
-.count {
-  font-weight: 900;
-  font-size: 6.8rem;
-  line-height: 1.6;
-  font-family: "Zen Maru Gothic", sans-serif;
-  text-align: center;
-  @media (width >= 768px) {
-    font-size: 11.6rem;
-    line-height: 1;
-    font-family: inherit;
-  }
 }
 .midashi01 .img img {
   width: 9.1rem;
