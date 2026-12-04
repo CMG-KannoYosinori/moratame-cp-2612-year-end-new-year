@@ -765,6 +765,9 @@ body .sp_left {
   width: 62rem;
   max-width: 100%;
   @media (width >= 768px) {
+    width: calc(760 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
     width: 76rem;
   }
 }
