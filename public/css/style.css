@@ -576,7 +576,6 @@ body .sp_left {
 */
 .point {
   z-index: 9;
-  margin-top: 8rem;
 }
 .point__arch-img {
   width: 100%;
@@ -584,7 +583,6 @@ body .sp_left {
 }
 .point__body {
   position: relative;
-  margin-top: -23.2vw;
   background-image: url(../img/ny/point-body_sp.webp);
   background-position: center 30rem;
   background-size: 100% auto;
@@ -592,18 +590,26 @@ body .sp_left {
   background-color: #fee7da;
   padding-top: 0.1rem;
   @media (width >= 768px) {
-    margin-top: -6.5vw;
     background-image: url(../img/ny/point-body_pc.webp);
+    background-position: center calc(120 / 1920 * 100vw);
+    padding-top: 0;
+    padding-bottom: calc(320 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    padding-bottom: 32rem;
+  }
+  @media (width >= 1920px) {
     background-position: center 12rem;
   }
 }
 .point__heading {
-  margin: -8vw auto 0;
-  margin-top: -4rem;
+  margin: 0 auto 0;
   width: 67rem;
   max-width: 100%;
   @media (width >= 768px) {
-    margin: -8vw auto 0;
+    width: calc(840 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
     width: 84rem;
   }
 }
@@ -613,6 +619,15 @@ body .sp_left {
 .point__more-img {
   width: 100%;
   height: auto;
+}
+.point__heading-img {
+  margin-top: -24rem;
+  @media (width >= 768px) {
+    margin-top: calc(-100 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    margin-top: -10rem;
+  }
 }
 .point__count {
   margin: 3rem auto 0;
@@ -749,12 +764,20 @@ body .sp_left {
 .point__hill {
   display: block;
   position: relative;
+  position: absolute;
+  bottom: -31px;
   z-index: 1;
   margin-top: -4rem;
   margin-bottom: 0;
   width: 100%;
   height: auto;
   pointer-events: none;
+  @media (width >= 768px) {
+    bottom: calc(-50 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
+    bottom: -5rem;
+  }
 }
 .point .inner {
   position: relative;
