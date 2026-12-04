@@ -1613,8 +1613,6 @@ ul.item-list > li .content-box .img img {
   container-type: inline-size;
   margin: 0 auto;
   margin-top: 6rem;
-  background: url(../img/ny/07daily-content_pc.webp) center / 100% 100%
-    no-repeat;
   background-image: url(../img/ny/07daily-content_sp.webp);
   aspect-ratio: 1360 / 1875;
   width: 67.8rem;
