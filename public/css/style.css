@@ -170,6 +170,15 @@ body .sp_left {
   font-size: 2.9rem;
 }
 
+.hero__period-mark {
+  display: inline-block;
+  vertical-align: 0.2em;
+  transform: translateY(-0.2em);
+  margin-right: 1rem;
+  font-size: 1.7rem;
+  line-height: 1;
+}
+
 /* 
 =================================================================================
 
