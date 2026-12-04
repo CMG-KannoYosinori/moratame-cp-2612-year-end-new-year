@@ -1241,19 +1241,19 @@ body .sp_left {
   grid-template-columns: 1fr 6.8rem;
   align-items: center;
   margin: 0.8rem auto;
-  width: 37.3rem;
+  width: 39rem;
   @media (width >= 768px) {
     top: calc(20 / 1200 * (100vw - 10rem));
     grid-template-columns: 1fr calc(68 / 1200 * (100vw - 10rem));
     margin: calc(8 / 1200 * (100vw - 10rem)) auto;
-    width: calc(373 / 1200 * (100vw - 10rem));
+    width: calc(390 / 1200 * (100vw - 10rem));
     max-width: 100%;
   }
   @media (width >= 1300px) {
     top: 2rem;
     grid-template-columns: 1fr 6.8rem;
     margin: 0.8rem auto;
-    width: 37.3rem;
+    width: 39rem;
   }
 }
 .coupon__point-label,
@@ -1283,10 +1283,10 @@ body .sp_left {
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 4;
   @media (width >= 768px) {
-    font-size: calc(23 / 1200 * (100vw - 10rem));
+    font-size: calc(21 / 1200 * (100vw - 10rem));
   }
   @media (width >= 1300px) {
-    font-size: 2.3rem;
+    font-size: 2.1rem;
   }
 }
 .coupon__pokke {
