@@ -1621,6 +1621,9 @@ ul.item-list > li .content-box .img img {
     background: url(../img/ny/07daily-content_pc.webp) center / 100% 100%
       no-repeat;
     aspect-ratio: 2428 / 1412;
+    width: calc(1212 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
     width: 121.2rem;
   }
 }
@@ -1669,8 +1672,11 @@ ul.item-list > li .content-box .img img {
   @media (width >= 768px) {
     margin: 0 0 0;
     color: #542819;
-    font-size: 2.8rem;
+    font-size: calc(28 / 1920 * 100vw);
     line-height: 1.65;
+  }
+  @media (width >= 1920px) {
+    font-size: 2.8rem;
   }
 }
 .daily__prize {
@@ -1683,6 +1689,9 @@ ul.item-list > li .content-box .img img {
   @media (width >= 768px) {
     margin: 0 0 0;
     color: #542819;
+    font-size: calc(67 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
     font-size: 6.7rem;
   }
 }
@@ -1694,6 +1703,9 @@ ul.item-list > li .content-box .img img {
 .daily__unit {
   font-size: 4.7rem;
   @media (width >= 768px) {
+    font-size: calc(48 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
     font-size: 4.8rem;
   }
 }
@@ -1706,8 +1718,11 @@ ul.item-list > li .content-box .img img {
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
     color: #542819;
-    font-size: 2.8rem;
+    font-size: calc(28 / 1920 * 100vw);
     font-family: inherit;
+  }
+  @media (width >= 1920px) {
+    font-size: 2.8rem;
   }
 }
 .daily__period {
@@ -1715,12 +1730,15 @@ ul.item-list > li .content-box .img img {
   font-weight: 700;
   font-size: 2.9rem;
   line-height: 1.65;
-  white-space: nowrap;
   font-family: "Zen Maru Gothic", sans-serif;
+  white-space: nowrap;
   @media (width >= 768px) {
     color: #542819;
-    font-size: 2.8rem;
+    font-size: calc(28 / 1920 * 100vw);
     font-family: inherit;
+  }
+  @media (width >= 1920px) {
+    font-size: 2.8rem;
   }
 }
 .daily__apply {
@@ -1740,8 +1758,12 @@ ul.item-list > li .content-box .img img {
   letter-spacing: 0;
   text-decoration: none;
   @media (width >= 768px) {
-    border-radius: 1.2rem;
+    border-radius: calc(12 / 1920 * 100vw);
     height: 7.26cqi;
+    font-size: calc(28 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
+    border-radius: 1.2rem;
     font-size: 2.8rem;
   }
 }
@@ -1761,6 +1783,12 @@ ul.item-list > li .content-box .img img {
   width: 67.8rem;
   max-width: 100%;
   @media (width >= 768px) {
+    margin: calc(48 / 1920 * 100vw) auto 0;
+    padding: calc(42 / 1920 * 100vw) calc(56 / 1920 * 100vw)
+      calc(36 / 1920 * 100vw);
+    width: calc(1212 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
     margin: 4.8rem auto 0;
     padding: 4.2rem 5.6rem 3.6rem;
     width: 121.2rem;
@@ -1775,8 +1803,12 @@ ul.item-list > li .content-box .img img {
   line-height: 1.65;
   text-align: center;
   @media (width >= 768px) {
-    margin: 0 0 1.6rem;
+    margin: 0 0 calc(16 / 1920 * 100vw);
     color: #b71626;
+    font-size: calc(28 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
+    margin: 0 0 1.6rem;
     font-size: 2.8rem;
   }
 }
@@ -1794,8 +1826,11 @@ ul.item-list > li .content-box .img img {
   @media (width >= 768px) {
     color: #756555;
     font-weight: 500;
-    font-size: 2.4rem;
+    font-size: calc(24 / 1920 * 100vw);
     line-height: 1.65;
+  }
+  @media (width >= 1920px) {
+    font-size: 2.4rem;
   }
 }
 .daily__note + .daily__note {
