@@ -152,12 +152,24 @@ body .sp_left {
   line-height: 1;
   text-align: center;
   white-space: nowrap;
+  @media (width >= 768px) {
+    margin: calc(52 / 1200 * 100vw) 0 0;
+  }
+  @media (width >= 1200px) {
+    margin: 5.2rem 0 0;
+  }
 }
 .hero__period-label {
   display: block;
   font-size: 3.8rem;
   line-height: 1.45;
   letter-spacing: 0;
+  @media (width >= 768px) {
+    font-size: calc(38 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    font-size: 3.8rem;
+  }
 }
 .hero__period-date {
   display: block;
@@ -165,9 +177,21 @@ body .sp_left {
   font-size: 3.6rem;
   line-height: 1.55;
   letter-spacing: 0;
+  @media (width >= 768px) {
+    font-size: calc(36 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    font-size: 3.6rem;
+  }
 }
 .hero__unit {
   font-size: 2.9rem;
+  @media (width >= 768px) {
+    font-size: calc(29 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    font-size: 2.9rem;
+  }
 }
 
 .hero__period-mark {
@@ -177,8 +201,15 @@ body .sp_left {
   margin-right: 1rem;
   font-size: 1.7rem;
   line-height: 1;
+  @media (width >= 768px) {
+    margin-right: calc(10 / 1200 * 100vw);
+    font-size: calc(17 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    margin-right: 1rem;
+    font-size: 1.7rem;
+  }
 }
-
 /* 
 =================================================================================
 
