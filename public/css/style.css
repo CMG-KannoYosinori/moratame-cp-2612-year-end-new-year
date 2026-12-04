@@ -94,81 +94,82 @@ body .sp_left {
     text-align: unset !important;
   }
 }
-.mv {
+.hero {
   position: relative;
   z-index: 11;
-  .left_box,
-  .right_box {
-    display: none;
-  }
-  .catch img {
-    width: 100%;
-    height: auto;
-  }
   @media (width >= 768px) {
     display: flex;
     justify-content: center;
     align-items: center;
-    background: url(../img/ny/mv_bg.png) center center / cover no-repeat;
+    background: url(../img/ny/hero-bg.webp) center center / cover no-repeat;
     padding: 12rem 0 3rem;
     height: auto;
-    img {
-      width: 124rem;
-    }
-    .period {
-      margin: 5.2rem 0 0;
-      color: #542819;
-      font-weight: 900;
-      line-height: 1;
-      text-align: center;
-      white-space: nowrap;
-    }
-    .period-label {
-      display: block;
-      font-size: 3.8rem;
-      line-height: 1.45;
-      letter-spacing: 0;
-    }
-    .period-date {
-      display: block;
-      margin-top: 2rem;
-      font-size: 3.6rem;
-      line-height: 1.55;
-      letter-spacing: 0;
-      .unit {
-        font-size: 2.9rem;
-      }
-    }
-    .left_box {
-      display: block;
-      position: absolute;
-      top: 0;
-      left: 0;
-      z-index: 1;
-      width: 58.3rem;
-      max-width: 30vw;
-      pointer-events: none;
-    }
-    .right_box {
-      display: block;
-      position: absolute;
-      top: 0;
-      right: 0;
-      z-index: 1;
-      width: 63.5rem;
-      max-width: 30vw;
-      pointer-events: none;
-    }
-    .catch {
-      width: 124rem;
-      max-width: 60vw;
-      pointer-events: none;
-    }
-    .catch img {
-      width: 124rem;
-    }
   }
 }
+.hero__side {
+  display: none;
+}
+.hero__side--left {
+  @media (width >= 768px) {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 58.3rem;
+    max-width: 30vw;
+    pointer-events: none;
+  }
+}
+.hero__side--right {
+  @media (width >= 768px) {
+    display: block;
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 1;
+    width: 63.5rem;
+    max-width: 30vw;
+    pointer-events: none;
+  }
+}
+.hero__catch {
+  @media (width >= 768px) {
+    width: 124rem;
+    max-width: 60vw;
+    pointer-events: none;
+  }
+}
+.hero__side-img,
+.hero__catch-img {
+  width: 100%;
+  height: auto;
+}
+.hero__period {
+  margin: 5.2rem 0 0;
+  color: #542819;
+  font-weight: 900;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+}
+.hero__period-label {
+  display: block;
+  font-size: 3.8rem;
+  line-height: 1.45;
+  letter-spacing: 0;
+}
+.hero__period-date {
+  display: block;
+
+  font-size: 3.6rem;
+  line-height: 1.55;
+  letter-spacing: 0;
+}
+.hero__unit {
+  font-size: 2.9rem;
+}
+
 /* 
 =================================================================================
 
@@ -2502,8 +2503,6 @@ ol.header02 > li {
 h1 a {
   display: inline-block;
 }
-.mv picture,
-.mv img,
 .sv picture,
 .sv img {
   width: 100%;
