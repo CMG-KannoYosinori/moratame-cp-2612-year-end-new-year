@@ -630,8 +630,7 @@ body .sp_left {
 }
 .point__heading-img,
 .point__steps-img,
-.point__bonus-img,
-.point__more-img {
+.point__bonus-img {
   width: 100%;
   height: auto;
 }
@@ -758,13 +757,20 @@ body .sp_left {
     width: 117.3rem;
   }
 }
-.point__more {
+.more {
   display: block;
   position: relative;
   z-index: 1;
   margin: 2rem auto 0;
-  width: 55rem;
+  width: 62rem;
   max-width: 100%;
+  @media (width >= 768px) {
+    width: 76rem;
+  }
+}
+.more__img {
+  width: 100%;
+  height: auto;
 }
 .point__coins {
   position: absolute;
@@ -877,8 +883,7 @@ body .sp_left {
   }
 }
 .coupon__heading-img,
-.coupon__sheet-img,
-.coupon__more-img {
+.coupon__sheet-img {
   width: 100%;
   height: auto;
 }
@@ -1316,15 +1321,7 @@ body .sp_left {
     font-size: 4.2rem;
   }
 }
-.coupon__more {
-  display: block;
-  margin: 2rem auto 0;
-  width: 62rem;
-  max-width: 100%;
-  @media (width >= 768px) {
-    width: 76rem;
-  }
-}
+
 .anniversary {
   position: relative;
   z-index: 10;
