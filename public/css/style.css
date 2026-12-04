@@ -1253,7 +1253,10 @@ section.sec02 {
   /* カード下の青海波。梅の帯の中心が毎日キャンペーンの上端に乗る */
   padding: 4rem 0 calc(100% * 189 / 750);
   @media (width >= 768px) {
-    padding: 12rem 0 calc(100vw * 200 / 1920);
+    padding: calc(120 / 1920 * 100vw) 0 calc(200 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
+    padding: 12rem 0 20rem;
   }
 }
 .anniversary .heading {
@@ -1261,6 +1264,9 @@ section.sec02 {
   width: 67rem;
   max-width: 100%;
   @media (width >= 768px) {
+    width: calc(1200 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
     width: 120rem;
   }
 }
@@ -1289,6 +1295,13 @@ section.sec02 {
     grid-template-columns: 1fr;
   }
   @media (width >= 768px) {
+    grid-template-columns: minmax(0, calc(457 / 1920 * 100vw))
+      minmax(calc(220 / 1920 * 100vw), 1fr);
+    gap: calc(40 / 1920 * 100vw);
+    margin: calc(40 / 1920 * 100vw) auto 0;
+    padding: calc(45 / 1920 * 100vw) calc(50 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
     grid-template-columns: minmax(0, 45.7rem) minmax(22rem, 1fr);
     gap: 4rem;
     margin: 4rem auto 0;
@@ -1300,6 +1313,9 @@ section.sec02 {
   width: 100%;
   max-width: none;
   @media (width >= 768px) {
+    max-width: calc(457 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
     max-width: 45.7rem;
   }
 }
@@ -1327,10 +1343,14 @@ section.sec02 {
   line-height: 1.65;
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
-    margin-top: 3rem;
-    font-size: 1.6rem;
+    margin-top: calc(30 / 1920 * 100vw);
+    font-size: calc(16 / 1920 * 100vw);
     line-height: 1.5;
     font-family: inherit;
+  }
+  @media (width >= 1920px) {
+    margin-top: 3rem;
+    font-size: 1.6rem;
   }
 }
 .anniversary .period {
@@ -1339,12 +1359,15 @@ section.sec02 {
   font-weight: 700;
   font-size: 2.8rem;
   line-height: 1.65;
-  white-space: nowrap;
   font-family: "Zen Maru Gothic", sans-serif;
+  white-space: nowrap;
   @media (width >= 768px) {
-    font-size: 1.8rem;
+    font-size: calc(18 / 1920 * 100vw);
     line-height: 1.5;
     font-family: inherit;
+  }
+  @media (width >= 1920px) {
+    font-size: 1.8rem;
   }
 }
 .anniversary .apply {
@@ -1354,8 +1377,11 @@ section.sec02 {
   width: 55rem;
   max-width: 56rem;
   @media (width >= 768px) {
-    margin: 2.4rem auto 0;
+    margin: calc(24 / 1920 * 100vw) auto 0;
     width: 100%;
+  }
+  @media (width >= 1920px) {
+    margin: 2.4rem auto 0;
   }
 }
 .anniversary .deco {
@@ -1368,6 +1394,11 @@ section.sec02 {
   right: -1rem;
   width: 14rem;
   @media (width >= 768px) {
+    top: calc(-30 / 1920 * 100vw);
+    right: calc(-20 / 1920 * 100vw);
+    width: calc(174 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
     top: -3rem;
     right: -2rem;
     width: 17.4rem;
@@ -1378,6 +1409,11 @@ section.sec02 {
   left: -2rem;
   width: 16rem;
   @media (width >= 768px) {
+    bottom: calc(-40 / 1920 * 100vw);
+    left: calc(-40 / 1920 * 100vw);
+    width: calc(214 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
     bottom: -4rem;
     left: -4rem;
     width: 21.4rem;
