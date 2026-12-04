@@ -54,38 +54,52 @@ body {
   padding-bottom: 25rem !important;
 }
 .sp_mt80 {
-  @media (width < 768px) {
-    margin-top: 8rem !important;
+  margin-top: 8rem !important;
+  @media (width >= 768px) {
+    margin-top: unset !important;
   }
 }
 .sp_pt100 {
-  @media (width < 768px) {
-    padding-top: 10rem !important;
+  padding-top: 10rem !important;
+  @media (width >= 768px) {
+    padding-top: unset !important;
   }
 }
 .sp_pt80 {
-  @media (width < 768px) {
-    padding-top: 8rem !important;
+  padding-top: 8rem !important;
+  @media (width >= 768px) {
+    padding-top: unset !important;
   }
 }
 .sp_pb130 {
-  @media (width < 768px) {
-    padding-bottom: 13rem !important;
+  padding-bottom: 13rem !important;
+  @media (width >= 768px) {
+    padding-bottom: unset !important;
   }
 }
 .sp_pb150 {
-  @media (width < 768px) {
-    padding-bottom: 15rem !important;
+  padding-bottom: 15rem !important;
+  @media (width >= 768px) {
+    padding-bottom: unset !important;
   }
 }
 body .sp_left {
-  @media (width < 768px) {
-    text-align: left !important;
+  text-align: left !important;
+  @media (width >= 768px) {
+    text-align: unset !important;
   }
 }
 .mv {
   position: relative;
   z-index: 11;
+  .left_box,
+  .right_box {
+    display: none;
+  }
+  .catch img {
+    width: 100%;
+    height: auto;
+  }
   @media (width >= 768px) {
     display: flex;
     justify-content: center;
@@ -121,6 +135,7 @@ body .sp_left {
       }
     }
     .left_box {
+      display: block;
       position: absolute;
       top: 0;
       left: 0;
@@ -130,6 +145,7 @@ body .sp_left {
       pointer-events: none;
     }
     .right_box {
+      display: block;
       position: absolute;
       top: 0;
       right: 0;
@@ -143,15 +159,8 @@ body .sp_left {
       max-width: 60vw;
       pointer-events: none;
     }
-  }
-  @media (width < 768px) {
-    .left_box,
-    .right_box {
-      display: none;
-    }
     .catch img {
-      width: 100%;
-      height: auto;
+      width: 124rem;
     }
   }
 }
@@ -167,12 +176,11 @@ body .sp_left {
   background-color: #fff;
   padding-top: 2rem;
   padding-bottom: 2rem;
+  text-align: center;
   @media (width >= 768px) {
     padding-top: 1rem;
     padding-bottom: 1rem;
-  }
-  @media (width < 768px) {
-    text-align: center;
+    text-align: unset;
   }
 }
 .universal-footer .br::before {
@@ -212,16 +220,16 @@ body .sp_left {
 .universal-footer .universal-footer__col-pmark-image {
   position: absolute;
   top: 2rem;
+  right: calc(50% + 10em);
+  width: 5em;
   @media (width >= 768px) {
     display: block;
     position: absolute;
     top: 0;
+    right: auto;
     left: 0;
+    width: auto;
     font-size: 0;
-  }
-  @media (width < 768px) {
-    right: calc(50% + 10em);
-    width: 5em;
   }
 }
 .universal-footer .universal-footer__col-pmark-image img {
@@ -259,11 +267,10 @@ body .sp_left {
   .universal-footer__col-main
   .universal-footer__col-main__definition-term {
   display: block;
+  margin-bottom: 0.5rem;
   @media (width >= 768px) {
     display: inline-block;
-  }
-  @media (width < 768px) {
-    margin-bottom: 0.5rem;
+    margin-bottom: 0;
   }
 }
 .universal-footer
@@ -275,8 +282,9 @@ body .sp_left {
   .universal-footer__col-main
   .universal-footer__col-main__definition-description
   a {
-  @media (width < 768px) {
-    line-height: 2rem;
+  line-height: 2rem;
+  @media (width >= 768px) {
+    line-height: unset;
   }
 }
 .universal-footer
@@ -305,16 +313,18 @@ body .sp_left {
 .universal-footer
   .universal-footer__col-main
   .universal-footer__col-main__list:nth-child(2)::after {
-  @media (width < 768px) {
-    content: "";
+  content: "";
+  @media (width >= 768px) {
+    content: " | ";
   }
 }
 .universal-footer
   .universal-footer__col-main
   .universal-footer__col-main__list:nth-of-type(3)::before {
-  @media (width < 768px) {
-    content: "\A";
-    white-space: pre;
+  content: "\A";
+  white-space: pre;
+  @media (width >= 768px) {
+    content: none;
   }
 }
 /* 
@@ -410,42 +420,47 @@ section.sec01 {
   max-width: none;
 }
 .sec01 .box01 {
+  position: relative;
   font-weight: 500;
+  font-size: 3.2rem !important;
   line-height: 1.8;
   @media (width >= 768px) {
     display: flex;
+    position: static;
     justify-content: space-between;
     align-items: center;
     gap: 1em;
     font-size: 2.9rem !important;
   }
-  @media (width < 768px) {
-    position: relative;
-    font-size: 3.2rem !important;
-  }
 }
 .sec01 .box01 .tail {
-  @media (width < 768px) {
-    font-size: 3.3rem;
+  font-size: 3.3rem;
+  @media (width >= 768px) {
+    font-size: inherit;
   }
 }
 .sec01 .box01 .img {
+  position: absolute;
+  right: 5rem;
+  bottom: -20rem;
   width: 10.4rem;
   @media (width >= 768px) {
+    position: static;
+    right: auto;
+    bottom: auto;
     width: 13.4rem;
-  }
-  @media (width < 768px) {
-    position: absolute;
-    right: 5rem;
-    bottom: -20rem;
   }
 }
 .sec01 .box02 {
-  @media (width < 768px) {
-    margin: 16.4rem 0 0;
-    font-weight: 700;
-    font-size: 4.2rem;
-    line-height: 1.8;
+  margin: 16.4rem 0 0;
+  font-weight: 700;
+  font-size: 4.2rem;
+  line-height: 1.8;
+  @media (width >= 768px) {
+    margin: unset;
+    font-weight: unset;
+    font-size: unset;
+    line-height: unset;
   }
 }
 .sec01 .bg-left {
@@ -598,11 +613,9 @@ section.sec02 {
 .sec02 .count-box .txt01 {
   color: #5a3318;
   font-weight: 700;
+  font-size: 3.2rem !important;
+  line-height: 1.5 !important;
   font-family: "Zen Maru Gothic", sans-serif;
-  @media (width < 768px) {
-    font-size: 3.2rem !important;
-    line-height: 1.5 !important;
-  }
   @media (width >= 768px) {
     color: #542819;
     font-size: 3.4rem !important;
@@ -724,19 +737,21 @@ section.sec02 {
 }
 .count {
   font-weight: 900;
-  font-size: 11.6rem;
-  line-height: 1;
+  font-size: 6.8rem;
+  line-height: 1.6;
+  font-family: "Zen Maru Gothic", sans-serif;
   text-align: center;
-  @media (width < 768px) {
-    font-size: 6.8rem;
-    line-height: 1.6;
-    font-family: "Zen Maru Gothic", sans-serif;
+  @media (width >= 768px) {
+    font-size: 11.6rem;
+    line-height: 1;
+    font-family: inherit;
   }
 }
 .midashi01 .img img {
-  @media (width < 768px) {
-    width: 9.1rem;
-    height: auto;
+  width: 9.1rem;
+  height: auto;
+  @media (width >= 768px) {
+    width: auto;
   }
 }
 /* 
@@ -847,14 +862,17 @@ section.sec02 {
 }
 .coupon__amount,
 .coupon__latin {
-  @media (width < 768px) {
-    font-weight: 700;
-    font-family: "Fredoka", sans-serif;
+  font-weight: 700;
+  font-family: "Fredoka", sans-serif;
+  @media (width >= 768px) {
+    font-weight: inherit;
+    font-family: inherit;
   }
 }
 .coupon__amount {
-  @media (width < 768px) {
-    font-size: 6rem;
+  font-size: 6rem;
+  @media (width >= 768px) {
+    font-size: inherit;
   }
 }
 .coupon__yen {
@@ -908,30 +926,29 @@ section.sec02 {
   }
 }
 .coupon__period {
-  @media (width < 768px) {
-    font-weight: 700;
-    line-height: calc(40 / 28);
-    font-family: "Zen Maru Gothic", sans-serif;
+  line-height: calc(40 / 28);
+  font-family: "Zen Maru Gothic", sans-serif;
+  @media (width >= 768px) {
+    line-height: 1.5;
+    font-family: inherit;
   }
 }
 .coupon__target {
-  @media (width < 768px) {
-    font-weight: 700;
-    line-height: 1.65;
-    font-family: "Zen Maru Gothic", sans-serif;
+  line-height: 1.65;
+  font-family: "Zen Maru Gothic", sans-serif;
+  @media (width >= 768px) {
+    line-height: 1.5;
+    font-family: inherit;
   }
 }
 .coupon__howto {
   margin: 3rem auto 0;
   margin-top: 2.4rem;
-  width: 92rem;
-  max-width: 100%;
   color: #5a3318;
   font-weight: 400;
   font-size: 2.4rem;
   line-height: 1.65;
   font-family: "Noto Sans JP", sans-serif;
-  text-align: center;
   @media (width >= 768px) {
     margin: 3rem auto 0;
     color: #756555;
@@ -956,8 +973,16 @@ section.sec02 {
     font-size: 2.9rem;
   }
 }
+.coupon__howto-note {
+  margin-left: 1em;
+  text-indent: -1em;
+}
 .coupon__howto-em {
   font-weight: 900;
+}
+.coupon__cards-wrap {
+  margin: 0 auto;
+  max-width: 120rem;
 }
 .coupon__cards {
   display: grid;
@@ -965,9 +990,12 @@ section.sec02 {
   gap: 4.8rem 1.6rem;
   margin: 5rem auto 0;
   padding: 0;
-  max-width: 120rem;
   list-style: none;
   @media (width >= 768px) {
+    gap: calc(72 / 1920 * 100vw) calc(32 / 1920 * 100vw);
+    width: fit-content;
+  }
+  @media (width >= 1920px) {
     gap: 7.2rem 3.2rem;
   }
 }
@@ -1081,6 +1109,7 @@ section.sec02 {
   align-content: center;
   margin: 0;
   height: calc(1.3em * 3);
+  overflow: hidden;
   color: #966b24;
   font-weight: 900;
   font-size: 2rem;
@@ -1093,6 +1122,12 @@ section.sec02 {
     font-size: 2.8rem;
   }
 }
+.coupon__title-text {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
 .coupon__photo {
   display: block;
   margin: 0 auto;
@@ -1100,8 +1135,8 @@ section.sec02 {
   width: 18rem;
   height: auto;
   @media (width >= 768px) {
-    aspect-ratio: 4 / 3;
     border-radius: calc(12 / 1920 * 100vw);
+    aspect-ratio: 4 / 3;
     width: calc(310 / 1920 * 100vw);
     object-fit: cover;
   }
@@ -1148,10 +1183,14 @@ section.sec02 {
   }
 }
 .coupon__point-body {
+  display: -webkit-box;
+  overflow: hidden;
   color: #756555;
   font-weight: 400;
   font-size: 2.3rem;
   line-height: 1.5;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
   @media (width >= 768px) {
     font-size: calc(23 / 1920 * 100vw);
   }
@@ -1285,14 +1324,13 @@ section.sec02 {
   color: #5a3318;
   font-weight: 700;
   font-size: 2.8rem;
-  line-height: 1.5;
-  @media (width < 768px) {
-    line-height: 1.65;
-    font-family: "Zen Maru Gothic", sans-serif;
-  }
+  line-height: 1.65;
+  font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
     margin-top: 3rem;
     font-size: 1.6rem;
+    line-height: 1.5;
+    font-family: inherit;
   }
 }
 .anniversary .period {
@@ -1300,14 +1338,13 @@ section.sec02 {
   color: #5a3318;
   font-weight: 700;
   font-size: 2.8rem;
-  line-height: 1.5;
+  line-height: 1.65;
   white-space: nowrap;
-  @media (width < 768px) {
-    line-height: 1.65;
-    font-family: "Zen Maru Gothic", sans-serif;
-  }
+  font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
     font-size: 1.8rem;
+    line-height: 1.5;
+    font-family: inherit;
   }
 }
 .anniversary .apply {
@@ -1454,16 +1491,21 @@ ul.item-list > li .content-box .img img {
   object-fit: contain;
 }
 .coupon__kazari {
-  @media (width < 768px) {
-    position: relative;
+  position: relative;
+  @media (width >= 768px) {
+    position: static;
   }
 }
 .coupon__kazari-img {
-  @media (width < 768px) {
-    position: absolute;
-    top: 50%;
-    left: 0;
-    transform: translate(-120%, -50%);
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translate(-120%, -50%);
+  @media (width >= 768px) {
+    position: static;
+    top: auto;
+    left: auto;
+    transform: none;
   }
 }
 /* ▲ ul.item-list ▲ */
@@ -1627,12 +1669,11 @@ ul.item-list > li .content-box .img img {
   font-weight: 700;
   font-size: 2.9rem;
   line-height: 1.65;
-  @media (width < 768px) {
-    font-family: "Zen Maru Gothic", sans-serif;
-  }
+  font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
     color: #542819;
     font-size: 2.8rem;
+    font-family: inherit;
   }
 }
 .daily__period {
@@ -1641,12 +1682,11 @@ ul.item-list > li .content-box .img img {
   font-size: 2.9rem;
   line-height: 1.65;
   white-space: nowrap;
-  @media (width < 768px) {
-    font-family: "Zen Maru Gothic", sans-serif;
-  }
+  font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
     color: #542819;
     font-size: 2.8rem;
+    font-family: inherit;
   }
 }
 .daily__apply {
@@ -1708,6 +1748,7 @@ ul.item-list > li .content-box .img img {
 }
 .daily__notes {
   margin: 0;
+  margin-left: 1em;
   padding: 0;
   color: #71655d;
   font-weight: 400;
@@ -1715,6 +1756,7 @@ ul.item-list > li .content-box .img img {
   line-height: 1.65;
   font-family: "Noto Sans JP", sans-serif;
   list-style: none;
+  text-indent: -1em;
   @media (width >= 768px) {
     color: #756555;
     font-weight: 500;
@@ -1728,9 +1770,10 @@ ul.item-list > li .content-box .img img {
 /* item-list02 */
 .item-list02 {
   position: relative;
-  @media (width < 768px) {
-    width: 88vw;
-    max-width: none;
+  width: 88vw;
+  max-width: none;
+  @media (width >= 768px) {
+    width: auto;
   }
 }
 .item-list02::before {
@@ -1824,14 +1867,11 @@ ul.item-list > li .content-box .img img {
 }
 .closing {
   position: relative;
-  padding-bottom: 8rem;
+  padding-bottom: 6.4rem;
   color: #542819;
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
-    /* 丘の足元からウサギの耳まで、カンプで約120px */
     padding-top: 12rem;
-  }
-  @media (width < 768px) {
     padding-bottom: 10rem;
   }
 }
@@ -1839,28 +1879,30 @@ ul.item-list > li .content-box .img img {
   display: table;
   margin-right: auto;
   margin-left: auto;
-  @media (width < 768px) {
-    width: 33.5rem;
+  width: 33.5rem;
+  @media (width >= 768px) {
+    width: auto;
   }
 }
 .closing__character-img {
-  width: 657px;
+  width: 65.7rem;
   max-width: 100%;
   height: auto;
 }
 .closing__message {
   margin-top: 7rem;
+  margin-right: auto;
+  margin-left: auto;
+  max-width: 85vw;
   font-weight: 500;
+  font-size: 2.8rem;
   line-height: 1.7;
   text-align: center;
   @media (width >= 768px) {
+    margin-right: 0;
+    margin-left: 0;
+    max-width: none;
     font-size: 2.9rem;
-  }
-  @media (width < 768px) {
-    margin-right: auto;
-    margin-left: auto;
-    max-width: 85vw;
-    font-size: 2.8rem;
   }
 }
 /* 
