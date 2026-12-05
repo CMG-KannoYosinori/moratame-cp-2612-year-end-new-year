@@ -676,8 +676,11 @@ body .sp_left {
   text-align: center;
   @media (width >= 768px) {
     color: #542819;
-    font-size: 3.2rem;
+    font-size: calc(32 / 1200 * 100vw);
     line-height: 1.6;
+  }
+  @media (width >= 1200px) {
+    font-size: 3.2rem;
   }
 }
 .point__login {
@@ -704,9 +707,12 @@ body .sp_left {
   text-align: center;
   @media (width >= 768px) {
     color: #542819;
-    font-size: 2.2rem;
+    font-size: calc(22 / 1200 * 100vw);
     line-height: 1.6;
     font-family: "Noto Sans JP", sans-serif;
+  }
+  @media (width >= 1200px) {
+    font-size: 2.2rem;
   }
 }
 .point__count-link {
@@ -724,9 +730,12 @@ body .sp_left {
   font-family: "Zen Maru Gothic", sans-serif;
   text-align: center;
   @media (width >= 768px) {
-    font-size: 11.6rem;
+    font-size: calc(116 / 1200 * 100vw);
     line-height: 1;
     font-family: inherit;
+  }
+  @media (width >= 1200px) {
+    font-size: 11.6rem;
   }
 }
 .point__notes {
@@ -740,8 +749,11 @@ body .sp_left {
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
     color: #756555;
-    font-size: 2.4rem;
+    font-size: calc(24 / 1200 * 100vw);
     line-height: 1.6;
+  }
+  @media (width >= 1200px) {
+    font-size: 2.4rem;
   }
 }
 .point__note {
@@ -767,6 +779,10 @@ body .sp_left {
   width: 64.5rem;
   max-width: 100%;
   @media (width >= 768px) {
+    margin: calc(-20 / 1200 * 100vw) auto 0;
+    width: calc(1172 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
     margin: -2rem auto 0;
     width: 117.2rem;
   }
