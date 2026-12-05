@@ -1453,7 +1453,7 @@ body .sp_left {
   background-repeat: repeat;
   background-color: #fffaf0;
   /* カード下の青海波。梅の帯の中心が毎日キャンペーンの上端に乗る */
-  padding: 4rem 0 calc(100% * 189 / 750);
+  padding: 9rem 0 calc(100% * 189 / 750);
   @media (width >= 768px) {
     padding: calc(120 / 1200 * 100vw) 0 calc(200 / 1200 * 100vw);
   }
