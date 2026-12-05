@@ -927,8 +927,14 @@ body .sp_left {
 }
 .coupon__wave {
   position: absolute;
-  bottom: -88px;
+  bottom: -3.26rem;
   z-index: 11;
+  @media (width >= 768px) {
+    bottom: calc(-87 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
+    bottom: -8.7rem;
+  }
 }
 .coupon__bg-left {
   position: absolute;
