@@ -794,6 +794,38 @@ body .sp_left {
   transform: translateX(39rem);
   width: 27.4rem;
 }
+.point__coins {
+  position: absolute;
+  right: 0;
+  bottom: 18rem;
+  left: 0;
+  z-index: 0;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+}
+.point__hill {
+  display: block;
+  position: relative;
+  position: absolute;
+  bottom: -31px;
+  z-index: 1;
+  margin-top: -4rem;
+  margin-bottom: 0;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  @media (width >= 768px) {
+    bottom: calc(-50 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
+    bottom: -5rem;
+  }
+}
+.point .inner {
+  position: relative;
+  z-index: 2;
+}
 .more {
   display: flex;
   position: relative;
@@ -850,38 +882,6 @@ body .sp_left {
     width: 1.6rem;
     height: 1.6rem;
   }
-}
-.point__coins {
-  position: absolute;
-  right: 0;
-  bottom: 18rem;
-  left: 0;
-  z-index: 0;
-  width: 100%;
-  height: auto;
-  pointer-events: none;
-}
-.point__hill {
-  display: block;
-  position: relative;
-  position: absolute;
-  bottom: -31px;
-  z-index: 1;
-  margin-top: -4rem;
-  margin-bottom: 0;
-  width: 100%;
-  height: auto;
-  pointer-events: none;
-  @media (width >= 768px) {
-    bottom: calc(-50 / 1920 * 100vw);
-  }
-  @media (width >= 1920px) {
-    bottom: -5rem;
-  }
-}
-.point .inner {
-  position: relative;
-  z-index: 2;
 }
 .midashi01 {
   display: table;
