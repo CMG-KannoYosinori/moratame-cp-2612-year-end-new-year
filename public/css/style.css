@@ -768,24 +768,61 @@ body .sp_left {
   width: 27.4rem;
 }
 .more {
-  display: block;
+  display: flex;
   position: relative;
+  justify-content: center;
+  align-items: center;
   z-index: 1;
   margin: 2rem auto 0;
+  border-radius: 0.8rem;
+  background-color: #e34534;
   width: 62rem;
   max-width: 100%;
+  height: 10.1rem;
+  color: #fff;
+  font-weight: 700;
+  font-size: 3.2rem;
+  line-height: 1;
+  font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
+    border-radius: calc(8 / 1200 * 100vw);
     width: calc(760 / 1200 * 100vw);
+    height: calc(101 / 1200 * 100vw);
+    font-size: calc(32 / 1200 * 100vw);
   }
   @media (width >= 1200px) {
+    border-radius: 0.8rem;
     width: 76rem;
+    height: 10.1rem;
+    font-size: 3.2rem;
   }
 }
-.more--coupon {
-}
-.more__img {
-  width: 100%;
-  height: auto;
+.more::after {
+  position: absolute;
+  top: 0;
+  right: 6.5rem;
+  bottom: 0;
+  transform: rotate(45deg);
+  margin: auto;
+  border-top: 0.4rem solid #fff;
+  border-right: 0.4rem solid #fff;
+  width: 1.6rem;
+  height: 1.6rem;
+  content: "";
+  @media (width >= 768px) {
+    right: calc(65 / 1200 * 100vw);
+    border-top-width: calc(4 / 1200 * 100vw);
+    border-right-width: calc(4 / 1200 * 100vw);
+    width: calc(16 / 1200 * 100vw);
+    height: calc(16 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    right: 6.5rem;
+    border-top-width: 0.4rem;
+    border-right-width: 0.4rem;
+    width: 1.6rem;
+    height: 1.6rem;
+  }
 }
 .point__coins {
   position: absolute;
@@ -817,7 +854,7 @@ body .sp_left {
 }
 .point .inner {
   position: relative;
-  z-index: 1;
+  z-index: 2;
 }
 .midashi01 {
   display: table;
