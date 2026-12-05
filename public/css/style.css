@@ -723,16 +723,17 @@ body .sp_left {
   }
 }
 .point__count-num {
+  margin-top: 6rem;
   color: #e53223;
   font-weight: 900;
   font-size: 6.8rem;
-  line-height: 1.6;
+  line-height: 1;
   font-family: "Zen Maru Gothic", sans-serif;
   text-align: center;
   @media (width >= 768px) {
+    margin-top: unset;
     font-size: calc(116 / 1200 * 100vw);
     line-height: 1;
-    font-family: inherit;
   }
   @media (width >= 1200px) {
     font-size: 11.6rem;
