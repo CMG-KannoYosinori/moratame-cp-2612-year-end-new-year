@@ -676,12 +676,9 @@ body .sp_left {
 }
 .point__login {
   display: block;
-  border-radius: 0.6rem;
-  background: #f24f4b;
-  padding: 0.5em 1.5em;
-  font-size: 3rem;
+  margin: 5.3rem auto 0;
+  max-width: 55rem;
   @media (width >= 768px) {
-    font-size: 3.4rem;
   }
 }
 .point__login-img {
