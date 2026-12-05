@@ -383,6 +383,7 @@ body .sp_left {
 .intro {
   position: relative;
   z-index: 0;
+  margin-top: -10.2rem;
   background-image:
     url(../img/ny/intro-ume.webp),
     linear-gradient(to bottom, #feeadc 0%, #fffaf0 10rem);
