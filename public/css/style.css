@@ -846,10 +846,10 @@ body .sp_left {
   position: relative;
   padding: 4rem 0 8rem;
   @media (width >= 768px) {
-    padding: calc(60 / 1200 * 100vw) 0 calc(320 / 1200 * 100vw);
+    padding: calc(120 / 1200 * 100vw) 0 calc(320 / 1200 * 100vw);
   }
   @media (width >= 1200px) {
-    padding: 6rem 0 32rem;
+    padding: 12rem 0 32rem;
   }
 }
 .coupon__wave {
