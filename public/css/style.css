@@ -606,6 +606,7 @@ body .sp_left {
   background-repeat: no-repeat;
   background-color: #fee7da;
   padding-top: 0.1rem;
+  padding-bottom: 16rem;
   @media (width >= 768px) {
     background-image: url(../img/ny/point-body_pc.webp);
     background-position: center calc(120 / 1920 * 100vw);
