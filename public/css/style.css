@@ -990,7 +990,7 @@ body .sp_left {
 .coupon__detail {
   display: flex;
   position: absolute;
-  top: 8%;
+  top: 12%;
   right: 8%;
   bottom: 18%;
   left: 8%;
@@ -1004,24 +1004,32 @@ body .sp_left {
   margin: 0;
   font-weight: 700;
   font-size: 3.2rem;
-  line-height: 1.65;
+  line-height: 1;
   font-family: "Zen Maru Gothic", sans-serif;
   letter-spacing: 0;
   @media (width >= 768px) {
+    font-size: calc(32 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
     color: #542819;
     font-weight: 900;
     font-size: 3.2rem;
   }
 }
 .coupon__off {
-  margin: 0.6rem 0 0;
+  margin: 3rem 0 0;
   color: #e53223;
   font-weight: 900;
   font-size: 4rem;
-  line-height: 1.65;
+  line-height: 1;
   font-family: "Zen Maru Gothic", sans-serif;
   letter-spacing: 0;
   @media (width >= 768px) {
+    margin-top: calc(12 / 1200 * 100vw);
+    font-size: calc(68 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    margin-top: 1.2rem;
     color: #e24533;
     font-size: 6.8rem;
   }
@@ -1030,31 +1038,39 @@ body .sp_left {
 .coupon__latin {
   font-weight: 700;
   font-family: "Fredoka", sans-serif;
-  @media (width >= 768px) {
+  @media (width >= 1200px) {
     font-weight: inherit;
     font-family: inherit;
   }
 }
 .coupon__amount {
   font-size: 6rem;
-  @media (width >= 768px) {
+  @media (width >= 1200px) {
     font-size: inherit;
   }
 }
 .coupon__yen {
   @media (width >= 768px) {
+    font-size: calc(60 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
     font-size: 6rem;
   }
 }
 .coupon__code {
-  margin-top: 1.4rem;
+  margin-top: 4rem;
   border-radius: 1.2rem;
   background: #fbf3e4;
-  padding: 1rem 1.6rem 1.2rem;
+  padding: 4rem 1.6rem 2rem;
   width: 92%;
   @media (width >= 768px) {
-    margin-top: 1.6rem;
-    padding: 0.8rem 2rem 1rem;
+    margin-top: calc(32 / 1200 * 100vw);
+    padding: calc(40 / 1200 * 100vw) calc(20 / 1200 * 100vw)
+      calc(20 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    margin-top: 3.2rem;
+    padding: 4rem 2rem 2rem;
   }
 }
 .coupon__code-label,
@@ -1062,9 +1078,12 @@ body .sp_left {
   margin: 0;
   font-weight: 700;
   font-size: 2.2rem;
-  line-height: 1.65;
+  line-height: 1;
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
+    font-size: calc(22 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
     color: #756555;
     font-size: 2.2rem;
   }
@@ -1077,36 +1096,45 @@ body .sp_left {
   font-family: "Noto Sans JP", sans-serif;
   letter-spacing: 0;
   @media (width >= 768px) {
+    font-size: calc(76 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
     color: #e24533;
     font-size: 7.6rem;
   }
 }
 .coupon__period,
 .coupon__target {
-  margin: 0.8rem 0 0;
+  margin: 0;
   font-weight: 700;
   font-size: 2.8rem;
   line-height: 1.5;
   @media (width >= 768px) {
+    margin-top: calc(20 / 1200 * 100vw);
+    font-size: calc(28 / 1200 * 100vw);
+    line-height: 1;
+  }
+  @media (width >= 1200px) {
+    margin-top: 2rem;
     font-size: 2.8rem;
   }
 }
 .coupon__period {
+  margin-top: 4rem;
   line-height: calc(40 / 28);
   font-family: "Zen Maru Gothic", sans-serif;
-  @media (width >= 768px) {
-    line-height: 1.5;
+  @media (width >= 1200px) {
     font-family: inherit;
   }
 }
 .coupon__target {
-  line-height: 1.65;
+  margin-top: 2rem;
   font-family: "Zen Maru Gothic", sans-serif;
-  @media (width >= 768px) {
-    line-height: 1.5;
+  @media (width >= 1200px) {
     font-family: inherit;
   }
 }
+
 .coupon__howto {
   margin: 3rem auto 0;
   margin-top: 2.4rem;
