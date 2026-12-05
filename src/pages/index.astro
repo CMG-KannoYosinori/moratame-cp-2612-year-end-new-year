@@ -1,10 +1,33 @@
 ---
-import Campaign from '../layouts/Campaign.astro';
+import Campaign from "../layouts/Campaign.astro";
 ---
+
 <Campaign>
-                  <div class="point__count-label fs32 sp_fs35 center lh150p mbhem">あなたの<br>タメした回数はこちら</div>
-                  <div class="point__login fs27 sp_fs30 table"><a href="https://api.moratame.net/login/" target="_blank">ログインして確認する</a></div>
-                  <div class="point__count-note fs16 sp_fs20 mt1em">参加するには、モラタメへの会員登録(無料)が必要です。<br>
-                    まだ登録されていない方は<a class="point__count-link" href="https://www.moratame.net/contents/signup00.php" target="_blank">こちら</a>から
-                  </div>
+  <p class="point__count-label">
+    あなたの
+    <br />
+    タメした回数はこちら
+  </p>
+  <a class="point__login" href="https://api.moratame.net/login/" target="_blank">
+    <img
+      class="point__login-img"
+      src="img/ny/point-login.webp"
+      width="1100"
+      height="292"
+      alt="ログインして確認する"
+    />
+  </a>
+  <p class="point__count-note">
+    参加するには、モラタメへの会員登録(無料)が必要です。
+    <br />
+    まだ登録されていない方は
+    <a
+      class="point__count-link"
+      href="https://www.moratame.net/contents/signup00.php"
+      target="_blank"
+    >
+      こちら
+    </a>
+    から
+  </p>
 </Campaign>
