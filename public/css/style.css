@@ -689,11 +689,11 @@ body .sp_left {
 .point__count-note {
   margin-top: 1em;
   font-weight: 500;
-  font-size: 2rem;
+  font-size: 2.3rem;
   text-align: center;
   @media (width >= 768px) {
     color: #542819;
-    font-size: 1.6rem;
+    font-size: 2.2rem;
     line-height: 1.6;
     font-family: "Noto Sans JP", sans-serif;
   }
