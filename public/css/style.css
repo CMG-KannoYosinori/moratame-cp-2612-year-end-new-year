@@ -548,7 +548,7 @@ body .sp_left {
     padding: 8rem 4rem 16rem;
   }
 }
-.campaign-menu .heading {
+.campaign-menu__heading {
   margin: 0 auto 3rem;
   margin-bottom: 6.2rem;
   width: 100%;
@@ -558,11 +558,11 @@ body .sp_left {
     width: 80rem;
   }
 }
-.campaign-menu .heading img {
+.campaign-menu__heading-img {
   width: 100%;
   height: auto;
 }
-.campaign-menu .cards {
+.campaign-menu__list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.6rem 1.7rem;
@@ -576,10 +576,10 @@ body .sp_left {
     max-width: 118.7rem;
   }
 }
-.campaign-menu .cards a {
+.campaign-menu__link {
   display: block;
 }
-.campaign-menu .cards img {
+.campaign-menu__card {
   width: 100%;
   height: auto;
 }
