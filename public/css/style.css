@@ -456,7 +456,7 @@ body .sp_left {
 .intro__pokke {
   position: absolute;
   right: 5rem;
-  bottom: -20rem;
+  bottom: -31rem;
   width: 10.4rem;
   @media (width >= 768px) {
     position: static;
