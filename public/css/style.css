@@ -750,14 +750,22 @@ body .sp_left {
   max-width: 100%;
 }
 .point__bonus {
-  margin: -2rem auto 0;
+  position: relative;
+  margin: 3rem auto 0;
   margin-top: 0;
   width: 64.5rem;
   max-width: 100%;
   @media (width >= 768px) {
     margin: -2rem auto 0;
-    width: 117.3rem;
+    width: 117.2rem;
   }
+}
+.point__bonus-pocke {
+  position: absolute;
+  bottom: -17rem;
+  left: 50%;
+  transform: translateX(39rem);
+  width: 27.4rem;
 }
 .more {
   display: block;
