@@ -1514,7 +1514,7 @@ body .sp_left {
 .anniversary__photo {
   margin: 0 auto;
   width: 100%;
-  max-width: none;
+  max-width: 56rem;
   @media (width >= 768px) {
     max-width: calc(457 / 1200 * 100vw);
   }
