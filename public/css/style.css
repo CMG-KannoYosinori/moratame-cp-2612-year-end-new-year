@@ -650,7 +650,7 @@ body .sp_left {
   background-position: center;
   background-size: contain;
   background-repeat: no-repeat;
-  padding: 4rem 2rem 3rem;
+  padding: 5rem 2rem 3rem;
   width: 62rem;
   width: 82.25rem;
   max-width: 100%;
@@ -658,9 +658,6 @@ body .sp_left {
   text-align: center;
 
   @media (width >= 768px) {
-    /* margin: 3rem auto 0;
-    padding: 3.6rem 3rem 3rem;
-    width: 72rem; */
   }
 }
 .point__count-label {
