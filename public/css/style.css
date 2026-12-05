@@ -740,6 +740,9 @@ body .sp_left {
     font-size: 11.6rem;
   }
 }
+.point__count-digit {
+  font-size: 1.2em;
+}
 .point__notes {
   margin: 3.2rem auto 0;
   width: 82rem;
