@@ -979,6 +979,8 @@ body .sp_left {
   width: 67rem;
   max-width: 100%;
   @media (width >= 768px) {
+    margin: calc(30 / 1200 * 100vw) auto 0;
+    width: calc(1095 / 1200 * 100vw);
   }
   @media (width >= 1200px) {
     margin: 3rem auto 0;
