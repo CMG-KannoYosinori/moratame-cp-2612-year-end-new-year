@@ -731,11 +731,12 @@ body .sp_left {
   font-family: "Zen Maru Gothic", sans-serif;
   text-align: center;
   @media (width >= 768px) {
-    margin-top: unset;
+    margin-top: calc(50 / 1200 * 100vw);
     font-size: calc(116 / 1200 * 100vw);
     line-height: 1;
   }
   @media (width >= 1200px) {
+    margin-top: 5rem;
     font-size: 11.6rem;
   }
 }
