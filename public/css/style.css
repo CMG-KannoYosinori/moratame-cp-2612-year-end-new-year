@@ -917,7 +917,7 @@ body .sp_left {
 */
 .coupon {
   position: relative;
-  padding: 4rem 0 8rem;
+  padding: 16rem 0 20rem;
   @media (width >= 768px) {
     padding: calc(120 / 1200 * 100vw) 0 calc(320 / 1200 * 100vw);
   }
