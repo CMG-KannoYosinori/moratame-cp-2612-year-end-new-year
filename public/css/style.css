@@ -401,6 +401,7 @@ body .sp_left {
   color: #542819;
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
+    margin-top: unset;
     /* padding-bottom: 14.95%; */
     background-position:
       center calc(10rem - 1.770833vw),
