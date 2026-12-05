@@ -900,6 +900,8 @@ body .sp_left {
   width: 67rem;
   max-width: 100%;
   @media (width >= 768px) {
+  }
+  @media (width >= 1200px) {
     margin: 3rem auto 0;
     width: 109.5rem;
   }
