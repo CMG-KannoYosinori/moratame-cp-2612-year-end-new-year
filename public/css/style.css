@@ -93,6 +93,8 @@ body {
   height: auto;
 }
 .hero__period {
+  position: relative;
+  z-index: 2;
   margin: 5.2rem 0 0;
   color: #542819;
   font-weight: 900;
@@ -567,7 +569,6 @@ body {
   height: 48.3rem;
   text-align: center;
 
-  
   @media (width >= 1200px) {
     padding: 5rem 2rem 3rem;
     width: 82.25rem;
@@ -596,7 +597,7 @@ body {
 
   margin: 3rem auto 0px;
   max-width: 46rem;
-  
+
   @media (width >= 1200px) {
     margin: 5.3rem auto 0;
     max-width: 55rem;
