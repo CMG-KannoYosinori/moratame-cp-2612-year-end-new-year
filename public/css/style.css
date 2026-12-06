@@ -990,15 +990,21 @@ body {
   margin-top: 4rem;
   line-height: calc(40 / 28);
   font-family: "Zen Maru Gothic", sans-serif;
+  @media (width >= 768px) {
+    margin-top: calc(20 / 1200 * 100vw);
+  }
   @media (width >= 1200px) {
-    font-family: inherit;
+    margin-top: 2rem;
   }
 }
 .coupon__target {
   margin-top: 2rem;
   font-family: "Zen Maru Gothic", sans-serif;
+  @media (width >= 768px) {
+    margin-top: calc(10 / 1200 * 100vw);
+  }
   @media (width >= 1200px) {
-    font-family: inherit;
+    margin-top: 1rem;
   }
 }
 
