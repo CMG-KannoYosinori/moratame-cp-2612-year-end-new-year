@@ -268,32 +268,42 @@ body {
   margin-top: -10.2rem;
   background-image:
     url(../img/ny/intro-ume.webp),
-    linear-gradient(to bottom, #feeadc 0%, #fffaf0 10rem);
+    linear-gradient(to bottom, #feeadc 0%, #fffaf0 10rem),
+    url(../img/ny/02-decoration-intro_sp.webp);
   /* 1920幅のカンプでは、梅の原点が本文より34px上 */
   background-position:
     top center,
-    top center;
+    top center,
+    center calc(10rem - 3.4375vw);
   background-size:
     100% auto,
-    100% 10rem;
-  background-repeat: no-repeat;
+    100% 10rem,
+    100% auto;
+  background-repeat: no-repeat, no-repeat, repeat;
+  background-color: #fffaf0;
   padding-top: 10rem;
   /* 高さの約70%をセクション下へ出し、締めの一文が丘の上に乗る */
-  padding-bottom: 25.3%;
+  padding-bottom: 32rem;
   color: #542819;
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
     margin-top: unset;
     /* padding-bottom: 14.95%; */
+    background-image:
+      url(../img/ny/intro-ume.webp),
+      linear-gradient(to bottom, #feeadc 0%, #fffaf0 10rem),
+      url(../img/ny/bg-cloud.png);
     background-position:
       center calc(10rem - 1.770833vw),
-      top center;
+      top center,
+      center calc(10rem - 3.4375vw);
     padding-bottom: 28rem;
   }
   @media (width >= 1920px) {
     background-position:
       center 6.6rem,
-      top center;
+      top center,
+      center 3.4rem;
   }
 }
 .intro::before {
@@ -313,7 +323,10 @@ body {
 }
 .intro .inner {
   @media (width >= 768px) {
-    width: 80rem;
+    width: calc(960 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    width: 96rem;
   }
 }
 .intro__body {
@@ -327,7 +340,10 @@ body {
     justify-content: space-between;
     align-items: center;
     gap: 1em;
-    font-size: 2.9rem;
+    font-size: calc(26 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    font-size: 2.6rem;
   }
 }
 .intro__text-tail {
@@ -339,13 +355,17 @@ body {
 .intro__pokke {
   position: absolute;
   right: 5rem;
-  bottom: -31rem;
+  bottom: -36rem;
   width: 10.4rem;
   @media (width >= 768px) {
     position: static;
     right: auto;
     bottom: auto;
-    width: 13.4rem;
+    flex-shrink: 0;
+    width: calc(166 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    width: 16.6rem;
   }
 }
 .intro__pokke-img {
@@ -353,7 +373,7 @@ body {
   height: auto;
 }
 .intro__invite {
-  margin: 16.4rem 0 0;
+  margin: 8rem 0 0;
   font-weight: 700;
   font-size: 4.2rem;
   line-height: 1.8;
@@ -492,7 +512,7 @@ body {
 .point__count {
   margin: 3rem auto 0;
   margin-top: 2rem;
-  background-image: url(../img/ny/point-count.webp);
+  background-image: url(../img/ny/04point-login-back_pc.webp);
   background-position: center;
   background-size: contain;
   background-repeat: no-repeat;
@@ -1010,7 +1030,7 @@ body {
   container-type: inline-size;
   background: url(../img/ny/05coupon-frame_sp.webp) center center / contain
     no-repeat;
-  padding: 3.8rem 3.2rem 3.6rem;
+  padding: 4.8rem 3.2rem 3.6rem;
   aspect-ratio: 626 / 836;
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
@@ -1139,18 +1159,18 @@ body {
   display: block;
   margin: 0 auto;
   border-radius: 1.2rem;
-  width: 18rem;
+  width: 27.3rem;
   height: auto;
   @media (width >= 768px) {
     margin-top: calc(20 / 1200 * 100vw);
     border-radius: calc(12 / 1200 * 100vw);
-    width: calc(310 / 1200 * 100vw);
+    width: calc(420 / 1200 * 100vw);
     max-width: 100%;
   }
   @media (width >= 1200px) {
     margin-top: 2rem;
     border-radius: 1.2rem;
-    width: 31rem;
+    width: 42rem;
   }
 }
 .coupon__point {
