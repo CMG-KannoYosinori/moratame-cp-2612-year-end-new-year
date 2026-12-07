@@ -361,7 +361,11 @@ body {
     position: static;
     right: auto;
     bottom: auto;
-    width: 13.4rem;
+    flex-shrink: 0;
+    width: calc(166 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    width: 16.6rem;
   }
 }
 .intro__pokke-img {
