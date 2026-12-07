@@ -335,14 +335,14 @@ body {
   font-size: 3.2rem;
   line-height: 1.8;
   @media (width >= 768px) {
-    font-size: calc(26 / 1200 * 100vw);
-  }
-  @media (width >= 1200px) {
     display: flex;
     position: static;
     justify-content: space-between;
     align-items: center;
     gap: 1em;
+    font-size: calc(26 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
     font-size: 2.6rem;
   }
 }
