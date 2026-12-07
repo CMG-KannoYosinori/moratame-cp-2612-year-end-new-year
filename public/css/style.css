@@ -266,17 +266,21 @@ body {
   position: relative;
   z-index: 0;
   margin-top: -10.2rem;
+  background-color: #fffaf0;
   background-image:
     url(../img/ny/intro-ume.webp),
-    linear-gradient(to bottom, #feeadc 0%, #fffaf0 10rem);
+    linear-gradient(to bottom, #feeadc 0%, #fffaf0 10rem),
+    url(../img/ny/02-decoration-intro_sp.webp);
   /* 1920幅のカンプでは、梅の原点が本文より34px上 */
   background-position:
     top center,
-    top center;
+    top center,
+    center calc(10rem - 3.4375vw);
   background-size:
     100% auto,
-    100% 10rem;
-  background-repeat: no-repeat;
+    100% 10rem,
+    100% auto;
+  background-repeat: no-repeat, no-repeat, repeat;
   padding-top: 10rem;
   /* 高さの約70%をセクション下へ出し、締めの一文が丘の上に乗る */
   padding-bottom: 25.3%;
@@ -285,15 +289,21 @@ body {
   @media (width >= 768px) {
     margin-top: unset;
     /* padding-bottom: 14.95%; */
+    background-image:
+      url(../img/ny/intro-ume.webp),
+      linear-gradient(to bottom, #feeadc 0%, #fffaf0 10rem),
+      url(../img/ny/bg-cloud.png);
     background-position:
       center calc(10rem - 1.770833vw),
-      top center;
+      top center,
+      center calc(10rem - 3.4375vw);
     padding-bottom: 28rem;
   }
   @media (width >= 1920px) {
     background-position:
       center 6.6rem,
-      top center;
+      top center,
+      center 3.4rem;
   }
 }
 .intro::before {
@@ -321,7 +331,7 @@ body {
   font-weight: 500;
   font-size: 3.2rem;
   line-height: 1.8;
-  @media (width >= 768px) {
+  @media (width >= 1200px) {
     display: flex;
     position: static;
     justify-content: space-between;
@@ -375,6 +385,16 @@ body {
 */
 .bg-cloud {
   background-image: url(../img/ny/bg-cloud.png);
+  background-position: center calc(10rem - 3.4375vw);
+  background-size: 100% auto;
+  background-repeat: repeat;
+  background-color: #fffaf0;
+  @media (width >= 1920px) {
+    background-position: center 3.4rem;
+  }
+}
+.bg-une {
+  background-image: url(../img/ny/02-decoration-intro_sp.webp);
   background-position: center calc(10rem - 3.4375vw);
   background-size: 100% auto;
   background-repeat: repeat;
