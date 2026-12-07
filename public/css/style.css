@@ -1040,7 +1040,7 @@ body {
   container-type: inline-size;
   background: url(../img/ny/05coupon-frame_sp.webp) center center / contain
     no-repeat;
-  padding: 3.8rem 3.2rem 3.6rem;
+  padding: 4.8rem 3.2rem 3.6rem;
   aspect-ratio: 626 / 836;
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
@@ -1169,18 +1169,18 @@ body {
   display: block;
   margin: 0 auto;
   border-radius: 1.2rem;
-  width: 18rem;
+  width: 27.3rem;
   height: auto;
   @media (width >= 768px) {
     margin-top: calc(20 / 1200 * 100vw);
     border-radius: calc(12 / 1200 * 100vw);
-    width: calc(310 / 1200 * 100vw);
+    width: calc(420 / 1200 * 100vw);
     max-width: 100%;
   }
   @media (width >= 1200px) {
     margin-top: 2rem;
     border-radius: 1.2rem;
-    width: 31rem;
+    width: 42rem;
   }
 }
 .coupon__point {
