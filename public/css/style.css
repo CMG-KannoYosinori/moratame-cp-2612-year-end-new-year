@@ -266,7 +266,6 @@ body {
   position: relative;
   z-index: 0;
   margin-top: -10.2rem;
-  background-color: #fffaf0;
   background-image:
     url(../img/ny/intro-ume.webp),
     linear-gradient(to bottom, #feeadc 0%, #fffaf0 10rem),
@@ -281,9 +280,10 @@ body {
     100% 10rem,
     100% auto;
   background-repeat: no-repeat, no-repeat, repeat;
+  background-color: #fffaf0;
   padding-top: 10rem;
   /* 高さの約70%をセクション下へ出し、締めの一文が丘の上に乗る */
-  padding-bottom: 25.3%;
+  padding-bottom: 32rem;
   color: #542819;
   font-family: "Zen Maru Gothic", sans-serif;
   @media (width >= 768px) {
@@ -352,7 +352,7 @@ body {
 .intro__pokke {
   position: absolute;
   right: 5rem;
-  bottom: -31rem;
+  bottom: -36rem;
   width: 10.4rem;
   @media (width >= 768px) {
     position: static;
@@ -366,7 +366,7 @@ body {
   height: auto;
 }
 .intro__invite {
-  margin: 16.4rem 0 0;
+  margin: 8rem 0 0;
   font-weight: 700;
   font-size: 4.2rem;
   line-height: 1.8;
