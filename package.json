@@ -6,7 +6,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "format:css": "prettier --write public/css/style.css public/css/common.css public/css/news.css public/css/contact.css"
+    "format:css": "prettier --write public/css/style.css public/css/common.css"
   },
   "dependencies": {
     "astro": "^7.3.8"

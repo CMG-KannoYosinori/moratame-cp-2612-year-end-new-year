@@ -403,16 +403,6 @@ body {
     background-position: center 3.4rem;
   }
 }
-.bg-une {
-  background-image: url(../img/ny/02-decoration-intro_sp.webp);
-  background-position: center calc(10rem - 3.4375vw);
-  background-size: 100% auto;
-  background-repeat: repeat;
-  background-color: #fffaf0;
-  @media (width >= 1920px) {
-    background-position: center 3.4rem;
-  }
-}
 .campaign-menu {
   padding: 8rem 4rem;
   @media (width >= 768px) {
