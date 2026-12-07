@@ -1,0 +1,1939 @@
+@charset "utf-8";
+html {
+  color: #000;
+  font-weight: 500;
+  /* 画面幅750pxのとき1remは10px。それより狭い画面では同じ割合で小さくなる */
+  font-size: calc(10vw / 750 * 100);
+  line-height: 1.875;
+  font-family: "Noto Sans JP", serif;
+  @media (width >= 768px) {
+    font-size: 10px;
+  }
+}
+.inner {
+  display: block;
+  position: relative;
+  margin: 0 auto;
+  width: 100%;
+  max-width: calc(100vw - 6rem);
+  @media (width >= 768px) {
+    max-width: calc(100vw - 10rem);
+  }
+}
+main {
+  padding: 0;
+}
+body {
+  background: #fcf1ea;
+  width: 100%;
+}
+.wrapper {
+  position: relative;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1920px;
+  overflow: hidden;
+  overflow: clip;
+}
+.container {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 120rem;
+}
+
+.hero {
+  position: relative;
+  z-index: 11;
+  @media (width >= 768px) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(../img/ny/hero-bg.webp) center center / cover no-repeat;
+    padding: 12rem 0 3rem;
+    height: auto;
+  }
+}
+.hero__side {
+  display: none;
+}
+.hero__side--left {
+  @media (width >= 768px) {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 58.3rem;
+    max-width: 30vw;
+    pointer-events: none;
+  }
+}
+.hero__side--right {
+  @media (width >= 768px) {
+    display: block;
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 1;
+    width: 63.5rem;
+    max-width: 30vw;
+    pointer-events: none;
+  }
+}
+.hero__catch {
+  @media (width >= 768px) {
+    width: 124rem;
+    max-width: 60vw;
+    pointer-events: none;
+  }
+}
+.hero__side-img,
+.hero__catch-img {
+  width: 100%;
+  height: auto;
+}
+.hero__period {
+  position: relative;
+  z-index: 2;
+  margin: 5.2rem 0 0;
+  color: #542819;
+  font-weight: 900;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  @media (width >= 768px) {
+    margin: calc(52 / 1200 * 100vw) 0 0;
+  }
+  @media (width >= 1200px) {
+    margin: 5.2rem 0 0;
+  }
+}
+.hero__period-label {
+  display: block;
+  font-size: 3.8rem;
+  line-height: 1.45;
+  letter-spacing: 0;
+  @media (width >= 768px) {
+    font-size: calc(38 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    font-size: 3.8rem;
+  }
+}
+.hero__period-date {
+  display: block;
+
+  font-size: 3.6rem;
+  line-height: 1.55;
+  letter-spacing: 0;
+  @media (width >= 768px) {
+    font-size: calc(36 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    font-size: 3.6rem;
+  }
+}
+.hero__unit {
+  font-size: 2.9rem;
+  @media (width >= 768px) {
+    font-size: calc(29 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    font-size: 2.9rem;
+  }
+}
+
+.hero__period-mark {
+  display: inline-block;
+  vertical-align: 0.2em;
+  transform: translateY(-0.2em);
+  margin-right: 1rem;
+  font-size: 1.7rem;
+  line-height: 1;
+  @media (width >= 768px) {
+    margin-right: calc(10 / 1200 * 100vw);
+    font-size: calc(17 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    margin-right: 1rem;
+    font-size: 1.7rem;
+  }
+}
+/* 
+=================================================================================
+
+▼▼▼　footer　▼▼▼
+
+=================================================================================
+*/
+.universal-footer {
+  position: relative;
+  background-color: #fff;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  text-align: center;
+  @media (width >= 768px) {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    text-align: unset;
+  }
+}
+.universal-footer .br::before {
+  content: "\A";
+  white-space: pre;
+}
+.universal-footer .br--sp::before {
+  @media (width >= 768px) {
+    content: "";
+  }
+}
+.universal-footer .universal-footer__container {
+  margin-right: auto;
+  margin-left: auto;
+  max-width: 96rem;
+  @media (width >= 768px) {
+    max-width: 96rem;
+  }
+}
+.universal-footer .universal-footer__row {
+  margin-right: auto;
+  margin-left: auto;
+  @media (width >= 768px) {
+    display: table;
+    position: relative;
+    padding-left: 8.1rem;
+  }
+}
+.universal-footer .universal-footer__row:before {
+  display: table;
+  box-sizing: border-box;
+  content: " ";
+}
+.universal-footer .universal-footer__row:after {
+  clear: both;
+}
+.universal-footer .universal-footer__col-pmark-image {
+  position: absolute;
+  top: 2rem;
+  right: calc(50% + 10em);
+  width: 5em;
+  @media (width >= 768px) {
+    display: block;
+    position: absolute;
+    top: 0;
+    right: auto;
+    left: 0;
+    width: auto;
+    font-size: 0;
+  }
+}
+.universal-footer .universal-footer__col-pmark-image img {
+  height: auto;
+}
+.universal-footer .universal-footer__col-main {
+  margin: 0 1rem;
+  padding-top: 0;
+  font-size: 2rem;
+  line-height: 2rem;
+  line-height: 1.5rem;
+  line-height: 1.5;
+  @media (width >= 768px) {
+    padding-top: 0.9rem;
+    font-size: 1rem;
+    line-height: 2;
+  }
+}
+.universal-footer .universal-footer__col-main a {
+  color: inherit;
+  text-decoration: none;
+}
+.universal-footer .universal-footer__col-main p {
+  margin-top: 2rem;
+  @media (width >= 768px) {
+    margin-top: 0;
+  }
+}
+.universal-footer
+  .universal-footer__col-main
+  .universal-footer__col-main__definition-term {
+  display: inline-block;
+}
+.universal-footer
+  .universal-footer__col-main
+  .universal-footer__col-main__definition-term {
+  display: block;
+  margin-bottom: 0.5rem;
+  @media (width >= 768px) {
+    display: inline-block;
+    margin-bottom: 0;
+  }
+}
+.universal-footer
+  .universal-footer__col-main
+  .universal-footer__col-main__definition-description {
+  display: inline-block;
+}
+.universal-footer
+  .universal-footer__col-main
+  .universal-footer__col-main__definition-description
+  a {
+  line-height: 2rem;
+  @media (width >= 768px) {
+    line-height: unset;
+  }
+}
+.universal-footer
+  .universal-footer__col-main
+  .universal-footer__col-main__list {
+  display: inline-block;
+}
+.universal-footer
+  .universal-footer__col-main
+  .universal-footer__col-main__list {
+  display: inline;
+  @media (width >= 768px) {
+    display: inline-block;
+  }
+}
+.universal-footer
+  .universal-footer__col-main
+  .universal-footer__col-main__list:after {
+  content: " | ";
+}
+.universal-footer
+  .universal-footer__col-main
+  .universal-footer__col-main__list:last-child::after {
+  content: "";
+}
+.universal-footer
+  .universal-footer__col-main
+  .universal-footer__col-main__list:nth-child(2)::after {
+  content: "";
+  @media (width >= 768px) {
+    content: " | ";
+  }
+}
+.universal-footer
+  .universal-footer__col-main
+  .universal-footer__col-main__list:nth-of-type(3)::before {
+  content: "\A";
+  white-space: pre;
+  @media (width >= 768px) {
+    content: none;
+  }
+}
+/* 
+=================================================================================
+
+▼▼▼　intro　▼▼▼
+
+=================================================================================
+*/
+.intro {
+  position: relative;
+  z-index: 0;
+  margin-top: -10.2rem;
+  background-image:
+    url(../img/ny/intro-ume.webp),
+    linear-gradient(to bottom, #feeadc 0%, #fffaf0 10rem);
+  /* 1920幅のカンプでは、梅の原点が本文より34px上 */
+  background-position:
+    top center,
+    top center;
+  background-size:
+    100% auto,
+    100% 10rem;
+  background-repeat: no-repeat;
+  padding-top: 10rem;
+  /* 高さの約70%をセクション下へ出し、締めの一文が丘の上に乗る */
+  padding-bottom: 25.3%;
+  color: #542819;
+  font-family: "Zen Maru Gothic", sans-serif;
+  @media (width >= 768px) {
+    margin-top: unset;
+    /* padding-bottom: 14.95%; */
+    background-position:
+      center calc(10rem - 1.770833vw),
+      top center;
+    padding-bottom: 28rem;
+  }
+  @media (width >= 1920px) {
+    background-position:
+      center 6.6rem,
+      top center;
+  }
+}
+.intro::before {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  transform: scaleX(-1);
+  z-index: -1;
+  background-image: url(../img/ny/ornament-sheep-1.png);
+  background-position: center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  aspect-ratio: 3840 / 840;
+  width: 100%;
+  pointer-events: none;
+  content: "";
+}
+.intro .inner {
+  @media (width >= 768px) {
+    width: 80rem;
+  }
+}
+.intro__body {
+  position: relative;
+  font-weight: 500;
+  font-size: 3.2rem;
+  line-height: 1.8;
+  @media (width >= 768px) {
+    display: flex;
+    position: static;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1em;
+    font-size: 2.9rem;
+  }
+}
+.intro__text-tail {
+  font-size: 3.3rem;
+  @media (width >= 768px) {
+    font-size: inherit;
+  }
+}
+.intro__pokke {
+  position: absolute;
+  right: 5rem;
+  bottom: -31rem;
+  width: 10.4rem;
+  @media (width >= 768px) {
+    position: static;
+    right: auto;
+    bottom: auto;
+    width: 13.4rem;
+  }
+}
+.intro__pokke-img {
+  width: 100%;
+  height: auto;
+}
+.intro__invite {
+  margin: 16.4rem 0 0;
+  font-weight: 700;
+  font-size: 4.2rem;
+  line-height: 1.8;
+  @media (width >= 768px) {
+    margin: 5rem 0 0;
+    font-weight: unset;
+    font-size: unset;
+    line-height: unset;
+    text-align: center;
+  }
+}
+
+/* 
+=================================================================================
+
+▼▼▼　キャンペーン目次　▼▼▼
+
+=================================================================================
+*/
+.bg-cloud {
+  background-image: url(../img/ny/bg-cloud.png);
+  background-position: center calc(10rem - 3.4375vw);
+  background-size: 100% auto;
+  background-repeat: repeat;
+  background-color: #fffaf0;
+  @media (width >= 1920px) {
+    background-position: center 3.4rem;
+  }
+}
+.campaign-menu {
+  padding: 8rem 4rem;
+  @media (width >= 768px) {
+    padding: calc(80 / 1200 * 100vw) calc(40 / 1200 * 100vw)
+      calc(160 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    padding: 8rem 4rem 16rem;
+  }
+}
+.campaign-menu__heading {
+  margin: 0 auto 3rem;
+  margin-bottom: 6.2rem;
+  width: 100%;
+  max-width: 100%;
+  @media (width >= 768px) {
+    margin: 0 auto 3rem;
+    width: 80rem;
+  }
+}
+.campaign-menu__heading-img {
+  width: 100%;
+  height: auto;
+}
+.campaign-menu__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.6rem 1.6rem;
+  margin: 0 auto;
+  padding: 0;
+  max-width: none;
+  list-style: none;
+  @media (width >= 768px) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2.5rem;
+    max-width: 118.7rem;
+  }
+}
+.campaign-menu__link {
+  display: block;
+}
+.campaign-menu__card {
+  width: 100%;
+  height: auto;
+}
+/* 
+=================================================================================
+
+▼▼▼　point　▼▼▼
+
+=================================================================================
+*/
+.point {
+  z-index: 9;
+}
+.point__arch-img {
+  width: 100%;
+  height: auto;
+}
+.point__body {
+  position: relative;
+  background-image: url(../img/ny/point-body_sp.webp);
+  background-position: center 30rem;
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+  background-color: #fee7da;
+  padding-top: 0.1rem;
+  padding-bottom: 16rem;
+  @media (width >= 768px) {
+    background-image: url(../img/ny/point-body_pc.webp);
+    background-position: center calc(120 / 1920 * 100vw);
+    padding-top: 0;
+    padding-bottom: calc(320 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    padding-bottom: 32rem;
+  }
+  @media (width >= 1920px) {
+    background-position: center 12rem;
+  }
+}
+.point__heading {
+  margin: 0 auto 0;
+  width: 67rem;
+  max-width: 100%;
+  @media (width >= 768px) {
+    width: calc(840 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    width: 84rem;
+  }
+}
+.point__heading-img,
+.point__steps-img,
+.point__bonus-img {
+  width: 100%;
+  height: auto;
+}
+.point__heading-img {
+  @media (width >= 768px) {
+    margin-top: calc(-100 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    margin-top: -10rem;
+  }
+}
+.point__count {
+  margin: 3rem auto 0;
+  margin-top: 2rem;
+  background-image: url(../img/ny/point-count.webp);
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  padding: 4.5rem 2rem 3rem;
+  width: 69rem;
+  max-width: 100%;
+  height: 48.3rem;
+  text-align: center;
+
+  @media (width >= 1200px) {
+    padding: 5rem 2rem 3rem;
+    width: 82.25rem;
+    height: 57.6rem;
+  }
+}
+.point__count-label {
+  margin-bottom: 0.5em;
+  color: #5a3318;
+  font-weight: 700;
+  font-size: 3.2rem;
+  line-height: 1.5;
+  font-family: "Zen Maru Gothic", sans-serif;
+  text-align: center;
+  @media (width >= 768px) {
+    color: #542819;
+    font-size: calc(32 / 1200 * 100vw);
+    line-height: 1.6;
+  }
+  @media (width >= 1200px) {
+    font-size: 3.2rem;
+  }
+}
+.point__login {
+  display: block;
+
+  margin: 3rem auto 0px;
+  max-width: 46rem;
+
+  @media (width >= 1200px) {
+    margin: 5.3rem auto 0;
+    max-width: 55rem;
+  }
+}
+.point__login-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.point__count-note {
+  margin-top: 1em;
+  font-weight: 500;
+  font-size: 2rem;
+  text-align: center;
+  @media (width >= 768px) {
+    color: #542819;
+    font-size: calc(22 / 1200 * 100vw);
+    line-height: 1.6;
+    font-family: "Noto Sans JP", sans-serif;
+  }
+  @media (width >= 1200px) {
+    font-size: 2.2rem;
+  }
+}
+.point__count-link {
+  color: #e33224;
+  text-decoration: underline;
+  @media (width >= 768px) {
+    color: #ff3b42;
+  }
+}
+.point__count-num {
+  margin-top: 6rem;
+  color: #e53223;
+  font-weight: 900;
+  font-size: 6.8rem;
+  line-height: 1;
+  font-family: "Zen Maru Gothic", sans-serif;
+  text-align: center;
+  @media (width >= 768px) {
+    margin-top: calc(50 / 1200 * 100vw);
+    font-size: calc(116 / 1200 * 100vw);
+    line-height: 1;
+  }
+  @media (width >= 1200px) {
+    margin-top: 5rem;
+    font-size: 11.6rem;
+  }
+}
+.point__count-digit {
+  font-size: 1.2em;
+}
+.point__notes {
+  margin: 3.2rem auto 0;
+  width: 82rem;
+  max-width: 100%;
+  color: #7d695b;
+  font-weight: 500;
+  font-size: 2.4rem;
+  line-height: 1.5;
+  font-family: "Zen Maru Gothic", sans-serif;
+  @media (width >= 768px) {
+    color: #756555;
+    font-size: calc(24 / 1200 * 100vw);
+    line-height: 1.6;
+  }
+  @media (width >= 1200px) {
+    font-size: 2.4rem;
+  }
+}
+.point__note {
+  margin: 0;
+  padding-left: 1em;
+  text-indent: -1em;
+}
+.point__note--alert {
+  color: #db4d54;
+  @media (width >= 768px) {
+    color: #ff3b42;
+  }
+}
+.point__steps {
+  margin: 4rem auto 0;
+  width: 91rem;
+  max-width: 100%;
+}
+.point__bonus {
+  position: relative;
+  margin: 3rem auto 0;
+  margin-top: 0;
+  width: 64.5rem;
+  max-width: 100%;
+  @media (width >= 768px) {
+    margin: calc(-20 / 1200 * 100vw) auto 0;
+    width: calc(1172 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    margin: -2rem auto 0;
+    width: 117.2rem;
+  }
+}
+.point__bonus-pocke {
+  position: absolute;
+  bottom: -17rem;
+  left: 50%;
+  transform: translateX(39rem);
+  width: 27.4rem;
+}
+.point__coins {
+  position: absolute;
+  right: 0;
+  bottom: 18rem;
+  left: 0;
+  z-index: 0;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+}
+.point__hill {
+  display: block;
+  position: relative;
+  position: absolute;
+  bottom: -31px;
+  z-index: 1;
+  margin-top: -4rem;
+  margin-bottom: 0;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  @media (width >= 768px) {
+    bottom: calc(-50 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
+    bottom: -5rem;
+  }
+}
+.point .inner {
+  position: relative;
+  z-index: 2;
+}
+.more {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+  margin: 2rem auto 0;
+  border-radius: 0.8rem;
+  background-color: #e34534;
+  width: 62rem;
+  max-width: 100%;
+  height: 10.1rem;
+  color: #fff;
+  font-weight: 700;
+  font-size: 3.2rem;
+  line-height: 1;
+  font-family: "Zen Maru Gothic", sans-serif;
+  @media (width >= 768px) {
+    border-radius: calc(8 / 1200 * 100vw);
+    width: calc(760 / 1200 * 100vw);
+    height: calc(101 / 1200 * 100vw);
+    font-size: calc(32 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    border-radius: 0.8rem;
+    width: 76rem;
+    height: 10.1rem;
+    font-size: 3.2rem;
+  }
+}
+.more::after {
+  position: absolute;
+  top: 0;
+  right: 6.5rem;
+  bottom: 0;
+  transform: rotate(45deg);
+  margin: auto;
+  border-top: 0.4rem solid #fff;
+  border-right: 0.4rem solid #fff;
+  width: 1.6rem;
+  height: 1.6rem;
+  content: "";
+  @media (width >= 768px) {
+    right: calc(65 / 1200 * 100vw);
+    border-top-width: calc(4 / 1200 * 100vw);
+    border-right-width: calc(4 / 1200 * 100vw);
+    width: calc(16 / 1200 * 100vw);
+    height: calc(16 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    right: 6.5rem;
+    border-top-width: 0.4rem;
+    border-right-width: 0.4rem;
+    width: 1.6rem;
+    height: 1.6rem;
+  }
+}
+
+/* 
+=================================================================================
+
+▼▼▼　coupon　▼▼▼
+
+=================================================================================
+*/
+.coupon {
+  position: relative;
+  padding: 16rem 0 20rem;
+  @media (width >= 768px) {
+    padding: calc(120 / 1200 * 100vw) 0 calc(320 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    padding: 12rem 0 32rem;
+  }
+}
+.coupon__wave {
+  position: absolute;
+  bottom: -3.26rem;
+  z-index: 11;
+  @media (width >= 768px) {
+    bottom: calc(-87 / 1920 * 100vw);
+  }
+  @media (width >= 1920px) {
+    bottom: -8.7rem;
+  }
+}
+
+.coupon__heading {
+  margin: 0 auto;
+  width: 67rem;
+  max-width: 100%;
+  @media (width >= 768px) {
+    width: 120rem;
+  }
+}
+.coupon__heading-img,
+.coupon__sheet-img {
+  width: 100%;
+  height: auto;
+}
+.coupon__sheet {
+  position: relative;
+  margin: 3rem auto 0;
+  margin-top: 2rem;
+  width: 67rem;
+  max-width: 100%;
+  @media (width >= 768px) {
+    margin: calc(30 / 1200 * 100vw) auto 0;
+    width: calc(1095 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    margin: 3rem auto 0;
+    width: 109.5rem;
+  }
+}
+.coupon__detail {
+  display: flex;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 11% 8% 18%;
+  color: #5a3318;
+  text-align: center;
+}
+.coupon__limit {
+  margin: 0;
+  font-weight: 700;
+  font-size: 3.2rem;
+  line-height: 1;
+  font-family: "Zen Maru Gothic", sans-serif;
+  letter-spacing: 0;
+  @media (width >= 768px) {
+    font-size: calc(32 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    color: #542819;
+    font-weight: 900;
+    font-size: 3.2rem;
+  }
+}
+.coupon__off {
+  margin: 3rem 0 0;
+  color: #e53223;
+  font-weight: 900;
+  font-size: 4rem;
+  line-height: 1;
+  font-family: "Zen Maru Gothic", sans-serif;
+  letter-spacing: 0;
+  @media (width >= 768px) {
+    margin-top: calc(12 / 1200 * 100vw);
+    font-size: calc(68 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    margin-top: 1.2rem;
+    color: #e24533;
+    font-size: 6.8rem;
+  }
+}
+.coupon__amount,
+.coupon__latin {
+  font-weight: 700;
+  font-family: "Fredoka", sans-serif;
+  @media (width >= 1200px) {
+    font-weight: inherit;
+    font-family: inherit;
+  }
+}
+.coupon__amount {
+  font-size: 6rem;
+  @media (width >= 1200px) {
+    font-size: inherit;
+  }
+}
+.coupon__yen {
+  @media (width >= 768px) {
+    font-size: calc(60 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    font-size: 6rem;
+  }
+}
+.coupon__code {
+  margin-top: 4rem;
+  border-radius: 1.2rem;
+  background: #fbf3e4;
+  padding: 4rem 1.6rem 2rem;
+  width: 92%;
+  @media (width >= 768px) {
+    margin-top: calc(32 / 1200 * 100vw);
+    padding: calc(40 / 1200 * 100vw) calc(20 / 1200 * 100vw)
+      calc(20 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    margin-top: 3.2rem;
+    padding: 4rem 2rem 2rem;
+  }
+}
+.coupon__code-label,
+.coupon__code-num {
+  margin: 0;
+  font-weight: 700;
+  font-size: 2.2rem;
+  line-height: 1;
+  font-family: "Zen Maru Gothic", sans-serif;
+  @media (width >= 768px) {
+    font-size: calc(22 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    color: #756555;
+    font-size: 2.2rem;
+  }
+}
+.coupon__code-num {
+  color: #e53223;
+  font-weight: 700;
+  font-size: 6.2rem;
+  line-height: 1.65;
+  font-family: "Noto Sans JP", sans-serif;
+  letter-spacing: 0;
+  @media (width >= 768px) {
+    font-size: calc(76 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    color: #e24533;
+    font-size: 7.6rem;
+  }
+}
+.coupon__period,
+.coupon__target {
+  margin: 0;
+  font-weight: 700;
+  font-size: 2.8rem;
+  line-height: 1.5;
+  @media (width >= 768px) {
+    margin-top: calc(20 / 1200 * 100vw);
+    font-size: calc(28 / 1200 * 100vw);
+    line-height: 1;
+  }
+  @media (width >= 1200px) {
+    margin-top: 2rem;
+    font-size: 2.8rem;
+  }
+}
+.coupon__period {
+  margin-top: 4rem;
+  line-height: calc(40 / 28);
+  font-family: "Zen Maru Gothic", sans-serif;
+  @media (width >= 768px) {
+    margin-top: calc(20 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    margin-top: 2rem;
+  }
+}
+.coupon__target {
+  margin-top: 2rem;
+  font-family: "Zen Maru Gothic", sans-serif;
+  @media (width >= 768px) {
+    margin-top: calc(10 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    margin-top: 1rem;
+  }
+}
+
+.coupon__howto {
+  margin: 3rem auto 0;
+  margin-top: 2.4rem;
+  color: #5a3318;
+  font-weight: 400;
+  font-size: 2.4rem;
+  line-height: 1.65;
+  font-family: "Noto Sans JP", sans-serif;
+  @media (width >= 768px) {
+    margin: 3rem auto 0;
+    color: #756555;
+    font-weight: 500;
+    font-size: 2.4rem;
+    line-height: 1.65;
+    font-family: "Zen Maru Gothic", sans-serif;
+  }
+}
+.coupon__howto-lead,
+.coupon__howto-note {
+  margin: 0;
+}
+.coupon__howto-lead {
+  margin-bottom: 1.4rem;
+  font-weight: 700;
+  font-size: 2.8rem;
+  line-height: 1.65;
+  font-family: "Zen Maru Gothic", sans-serif;
+  @media (width >= 768px) {
+    color: #542819;
+    font-size: 2.9rem;
+  }
+}
+.coupon__howto-note {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+.coupon__howto-em {
+  font-weight: 900;
+}
+.coupon__cards-wrap {
+  margin: 0 auto;
+  max-width: 120rem;
+}
+.coupon__cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4.8rem 1.6rem;
+  margin: 5rem auto 0;
+  padding: 0;
+  list-style: none;
+  @media (width >= 768px) {
+    gap: calc(72 / 1200 * 100vw) calc(32 / 1200 * 100vw);
+    margin-top: calc(100 / 1200 * 100vw);
+    width: 100%;
+    max-width: 100%;
+  }
+  @media (width >= 1200px) {
+    gap: 7.2rem 3.2rem;
+    margin-top: 10rem;
+  }
+}
+.coupon__card {
+  display: grid;
+  position: relative;
+  align-content: space-between;
+  container-type: inline-size;
+  background: url(../img/ny/05coupon-frame_sp.webp) center center / contain
+    no-repeat;
+  padding: 3.8rem 3.2rem 3.6rem;
+  aspect-ratio: 626 / 836;
+  font-family: "Zen Maru Gothic", sans-serif;
+  @media (width >= 768px) {
+    background-image: url(../img/ny/05coupon-frame_pc.webp);
+    background-size: 100% 100%;
+    padding: calc(64 / 1200 * (100vw - 10rem)) calc(44 / 1200 * (100vw - 10rem))
+      calc(64 / 1200 * (100vw - 10rem));
+    aspect-ratio: 584.5 / 758;
+    width: calc(584.5 / 1200 * (100vw - 10rem));
+    min-width: 0;
+    max-width: 100%;
+    height: auto;
+  }
+  @media (width >= 1300px) {
+    padding: 6.4rem 4.4rem 6.4rem;
+    width: 58.45rem;
+  }
+}
+.coupon__osusume {
+  position: absolute;
+  top: -2.5rem;
+  right: 1.7rem;
+  margin: 0;
+  width: 21.8rem;
+  height: auto;
+  @media (width >= 768px) {
+    top: calc(-38 / 1200 * (100vw - 10rem));
+    right: calc(25 / 1200 * (100vw - 10rem));
+    width: calc(300 / 1200 * (100vw - 10rem));
+  }
+  @media (width >= 1300px) {
+    top: -3.8rem;
+    right: 2.5rem;
+    width: 30rem;
+  }
+}
+
+.coupon__apply-img {
+  width: 100%;
+  height: auto;
+}
+.coupon__date {
+  display: grid;
+  position: absolute;
+  top: -4rem;
+  left: -4rem;
+  place-items: center;
+  background: url(../img/ny/05coupon-sheep_pc.webp) center center / contain
+    no-repeat;
+  width: 14rem;
+  height: 14rem;
+  @media (width >= 768px) {
+    top: calc(-83 / 1200 * (100vw - 10rem));
+    left: calc(-60 / 1200 * (100vw - 10rem));
+    width: calc(240 / 1200 * (100vw - 10rem));
+    height: calc(240 / 1200 * (100vw - 10rem));
+  }
+  @media (width >= 1300px) {
+    top: -8.3rem;
+    left: -6rem;
+    width: 24rem;
+    height: 24rem;
+  }
+  @media (width >= 1320px) {
+    left: -6rem;
+  }
+}
+.coupon__date-text {
+  margin: 0;
+  margin-top: -0.8rem;
+  margin-left: 0.4rem;
+  color: #966b24;
+  font-weight: 700;
+  font-size: 1.8rem;
+  line-height: 1.21;
+  text-align: center;
+  @media (width >= 768px) {
+    margin-top: calc(-8 / 1200 * (100vw - 10rem));
+    margin-left: calc(4 / 1200 * (100vw - 10rem));
+    font-size: calc(32 / 1200 * (100vw - 10rem));
+  }
+  @media (width >= 1300px) {
+    margin-top: -0.8rem;
+    margin-left: 0.4rem;
+    font-size: 3.2rem;
+  }
+}
+.coupon__date-num {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 1.4rem;
+  letter-spacing: 0;
+  @media (width >= 768px) {
+    margin-top: calc(4 / 1200 * (100vw - 10rem));
+    font-size: calc(28 / 1200 * (100vw - 10rem));
+  }
+  @media (width >= 1300px) {
+    margin-top: 0.4rem;
+    font-size: 2.8rem;
+  }
+}
+.coupon__title {
+  align-content: center;
+  margin: 0;
+  height: calc(1.3em * 3);
+  overflow: hidden;
+  color: #966b24;
+  font-weight: 900;
+  font-size: 2rem;
+  line-height: 1.3;
+  text-align: center;
+  @media (width >= 768px) {
+    font-size: calc(28 / 1200 * (100vw - 10rem));
+  }
+  @media (width >= 1300px) {
+    font-size: 2.8rem;
+  }
+}
+.coupon__title-text {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+.coupon__photo {
+  display: block;
+  margin: 0 auto;
+  border-radius: 1.2rem;
+  width: 18rem;
+  height: auto;
+  @media (width >= 768px) {
+    margin-top: calc(20 / 1200 * 100vw);
+    border-radius: calc(12 / 1200 * 100vw);
+    width: calc(310 / 1200 * 100vw);
+    max-width: 100%;
+  }
+  @media (width >= 1200px) {
+    margin-top: 2rem;
+    border-radius: 1.2rem;
+    width: 31rem;
+  }
+}
+.coupon__point {
+  display: grid;
+  top: 2rem;
+  grid-template-columns: 1fr 6.8rem;
+  align-items: center;
+  margin: 0.8rem auto;
+  width: 39rem;
+  @media (width >= 768px) {
+    top: calc(20 / 1200 * (100vw - 10rem));
+    grid-template-columns: 1fr calc(68 / 1200 * (100vw - 10rem));
+    margin: calc(8 / 1200 * (100vw - 10rem)) auto;
+    width: calc(390 / 1200 * (100vw - 10rem));
+    max-width: 100%;
+  }
+  @media (width >= 1300px) {
+    top: 2rem;
+    grid-template-columns: 1fr 6.8rem;
+    margin: 0.8rem auto;
+    width: 39rem;
+  }
+}
+.coupon__point-label,
+.coupon__point-body {
+  margin: 0;
+}
+.coupon__point-label {
+  color: #542819;
+  font-weight: 700;
+  font-size: 2.8rem;
+  line-height: 1.65;
+  text-align: center;
+  @media (width >= 768px) {
+    font-size: calc(28 / 1200 * (100vw - 10rem));
+  }
+  @media (width >= 1300px) {
+    font-size: 2.8rem;
+  }
+}
+.coupon__point-body {
+  display: -webkit-box;
+  overflow: hidden;
+  color: #756555;
+  font-weight: 400;
+  font-size: 2.3rem;
+  line-height: 1.5;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  @media (width >= 768px) {
+    font-size: calc(21 / 1200 * (100vw - 10rem));
+  }
+  @media (width >= 1300px) {
+    font-size: 2.1rem;
+  }
+}
+.coupon__pokke {
+  width: 7.6rem;
+  height: auto;
+  @media (width >= 768px) {
+    width: calc(76 / 1200 * (100vw - 10rem));
+    max-width: 100%;
+  }
+  @media (width >= 1300px) {
+    width: 7.6rem;
+  }
+}
+.coupon__apply {
+  display: block;
+  margin: 0 auto;
+  width: 25.9rem;
+  @media (width >= 768px) {
+    width: calc(386 / 1200 * (100vw - 10rem));
+    max-width: 100%;
+  }
+  @media (width >= 1300px) {
+    width: 38.6rem;
+  }
+}
+.coupon__more-lead {
+  margin: 5rem 0 0;
+  margin-top: 4rem;
+  color: #5a3318;
+  font-weight: 700;
+  font-size: 3.2rem;
+  line-height: 1.65;
+  font-family: "Zen Maru Gothic", sans-serif;
+  text-align: center;
+  @media (width >= 768px) {
+    margin: calc(50 / 1200 * 100vw) 0 0;
+    font-size: calc(42 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    margin: 5rem 0 0;
+    font-size: 4.2rem;
+  }
+}
+
+.anniversary {
+  position: relative;
+  z-index: 10;
+  container-type: inline-size;
+  background-image: url(../img/ny/06anniversary-back_pc.webp);
+  background-size: 36.2rem auto;
+  background-repeat: repeat;
+  background-color: #fffaf0;
+  /* カード下の青海波。梅の帯の中心が毎日キャンペーンの上端に乗る */
+  padding: 9rem 0 calc(100% * 189 / 750);
+  @media (width >= 768px) {
+    padding: calc(120 / 1200 * 100vw) 0 calc(200 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    padding: 12rem 0 20rem;
+  }
+}
+.anniversary__heading {
+  margin: 0 auto;
+  width: 67rem;
+  max-width: 100%;
+  @media (width >= 768px) {
+    width: calc(1200 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    width: 120rem;
+  }
+}
+.anniversary__heading-img,
+.anniversary__photo-img,
+.anniversary__badge-img,
+.anniversary__name-img,
+.anniversary__apply-img,
+.anniversary__deco {
+  width: 100%;
+  height: auto;
+}
+.anniversary__panel {
+  display: grid;
+  position: relative;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 2rem;
+  margin: 4rem auto 0;
+  margin-top: 3rem;
+  border-radius: 2rem;
+  background: #fff;
+  padding: 3rem 2.4rem 3.6rem;
+  max-width: 112rem;
+  /* @container (width < 120rem) {
+    grid-template-columns: 1fr;
+  } */
+  @media (width >= 768px) {
+    grid-template-columns:
+      minmax(0, calc(457 / 1200 * 100vw))
+      minmax(calc(220 / 1200 * 100vw), 1fr);
+    gap: calc(40 / 1200 * 100vw);
+    margin: calc(40 / 1200 * 100vw) auto 0;
+    padding: calc(45 / 1200 * 100vw) calc(50 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    grid-template-columns: minmax(0, 45.7rem) minmax(22rem, 1fr);
+    gap: 4rem;
+    margin: 4rem auto 0;
+    padding: 4.5rem 5rem;
+  }
+}
+.anniversary__photo {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 56rem;
+  @media (width >= 768px) {
+    max-width: calc(457 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    max-width: 45.7rem;
+  }
+}
+.anniversary__photo-img {
+  border-radius: 1.2rem;
+}
+.anniversary__info {
+  text-align: center;
+}
+.anniversary__badge {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 42rem;
+}
+.anniversary__name {
+  margin: 1.6rem auto 0;
+  width: 100%;
+  max-width: 46rem;
+}
+.anniversary__period-label {
+  margin: 2rem 0 0;
+  color: #5a3318;
+  font-weight: 700;
+  font-size: 2.8rem;
+  line-height: 1.65;
+  font-family: "Zen Maru Gothic", sans-serif;
+  @media (width >= 768px) {
+    margin-top: calc(30 / 1200 * 100vw);
+    font-size: calc(28 / 1200 * 100vw);
+    line-height: 1.5;
+    font-family: inherit;
+  }
+  @media (width >= 1200px) {
+    margin-top: 3rem;
+    font-size: 2.8rem;
+  }
+}
+.anniversary__period {
+  margin: 0.2rem 0 0;
+  color: #5a3318;
+  font-weight: 700;
+  font-size: 2.8rem;
+  line-height: 1.65;
+  font-family: "Zen Maru Gothic", sans-serif;
+  white-space: nowrap;
+  @media (width >= 768px) {
+    font-size: calc(24 / 1200 * 100vw);
+    line-height: 1.5;
+    font-family: inherit;
+  }
+  @media (width >= 1200px) {
+    font-size: 2.4rem;
+  }
+}
+.anniversary__apply {
+  display: block;
+  margin: 2.4rem auto 0;
+  margin-top: 2rem;
+  width: 100%;
+  max-width: 56rem;
+  @media (width >= 768px) {
+    margin: calc(24 / 1200 * 100vw) auto 0;
+    width: 100%;
+  }
+  @media (width >= 1200px) {
+    margin: 2.4rem auto 0;
+  }
+}
+.anniversary__deco {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+}
+.anniversary__deco--berry {
+  top: -2rem;
+  right: -1rem;
+  width: 14rem;
+  @media (width >= 768px) {
+    top: calc(-30 / 1200 * 100vw);
+    right: calc(-20 / 1200 * 100vw);
+    width: calc(174 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    top: -3rem;
+    right: -2rem;
+    width: 17.4rem;
+  }
+}
+.anniversary__deco--leaf {
+  bottom: -3rem;
+  left: -2rem;
+  width: 16rem;
+  @media (width >= 768px) {
+    bottom: calc(-40 / 1200 * 100vw);
+    left: calc(-40 / 1200 * 100vw);
+    width: calc(214 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    bottom: -4rem;
+    left: -4rem;
+    width: 21.4rem;
+  }
+}
+
+/* 
+=================================================================================
+
+▼▼▼　daily　▼▼▼
+
+=================================================================================
+*/
+.daily {
+  position: relative;
+  z-index: 10;
+  background-image: url(../img/ny/07daily-back_sp.webp);
+  background-position: center top;
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+  background-color: #fee0d6;
+  /* 丘の塗りが終わる位置まで。足元の羊と梅は次の背景に重ねる */
+  padding: 14.5rem 0 calc(100% * 718 / 3840);
+  color: #4f2d1f;
+  font-family: "Zen Maru Gothic", sans-serif;
+  @media (width >= 768px) {
+    background-image: url(../img/ny/07daily-back_pc.webp);
+    background-position: center calc(-200 / 1920 * 100vw);
+    background-size: contain;
+    /* 注意書きと丘のあいだはカンプで約100px */
+    padding: calc(155 / 1200 * 100vw) 0
+      calc(100% * 718 / 3840 + (100 / 1200 * 100vw));
+  }
+  @media (width >= 1200px) {
+    padding: 15.5rem 0 calc(100% * 718 / 3840 + 10rem);
+  }
+  @media (width >= 1920px) {
+    background-position: center -20rem;
+  }
+}
+.daily__ume {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translateY(-50%);
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+}
+.daily__wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  /* 丘の塗りより下（羊の足元と梅）を次の背景へ出す */
+  transform: translateY(calc(100% * 96 / 814));
+  z-index: 2;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+}
+.daily__heading {
+  margin: 0 auto -5.7rem;
+  margin-bottom: -3.4rem;
+  width: 67rem;
+  max-width: 100%;
+  @media (width >= 768px) {
+    margin: 0 auto -5.7rem;
+    width: 139.1rem;
+  }
+}
+.daily__heading-img,
+.daily__photo-img,
+.daily__badge-img {
+  width: 100%;
+  height: auto;
+}
+.daily__panel {
+  position: relative;
+  container-type: inline-size;
+  margin: 0 auto;
+  margin-top: 6rem;
+  background: url(../img/ny/07daily-content_sp.webp) center / 100% 100%
+    no-repeat;
+  aspect-ratio: 1360 / 1875;
+  width: 67.8rem;
+  max-width: 100%;
+  @media (width >= 768px) {
+    background: url(../img/ny/07daily-content_pc.webp) center / 100% 100%
+      no-repeat;
+    aspect-ratio: 2428 / 1412;
+    width: calc(1212 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    width: 121.2rem;
+  }
+}
+.daily__photo {
+  position: absolute;
+  top: 4.9%;
+  left: 32.6%;
+  width: 35.5%;
+  @media (width >= 768px) {
+    top: 18.6%;
+    left: 6.6%;
+    width: 30.45%;
+  }
+}
+.daily__photo-img {
+  border-radius: 1.2rem;
+}
+.daily__info {
+  display: flex;
+  position: absolute;
+  top: 38.5%;
+  left: 8%;
+  flex-direction: column;
+  align-items: center;
+  width: 84%;
+  height: 54%;
+  text-align: center;
+  @media (width >= 768px) {
+    top: 15.2%;
+    left: 45.88%;
+    width: 47.61%;
+    height: 77.6%;
+  }
+}
+.daily__badge {
+  margin: 0;
+  margin-top: -1rem;
+  width: 100%;
+}
+.daily__lead {
+  margin: 0 0 0;
+  margin-top: 3.2cqi;
+  font-weight: 700;
+  font-size: 2.5rem;
+  line-height: 1.65;
+  @media (width >= 768px) {
+    margin: 0 0 0;
+    color: #542819;
+    font-size: calc(28 / 1200 * 100vw);
+    line-height: 1.65;
+  }
+  @media (width >= 1200px) {
+    font-size: 2.8rem;
+  }
+}
+.daily__prize {
+  margin: 0 0 0;
+  margin-top: 3cqi;
+  font-weight: 700;
+  font-size: 6.4rem;
+  line-height: 1;
+  font-family: "Zen Maru Gothic", sans-serif;
+  @media (width >= 768px) {
+    margin: 0 0 0;
+    color: #542819;
+    font-size: calc(67 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    font-size: 6.7rem;
+  }
+}
+.daily__num {
+  @media (width >= 768px) {
+    font-weight: 900;
+  }
+}
+.daily__unit {
+  font-size: 4.7rem;
+  @media (width >= 768px) {
+    font-size: calc(48 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    font-size: 4.8rem;
+  }
+}
+.daily__period-label {
+  margin: 2.6cqi 0 0;
+  margin-top: auto;
+  font-weight: 700;
+  font-size: 2.9rem;
+  line-height: 1.65;
+  font-family: "Zen Maru Gothic", sans-serif;
+  @media (width >= 768px) {
+    color: #542819;
+    font-size: calc(28 / 1200 * 100vw);
+    font-family: inherit;
+  }
+  @media (width >= 1200px) {
+    font-size: 2.8rem;
+  }
+}
+.daily__period {
+  margin: 0.4cqi 0 0;
+  font-weight: 700;
+  font-size: 2.9rem;
+  line-height: 1.65;
+  font-family: "Zen Maru Gothic", sans-serif;
+  white-space: nowrap;
+  @media (width >= 768px) {
+    color: #542819;
+    font-size: calc(28 / 1200 * 100vw);
+    font-family: inherit;
+  }
+  @media (width >= 1200px) {
+    font-size: 2.8rem;
+  }
+}
+.daily__apply {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1.6rem;
+  border-radius: 1.6rem;
+  background: #ed586d;
+  width: 100%;
+  height: 14cqi;
+  color: #fff;
+  font-weight: 700;
+  font-size: 3.2rem;
+  line-height: 1.65;
+  letter-spacing: 0;
+  text-decoration: none;
+  @media (width >= 768px) {
+    border-radius: calc(12 / 1200 * 100vw);
+    height: 7.26cqi;
+    font-size: calc(28 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    border-radius: 1.2rem;
+    font-size: 2.8rem;
+  }
+}
+.daily__chevron {
+  position: absolute;
+  right: 4%;
+  font-weight: 500;
+  font-size: 1em;
+  line-height: 1;
+}
+.daily__caution {
+  margin: 4.8rem auto 0;
+  margin-top: 3.2rem;
+  border-radius: 1.6rem;
+  background: #fff9f2;
+  padding: 3.2rem 2.8rem 2.8rem;
+  width: 67.8rem;
+  max-width: 100%;
+  @media (width >= 768px) {
+    margin: calc(48 / 1200 * 100vw) auto 0;
+    padding: calc(42 / 1200 * 100vw) calc(56 / 1200 * 100vw)
+      calc(36 / 1200 * 100vw);
+    width: calc(1212 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    margin: 4.8rem auto 0;
+    padding: 4.2rem 5.6rem 3.6rem;
+    width: 121.2rem;
+  }
+}
+.daily__caution-title {
+  margin: 0 0 1.6rem;
+  margin-bottom: 1.6rem;
+  color: #b3202c;
+  font-weight: 700;
+  font-size: 2.8rem;
+  line-height: 1.65;
+  text-align: center;
+  @media (width >= 768px) {
+    margin: 0 0 calc(16 / 1200 * 100vw);
+    color: #b71626;
+    font-size: calc(28 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    margin: 0 0 1.6rem;
+    font-size: 2.8rem;
+  }
+}
+.daily__notes {
+  margin: 0;
+  margin-left: 1em;
+  padding: 0;
+  color: #71655d;
+  font-weight: 400;
+  font-size: 2.4rem;
+  line-height: 1.65;
+  font-family: "Noto Sans JP", sans-serif;
+  list-style: none;
+  text-indent: -1em;
+  @media (width >= 768px) {
+    color: #756555;
+    font-weight: 500;
+    font-size: calc(24 / 1200 * 100vw);
+    line-height: 1.65;
+  }
+  @media (width >= 1200px) {
+    font-size: 2.4rem;
+  }
+}
+.daily__note + .daily__note {
+  margin-top: 0.4rem;
+}
+
+/* 
+=================================================================================
+
+▼▼▼　closing　▼▼▼
+
+=================================================================================
+*/
+.bg-pattern {
+  background: url(../img/ny/closing-pattern.webp) center center / 21.1rem repeat;
+}
+.bg-pattern.bg-cloud {
+  background-image:
+    url(../img/ny/bg-cloud.png), url(../img/ny/closing-pattern.webp);
+  background-position:
+    center calc(10rem - 3.4375vw),
+    center center;
+  background-size:
+    100% auto,
+    21.1rem;
+  background-repeat: repeat, repeat;
+  background-color: #fffaf0;
+  @media (width >= 1920px) {
+    background-position:
+      center 3.4rem,
+      center center;
+  }
+}
+.closing {
+  position: relative;
+  padding-top: 6.4rem;
+  padding-bottom: 6.4rem;
+  color: #542819;
+  font-family: "Zen Maru Gothic", sans-serif;
+  @media (width >= 768px) {
+    padding-top: calc(120 / 1200 * 100vw);
+    padding-bottom: calc(100 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    padding-top: 12rem;
+    padding-bottom: 10rem;
+  }
+}
+.closing__character {
+  display: table;
+  margin-right: auto;
+  margin-left: auto;
+  width: 33.5rem;
+  width: 50rem;
+  max-width: 100%;
+  height: auto;
+  @media (width >= 768px) {
+    width: calc(500 / 1200 * 100vw);
+  }
+  @media (width >= 1024px) {
+    width: calc(657 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    width: 65.7rem;
+  }
+}
+.closing__message {
+  margin-top: 7rem;
+  margin-right: auto;
+  margin-left: auto;
+  font-size: 2.8rem;
+  line-height: 1.7;
+  text-align: center;
+  @media (width >= 768px) {
+    margin-top: calc(64 / 1200 * 100vw);
+    font-size: calc(29 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    margin-top: 6.4rem;
+    font-size: 2.9rem;
+  }
+}
+
+/* 
+=================================================================================
+
+▼▼▼　header　▼▼▼
+
+=================================================================================
+*/
+header {
+  display: flex;
+  position: relative;
+  top: 0;
+  left: 0;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+  transition: 1s all;
+  background: #fff;
+  width: 100%;
+  height: 60px;
+}
+
+h1 a {
+  display: inline-block;
+}
+
+h1 img {
+  width: 144px;
+  @media (width >= 768px) {
+    width: 160px;
+  }
+}
+
+/* 
+=================================================================================
+
+▼▼▼　ちらつき対策（CSS）　▼▼▼
+
+=================================================================================
+*/
+.loading {
+  display: flex;
+  position: fixed;
+  justify-content: center;
+  align-items: center;
+  opacity: 1;
+  z-index: 9999;
+  transition: opacity 0.3s ease-out;
+  background: #fff;
+  width: 100%;
+  height: 100%;
+  pointer-events: all;
+}
+/* ローディングアニメーション */
+.loading img {
+  animation: loadingRotate 2s linear infinite;
+}
+/* ローディングアイコンの回転アニメーション */
+@keyframes loadingRotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
