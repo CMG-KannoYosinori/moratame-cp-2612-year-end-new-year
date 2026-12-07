@@ -323,7 +323,10 @@ body {
 }
 .intro .inner {
   @media (width >= 768px) {
-    width: 80rem;
+    width: calc(960 / 1200 * 100vw);
+  }
+  @media (width >= 1200px) {
+    width: 96rem;
   }
 }
 .intro__body {
