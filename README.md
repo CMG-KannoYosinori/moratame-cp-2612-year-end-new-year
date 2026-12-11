@@ -56,3 +56,22 @@ PC では 1rem は 10px です。中に置いた内容は画面幅 1200px でカ
   width: 30rem;
 }
 ```
+
+## AI エディタのルール（Cursor / Claude Code）
+
+同じルールを Cursor と Claude Code の両方に置いています。どちらを編集しても、もう片方へ自動で反映されます。
+
+| Cursor | Claude Code |
+| --- | --- |
+| `.cursor/rules/<name>.mdc` | `.claude/rules/<name>.md` |
+| `.cursor/skills/<name>/` | `.claude/skills/<name>/` |
+
+ルールの frontmatter は変換します。Cursor の `alwaysApply: true` は Claude では `paths` なし（常に読み込み）、`globs` は `paths` になります。スキルはそのままコピーします。
+
+同期は `scripts/sync-ai-rules.mjs` が行い、Claude Code（`.claude/settings.json`）と Cursor（`.cursor/hooks.json`）のフックからファイル編集のたびに呼ばれます。エディタで手で直したときなど、反映されていなければ手動で実行します。
+
+```sh
+npm run sync:rules
+```
+
+前回同期した内容は `scripts/sync-ai-rules.state.json` に残し、変わった側を正にします。追加・削除も反映します。両方を別々に直していた場合は上書きせずに止まるので、片方に揃えてから再実行してください。ルールを変えたら、両側のファイルと state ファイルを一緒にコミットします。
