@@ -1,0 +1,22 @@
+{
+  "rules/design-comp": {
+    "cursor": "028af18598c1aaf58dbc0e98c8d2705dce17985972e2144e2c17f48a04663588",
+    "claude": "bf8077c6c5653e1c592ce30855e19a744399168761bae1aa99754d1c6a6584cf"
+  },
+  "rules/git-commit": {
+    "cursor": "1b3e4d160cd4633b03258d3474a91d7c9e7455f09857e57f3efbfb8745594ed5",
+    "claude": "d27c7df5e95a6f414e37dfa34d6ee248c8b1d325416c7c2efd154f9ea2f4197f"
+  },
+  "rules/media-query": {
+    "cursor": "bc24fd496faacfa98679cc4a71fe237d3d7ec7f1c33cbed7eae81ec0dd3e6c81",
+    "claude": "ca022be6b94e51c0b6a85306df5519350503f8e6ae36758c1a057599f7c14035"
+  },
+  "rules/modern-bem": {
+    "cursor": "ced51c8b02a15f60f26dad2f3d71689f15f15af0f77baba96d5b19ad29f70861",
+    "claude": "0f49f9f0d451b881437f53319963e97facf3e8bd43b109d1633f4df0ecb40da4"
+  },
+  "skills/fluid-1920/SKILL.md": {
+    "cursor": "567abfb4cf0ef6b8f5ffc3eb19373f80c9a3b35237a624dfa5353bf236d2821c",
+    "claude": "567abfb4cf0ef6b8f5ffc3eb19373f80c9a3b35237a624dfa5353bf236d2821c"
+  }
+}

@@ -6,7 +6,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "format:css": "prettier --write public/css/style.css public/css/common.css"
+    "format:css": "prettier --write public/css/style.css public/css/common.css",
+    "sync:rules": "node scripts/sync-ai-rules.mjs"
   },
   "dependencies": {
     "astro": "^7.3.8"
