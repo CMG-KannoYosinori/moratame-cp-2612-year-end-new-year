@@ -59,6 +59,8 @@ PC では 1rem は 10px です。中に置いた内容は画面幅 1200px でカ
 
 ## AI エディタのルール（Cursor / Claude Code）
 
+AI エディタは Claude Code をメインに使います。ルールやスキルを足したり直したりするときは `.claude/` 側を編集してください。Cursor 側は同期で追従させます。
+
 同じルールを Cursor と Claude Code の両方に置いています。どちらを編集しても、もう片方へ自動で反映されます。
 
 | Cursor | Claude Code |
