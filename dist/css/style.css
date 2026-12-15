@@ -1221,10 +1221,10 @@ body {
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 4;
   @media (width >= 768px) {
-    font-size: calc(21 / 1200 * (100vw - 10rem));
+    font-size: calc(20 / 1200 * (100vw - 10rem));
   }
   @media (width >= 1300px) {
-    font-size: 2.1rem;
+    font-size: 2rem;
   }
 }
 .coupon__pokke {
