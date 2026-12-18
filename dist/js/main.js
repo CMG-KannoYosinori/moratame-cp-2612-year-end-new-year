@@ -4,15 +4,17 @@
 $(function() {
   // 設定値
   const SCROLL_SPEED = 800; // スクロール速度（ミリ秒）
-  const HEADER_OFFSET = 20; // ヘッダーの高さに追加するオフセット（px）
+  // 停止位置の微調整（px）。マイナスを大きくするほど下で止まる
+  const SCROLL_OFFSET_SP = -30;
+  const SCROLL_OFFSET_PC = -60; // 幅768px以上
   
-  // ヘッダーの高さを動的に取得する関数
+  // 停止位置から差し引く高さを取得する関数
+  // ヘッダーが固定表示のときだけ高さを差し引く（固定でなければ画面に残らないため不要）
   function getHeaderHeight() {
     const header = $('header');
-    if (header.length) {
-      return header.outerHeight() + HEADER_OFFSET;
-    }
-    return HEADER_OFFSET; // ヘッダーがない場合のデフォルト値
+    const isFixed = ['fixed', 'sticky'].includes(header.css('position'));
+    const isPc = window.matchMedia("(width >= 768px)").matches;
+    return (isFixed ? header.outerHeight() : 0) + (isPc ? SCROLL_OFFSET_PC : SCROLL_OFFSET_SP);
   }
   
   // 滑らかなスクロール関数
