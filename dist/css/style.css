@@ -1161,6 +1161,8 @@ body {
   border-radius: 1.2rem;
   width: 27.3rem;
   height: auto;
+  aspect-ratio: 746 / 452;
+  object-fit: contain;
   @media (width >= 768px) {
     margin-top: calc(20 / 1200 * 100vw);
     border-radius: calc(12 / 1200 * 100vw);
